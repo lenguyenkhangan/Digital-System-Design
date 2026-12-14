@@ -1,0 +1,7 @@
+# Verilog (Icarus Verilog 11+):
+iverilog -g2012 -s tb_lab2 -o sim lab2_ex1.v lab2_ex2.v lab2_ex3.v lab2_ex4.v lab2_ex5.v tb_lab2.v
+vvp sim
+# VHDL (GHDL):
+ghdl -a --std=08 bcd_counter_vhd.vhd tb_bcd_vhd.vhd
+ghdl -e --std=08 tb
+ghdl -r --std=08 tb

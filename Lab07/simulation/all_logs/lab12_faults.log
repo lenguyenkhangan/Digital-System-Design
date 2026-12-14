@@ -1,0 +1,11 @@
+fault                                        mipstest forward loaduse t1_forward t2_lwstall t3_branch t4_program
+none (correct design)                        pass pass pass pass pass pass pass
+F1 ForwardAE: Writeback before Memory        pass FAIL pass FAIL pass pass pass
+F2 no (rtE != 0) test in ForwardBE           pass pass pass FAIL pass pass pass
+F3 lwstall without MemtoRegE                 FAIL FAIL FAIL FAIL FAIL FAIL FAIL
+F4 no FlushE on a stall                      pass pass FAIL pass FAIL pass FAIL
+F5 branch stall ignores loads in Memory      pass pass pass pass FAIL pass pass
+F6 no ForwardAD                              FAIL pass pass pass pass FAIL FAIL
+F7 FlushD only for branches                  FAIL pass pass pass pass FAIL FAIL
+F8 register file writes on the rising edge   FAIL FAIL pass pass FAIL FAIL FAIL
+F9 flopenrc: clear has priority over enable  pass pass pass pass FAIL FAIL FAIL

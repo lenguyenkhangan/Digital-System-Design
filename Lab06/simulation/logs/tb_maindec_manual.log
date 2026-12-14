@@ -1,0 +1,7 @@
+time state | pcw memw irw regw srca br iord m2r rdst srcb pcsrc aluop
+  20  S0   |  1    0    1    0    0    0   0    0    0    01    00    00
+  30  S1   |  0    0    0    0    0    0   0    0    0    11    00    00
+  40  S2   |  0    0    0    0    1    0   0    0    0    10    00    00
+  50  S3   |  0    0    0    0    0    0   1    0    0    00    00    00
+  60  S4   |  0    0    0    1    0    0   0    1    0    00    00    00
+  70  S0   |  1    0    1    0    0    0   0    0    0    01    00    00

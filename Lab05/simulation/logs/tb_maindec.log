@@ -1,0 +1,8 @@
+﻿op=000000 -> 110000010  expected 110000010     ok
+op=100011 -> 101001000  expected 101001000     ok
+op=101011 -> 001010000  expected 0x101x000     ok
+op=000100 -> 000100001  expected 0x010x001     ok
+op=001000 -> 101000000  expected 101000000     ok
+op=000010 -> 000000100  expected 0xxx0x1xx     ok
+maindec: 0 errors -> PASS
+tb/tb_maindec.v:32: $finish called at 6000 (1ps)

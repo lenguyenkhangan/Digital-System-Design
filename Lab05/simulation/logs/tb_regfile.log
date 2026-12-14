@@ -1,0 +1,3 @@
+﻿$0 = 00000000   $31 = 1f1f1f1f
+regfile: 0 errors -> PASS
+tb/tb_regfile.v:33: $finish called at 358000 (1ps)

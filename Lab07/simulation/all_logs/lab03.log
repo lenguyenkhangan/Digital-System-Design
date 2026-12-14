@@ -1,0 +1,13 @@
+add 2 + 3           = 5
+sub 5 - 5           = 0  zero = 1
+slt -10 < 2         = 1
+slt 0x7FFFFFFF < 0x80000000 = 0  (overflow case)
+slt 0x80000000 < 0x7FFFFFFF = 1  (overflow case)
+and                 = 00f000f0
+or                  = fff0fff0
+2007 vectors checked
+PASS tb_alu
+ok   $0 reads 00000000 after writing to it (hard-wired zero)
+t=363000 first half : rd1($9)=09090909  (old value)
+t=366000 second half: rd1($9)=cafef00d  (new value, same cycle)
+PASS tb_regfile

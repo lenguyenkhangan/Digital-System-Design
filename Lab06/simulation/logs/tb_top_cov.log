@@ -1,0 +1,5 @@
+16 instructions, 62 cycles, CPI = 3.875
+FSM coverage: state visits S0..S11:
+ S0:17 S1:16 S2:3 S3:1 S4:1 S5:2 S6:7 S7:7 S8:2 S9:3 S10:3 S11:1
+states covered 12/12, transitions covered 17/17
+0 errors -> PASS: all instructions work

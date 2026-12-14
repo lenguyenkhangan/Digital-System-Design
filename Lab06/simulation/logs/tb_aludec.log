@@ -1,0 +1,8 @@
+ok  aluop=00 funct=xxxxxx -> alucontrol=010
+ok  aluop=01 funct=xxxxxx -> alucontrol=110
+ok  aluop=10 funct=100000 -> alucontrol=010
+ok  aluop=10 funct=100010 -> alucontrol=110
+ok  aluop=10 funct=100100 -> alucontrol=000
+ok  aluop=10 funct=100101 -> alucontrol=001
+ok  aluop=10 funct=101010 -> alucontrol=111
+aludec: 0 errors -> PASS

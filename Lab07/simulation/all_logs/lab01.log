@@ -1,0 +1,8 @@
+ok   reset    : r=00 en=00 rc=00 enrc=00
+ok   load     : r=aa en=aa rc=aa enrc=aa
+ok   stall    : r=55 en=aa rc=55 enrc=aa
+ok   flush    : r=77 en=77 rc=00 enrc=00
+ok   load     : r=3c en=3c rc=3c enrc=3c
+ok   stall+clr: r=99 en=3c rc=00 enrc=3c
+ok   async rst: r=00 en=00 rc=00 enrc=00
+PASS tb_flops

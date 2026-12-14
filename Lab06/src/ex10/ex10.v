@@ -1,0 +1,368 @@
+// ex10.v - Lab Exercise 10 (Complete Multicycle MIPS: mips + mem) on Terasic DE2
+//   Top-level entity = ex10 (Cyclone II EP2C35F672C6), ONE FILE for Quartus
+//   Controls:
+//     KEY[0]  = reset (active low)
+//     KEY[1]  = step clock (1 press = 1 cycle, active low)
+//     SW[9]   = run mode (0: step b?ng KEY[1], 1: t? ch?y ~3 Hz)
+//     SW[7:5] = sel: 000 PC, 001 IR, 010 ALUOut, 011 R[addr], 100 Mem[addr*4],
+//                    101 cycle counter, 110 Adr, 111 WriteData
+//     SW[4:0] = addr (ð?a ch? thanh ghi ho?c word b? nh?; Mem[84] = word 21 = 10101)
+//   Outputs:
+//     HEX7..HEX0 = giá tr? 32-bit ðý?c ch?n
+//     LEDR[3:0]  = tr?ng thái FSM (S0..S11)
+//     LEDR[7]    = CPU clock, LEDR[8] = MemWrite, LEDR[9] = done (Mem[84] == 7)
+
+// ---------------------------------------------------------------- top level
+module ex10 (input         CLOCK_50,
+             input  [3:0]  KEY,
+             input  [17:0] SW,
+             output [17:0] LEDR,
+             output [8:0]  LEDG,
+             output [6:0]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7);
+  wire        rst, step, cpu_clk, memwrite;
+  reg  [23:0] div = 0;
+  wire [3:0]  state;
+  wire [31:0] adr, writedata, readdata, pc, instr, aluout, regval, memval;
+  reg  [31:0] cycles, disp;
+  reg         done;
+
+  debounce #(.N(19)) d1 (.clk(CLOCK_50), .btn(~KEY[0]), .q(rst));
+  debounce #(.N(19)) d2 (.clk(CLOCK_50), .btn(~KEY[1]), .q(step));
+
+  always @(posedge CLOCK_50) div <= div + 1'b1;
+  assign cpu_clk = SW[9] ? div[23] : step;
+
+  mips cpu (.clk(cpu_clk), .reset(rst),
+            .adr(adr), .writedata(writedata), .memwrite(memwrite), .readdata(readdata),
+            .dbg_ra(SW[4:0]), .dbg_pc(pc), .dbg_instr(instr),
+            .dbg_aluout(aluout), .dbg_rd(regval), .dbg_state(state));
+
+  mem u_mem (.clk(cpu_clk), .we(memwrite), .a(adr), .wd(writedata), .rd(readdata),
+             .dbg_a({1'b0, SW[4:0]}), .dbg_rd(memval));
+
+  always @(posedge cpu_clk or posedge rst)
+    if (rst) begin
+      cycles <= 0;
+      done   <= 0;
+    end else begin
+      cycles <= cycles + 1'b1;
+      if (memwrite && adr == 32'd84 && writedata == 32'd7) done <= 1'b1;
+    end
+
+  always @(*)
+    case (SW[7:5])
+      3'd0: disp = pc;
+      3'd1: disp = instr;
+      3'd2: disp = aluout;
+      3'd3: disp = regval;
+      3'd4: disp = memval;
+      3'd5: disp = cycles;
+      3'd6: disp = adr;
+      default: disp = writedata;
+    endcase
+
+  assign LEDR = {8'b0, done, memwrite, cpu_clk, 3'b0, state};
+  assign LEDG = 9'b0;
+
+  hex7seg h0 (.x(disp[3:0]),   .seg(HEX0));
+  hex7seg h1 (.x(disp[7:4]),   .seg(HEX1));
+  hex7seg h2 (.x(disp[11:8]),  .seg(HEX2));
+  hex7seg h3 (.x(disp[15:12]), .seg(HEX3));
+  hex7seg h4 (.x(disp[19:16]), .seg(HEX4));
+  hex7seg h5 (.x(disp[23:20]), .seg(HEX5));
+  hex7seg h6 (.x(disp[27:24]), .seg(HEX6));
+  hex7seg h7 (.x(disp[31:28]), .seg(HEX7));
+endmodule
+
+// ---------------------------------------------------------------- mips (src/mips.v)
+module mips (input         clk, reset,
+             output [31:0] adr, writedata,
+             output        memwrite,
+             input  [31:0] readdata,
+             input  [4:0]  dbg_ra,
+             output [31:0] dbg_pc, dbg_instr, dbg_aluout, dbg_rd,
+             output [3:0]  dbg_state);
+  wire       zero, pcen, irwrite, regwrite;
+  wire       alusrca, iord, memtoreg, regdst;
+  wire [1:0] alusrcb, pcsrc;
+  wire [2:0] alucontrol;
+  wire [5:0] op, funct;
+
+  controller c  (clk, reset, op, funct, zero,
+                 pcen, memwrite, irwrite, regwrite,
+                 alusrca, iord, memtoreg, regdst,
+                 alusrcb, pcsrc, alucontrol, dbg_state);
+
+  datapath   dp (clk, reset, pcen, irwrite, regwrite,
+                 alusrca, iord, memtoreg, regdst,
+                 alusrcb, pcsrc, alucontrol,
+                 op, funct, zero, adr, writedata, readdata,
+                 dbg_ra, dbg_pc, dbg_instr, dbg_aluout, dbg_rd);
+endmodule
+
+// ---------------------------------------------------------------- controller (src/controller.v)
+module controller (input        clk, reset,
+                   input  [5:0] op, funct,
+                   input        zero,
+                   output       pcen, memwrite, irwrite, regwrite,
+                   output       alusrca, iord, memtoreg, regdst,
+                   output [1:0] alusrcb, pcsrc,
+                   output [2:0] alucontrol,
+                   output [3:0] state);
+  wire [1:0] aluop;
+  wire       branch, pcwrite;
+
+  maindec md (clk, reset, op, pcwrite, memwrite, irwrite, regwrite,
+              alusrca, branch, iord, memtoreg, regdst,
+              alusrcb, pcsrc, aluop, state);
+  aludec  ad (funct, aluop, alucontrol);
+  assign pcen = pcwrite | (branch & zero);
+endmodule
+
+// ---------------------------------------------------------------- maindec (src/maindec.v)
+module maindec (input            clk, reset,
+                input      [5:0] op,
+                output           pcwrite, memwrite, irwrite, regwrite,
+                output           alusrca, branch, iord, memtoreg, regdst,
+                output     [1:0] alusrcb, pcsrc, aluop,
+                output reg [3:0] state);
+  parameter FETCH = 4'd0, DECODE = 4'd1, MEMADR = 4'd2, MEMRD = 4'd3,
+            MEMWB = 4'd4, MEMWR  = 4'd5, RTYPEEX = 4'd6, RTYPEWB = 4'd7,
+            BEQEX = 4'd8, ADDIEX = 4'd9, ADDIWB  = 4'd10, JEX = 4'd11;
+  parameter LW = 6'b100011, SW = 6'b101011, RTYPE = 6'b000000,
+            BEQ = 6'b000100, ADDI = 6'b001000, J = 6'b000010;
+  reg [3:0]  nextstate;
+  reg [14:0] controls;
+
+  always @(posedge clk or posedge reset)
+    if (reset) state <= FETCH;
+    else       state <= nextstate;
+
+  always @(*)
+    case (state)
+      FETCH:   nextstate = DECODE;
+      DECODE:  case (op)
+                 LW:      nextstate = MEMADR;
+                 SW:      nextstate = MEMADR;
+                 RTYPE:   nextstate = RTYPEEX;
+                 BEQ:     nextstate = BEQEX;
+                 ADDI:    nextstate = ADDIEX;
+                 J:       nextstate = JEX;
+                 default: nextstate = FETCH;
+               endcase
+      MEMADR:  nextstate = (op == LW) ? MEMRD : MEMWR;
+      MEMRD:   nextstate = MEMWB;
+      MEMWB:   nextstate = FETCH;
+      MEMWR:   nextstate = FETCH;
+      RTYPEEX: nextstate = RTYPEWB;
+      RTYPEWB: nextstate = FETCH;
+      BEQEX:   nextstate = FETCH;
+      ADDIEX:  nextstate = ADDIWB;
+      ADDIWB:  nextstate = FETCH;
+      JEX:     nextstate = FETCH;
+      default: nextstate = FETCH;
+    endcase
+
+  assign {pcwrite, memwrite, irwrite, regwrite, alusrca, branch, iord,
+          memtoreg, regdst, alusrcb, pcsrc, aluop} = controls;
+
+  always @(*)
+    case (state)
+      FETCH:   controls = 15'b101000000_01_00_00;
+      DECODE:  controls = 15'b000000000_11_00_00;
+      MEMADR:  controls = 15'b000010000_10_00_00;
+      MEMRD:   controls = 15'b000000100_00_00_00;
+      MEMWB:   controls = 15'b000100010_00_00_00;
+      MEMWR:   controls = 15'b010000100_00_00_00;
+      RTYPEEX: controls = 15'b000010000_00_00_10;
+      RTYPEWB: controls = 15'b000100001_00_00_00;
+      BEQEX:   controls = 15'b000011000_00_01_01;
+      ADDIEX:  controls = 15'b000010000_10_00_00;
+      ADDIWB:  controls = 15'b000100000_00_00_00;
+      JEX:     controls = 15'b100000000_00_10_00;
+      default: controls = 15'b000000000_00_00_00;
+    endcase
+endmodule
+
+// ---------------------------------------------------------------- datapath (src/datapath.v)
+module datapath (input         clk, reset,
+                 input         pcen, irwrite, regwrite,
+                 input         alusrca, iord, memtoreg, regdst,
+                 input  [1:0]  alusrcb, pcsrc,
+                 input  [2:0]  alucontrol,
+                 output [5:0]  op, funct,
+                 output        zero,
+                 output [31:0] adr, writedata,
+                 input  [31:0] readdata,
+                 input  [4:0]  dbg_ra,
+                 output [31:0] dbg_pc, dbg_instr, dbg_aluout, dbg_rd);
+  wire [4:0]  writereg;
+  wire [31:0] pcnext, pc, instr, data, srca, srcb, a, aluresult, aluout;
+  wire [31:0] signimm, signimmsh, wd3, rd1, rd2;
+
+  assign op         = instr[31:26];
+  assign funct      = instr[5:0];
+  assign dbg_pc     = pc;
+  assign dbg_instr  = instr;
+  assign dbg_aluout = aluout;
+
+  flopenr #(32) pcreg    (clk, reset, pcen, pcnext, pc);
+  mux2    #(32) adrmux   (pc, aluout, iord, adr);
+  flopenr #(32) instrreg (clk, reset, irwrite, readdata, instr);
+  flopr   #(32) datareg  (clk, reset, readdata, data);
+  mux2    #(5)  regdstmux(instr[20:16], instr[15:11], regdst, writereg);
+  mux2    #(32) wdmux    (aluout, data, memtoreg, wd3);
+  regfile       rf       (clk, regwrite, instr[25:21], instr[20:16],
+                          writereg, wd3, rd1, rd2, dbg_ra, dbg_rd);
+  signext       se       (instr[15:0], signimm);
+  sl2           immsh    (signimm, signimmsh);
+  flopr   #(32) areg     (clk, reset, rd1, a);
+  flopr   #(32) breg     (clk, reset, rd2, writedata);
+  mux2    #(32) srcamux  (pc, a, alusrca, srca);
+  mux4    #(32) srcbmux  (writedata, 32'd4, signimm, signimmsh, alusrcb, srcb);
+  alu           u_alu    (srca, srcb, alucontrol, aluresult, zero);
+  flopr   #(32) alureg   (clk, reset, aluresult, aluout);
+  mux3    #(32) pcmux    (aluresult, aluout, {pc[31:28], instr[25:0], 2'b00}, pcsrc, pcnext);
+endmodule
+
+// ---------------------------------------------------------------- building blocks
+module mux2 #(parameter WIDTH = 32)
+            (input [WIDTH-1:0] d0, d1, input s, output [WIDTH-1:0] y);
+  assign y = s ? d1 : d0;
+endmodule
+
+module mux3 #(parameter WIDTH = 32)
+            (input [WIDTH-1:0] d0, d1, d2, input [1:0] s, output [WIDTH-1:0] y);
+  assign y = s[1] ? d2 : (s[0] ? d1 : d0);
+endmodule
+
+module mux4 #(parameter WIDTH = 32)
+            (input [WIDTH-1:0] d0, d1, d2, d3, input [1:0] s, output reg [WIDTH-1:0] y);
+  always @(*)
+    case (s)
+      2'b00: y = d0; 2'b01: y = d1;
+      2'b10: y = d2; 2'b11: y = d3;
+    endcase
+endmodule
+
+module signext (input [15:0] a, output [31:0] y);
+  assign y = {{16{a[15]}}, a};
+endmodule
+
+module sl2 (input [31:0] a, output [31:0] y);
+  assign y = {a[29:0], 2'b00};
+endmodule
+
+module flopr #(parameter WIDTH = 32)
+             (input clk, reset, input [WIDTH-1:0] d, output reg [WIDTH-1:0] q);
+  always @(posedge clk or posedge reset)
+    if (reset) q <= 0; else q <= d;
+endmodule
+
+module flopenr #(parameter WIDTH = 32)
+               (input clk, reset, en, input [WIDTH-1:0] d, output reg [WIDTH-1:0] q);
+  always @(posedge clk or posedge reset)
+    if (reset) q <= 0; else if (en) q <= d;
+endmodule
+
+module regfile (input clk, we3, input [4:0] ra1, ra2, wa3, input [31:0] wd3,
+                output [31:0] rd1, rd2, input [4:0] dbg_ra, output [31:0] dbg_rd);
+  reg [31:0] rf [31:0];
+  always @(posedge clk)
+    if (we3) rf[wa3] <= wd3;
+  assign rd1    = (ra1    != 0) ? rf[ra1]    : 32'b0;
+  assign rd2    = (ra2    != 0) ? rf[ra2]    : 32'b0;
+  assign dbg_rd = (dbg_ra != 0) ? rf[dbg_ra] : 32'b0;
+endmodule
+
+module alu (input [31:0] a, b, input [2:0] alucontrol, output reg [31:0] result, output zero);
+  wire [31:0] bb  = alucontrol[2] ? ~b : b;
+  wire [31:0] sum = a + bb + {31'b0, alucontrol[2]};
+  wire        ovf = (a[31] ^ b[31]) & (a[31] ^ sum[31]);
+  always @(*)
+    case (alucontrol[1:0])
+      2'b00: result = a & bb;
+      2'b01: result = a | bb;
+      2'b10: result = sum;
+      2'b11: result = {31'b0, sum[31] ^ ovf};
+    endcase
+  assign zero = (result == 32'b0);
+endmodule
+
+module aludec (input [5:0] funct, input [1:0] aluop, output reg [2:0] alucontrol);
+  always @(*)
+    case (aluop)
+      2'b00: alucontrol = 3'b010;
+      2'b01: alucontrol = 3'b110;
+      default: case (funct)
+        6'b100000: alucontrol = 3'b010;
+        6'b100010: alucontrol = 3'b110;
+        6'b100100: alucontrol = 3'b000;
+        6'b100101: alucontrol = 3'b001;
+        6'b101010: alucontrol = 3'b111;
+        default:   alucontrol = 3'b010;
+      endcase
+    endcase
+endmodule
+
+// ---------------------------------------------------------------- mem (built-in memfile.dat + halt)
+module mem (input clk, we, input [31:0] a, wd, output [31:0] rd,
+            input [5:0] dbg_a, output [31:0] dbg_rd);
+  reg [31:0] RAM [0:63];
+  integer i;
+  initial begin
+    for (i = 0; i < 64; i = i + 1) RAM[i] = 32'h00000000;
+    RAM[0]  = 32'h20020005; // addi $2, $0, 5
+    RAM[1]  = 32'h2003000c; // addi $3, $0, 12
+    RAM[2]  = 32'h2067fff7; // addi $7, $3, -9
+    RAM[3]  = 32'h00e22025; // or   $4, $7, $2
+    RAM[4]  = 32'h00642824; // and  $5, $3, $4
+    RAM[5]  = 32'h00a42820; // add  $5, $5, $4
+    RAM[6]  = 32'h10a7000a; // beq  $5, $7, end
+    RAM[7]  = 32'h0064202a; // slt  $4, $3, $4
+    RAM[8]  = 32'h10800001; // beq  $4, $0, around
+    RAM[9]  = 32'h20050000; // addi $5, $0, 0
+    RAM[10] = 32'h00e2202a; // slt  $4, $7, $2
+    RAM[11] = 32'h00853820; // add  $7, $4, $5
+    RAM[12] = 32'h00e23822; // sub  $7, $7, $2
+    RAM[13] = 32'hac670044; // sw   $7, 68($3)
+    RAM[14] = 32'h8c020050; // lw   $2, 80($0)
+    RAM[15] = 32'h08000011; // j    end
+    RAM[16] = 32'h20020001; // addi $2, $0, 1
+    RAM[17] = 32'hac020054; // sw   $2, 84($0)
+    RAM[18] = 32'h08000012; // halt: j halt
+  end
+  assign rd     = RAM[a[7:2]];
+  assign dbg_rd = RAM[dbg_a];
+  always @(posedge clk)
+    if (we) RAM[a[7:2]] <= wd;
+endmodule
+
+// ---------------------------------------------------------------- hex7seg & debounce
+module hex7seg (input [3:0] x, output reg [6:0] seg);
+  always @(*)
+    case (x)
+      4'h0: seg = 7'b1000000;  4'h1: seg = 7'b1111001;
+      4'h2: seg = 7'b0100100;  4'h3: seg = 7'b0110000;
+      4'h4: seg = 7'b0011001;  4'h5: seg = 7'b0010010;
+      4'h6: seg = 7'b0000010;  4'h7: seg = 7'b1111000;
+      4'h8: seg = 7'b0000000;  4'h9: seg = 7'b0010000;
+      4'hA: seg = 7'b0001000;  4'hB: seg = 7'b0000011;
+      4'hC: seg = 7'b1000110;  4'hD: seg = 7'b0100001;
+      4'hE: seg = 7'b0000110;  default: seg = 7'b0001110;
+    endcase
+endmodule
+
+module debounce #(parameter N = 19)
+                (input clk, btn, output reg q = 0);
+  reg [1:0]   sync = 0;
+  reg [N-1:0] cnt  = 0;
+  always @(posedge clk) begin
+    sync <= {sync[0], btn};
+    if (sync[1] == q) cnt <= 0;
+    else begin
+      cnt <= cnt + 1'b1;
+      if (&cnt) q <= sync[1];
+    end
+  end
+endmodule

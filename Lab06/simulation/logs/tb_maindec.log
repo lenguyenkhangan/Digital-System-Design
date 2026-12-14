@@ -1,0 +1,7 @@
+lw  : 5 cycles checked
+sw  : 4 cycles checked
+R   : 4 cycles checked
+beq : 3 cycles checked
+addi: 4 cycles checked
+j   : 3 cycles checked
+maindec FSM: 0 errors -> PASS

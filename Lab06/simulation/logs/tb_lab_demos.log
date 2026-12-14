@@ -1,0 +1,15 @@
+ok  lab0 hex = sw        02a5
+ok  lab1 mux4 s=10 -> d2 0002
+ok  lab2 en=1 load 56    0056
+ok  lab2 en=0 hold       0056
+ok  lab3 5 + 3           0008
+ok  lab3 3 - 5 = -2      fffe
+ok  lab3 slt -2 < 1      0001
+ok  lab4 R[3] = 21       0015
+ok  lab4 R[0] stays 0    0000
+ok  lab5 Mem[2] low      fff7
+ok  lab5 Mem[2] high     2067
+ok  lab9 state S0        0000
+ok  lab9 lw -> S2        0002
+ok  lab9 lw -> S3        0003
+lab demos: 0 errors -> PASS

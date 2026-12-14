@@ -1,0 +1,2 @@
+﻿mux2: 512 tests, 0 errors -> PASS
+tb/tb_mux2.v:21: $finish called at 512000 (1ps)

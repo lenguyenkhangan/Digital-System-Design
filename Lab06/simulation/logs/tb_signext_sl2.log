@@ -1,0 +1,4 @@
+a=0005  SignImm=00000005  SignImm<<2=00000014
+a=fff7  SignImm=fffffff7  SignImm<<2=ffffffdc
+a=8000  SignImm=ffff8000  SignImm<<2=fffe0000
+signext + sl2: 65536 tests, 0 errors -> PASS

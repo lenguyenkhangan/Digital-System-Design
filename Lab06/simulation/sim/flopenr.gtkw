@@ -1,0 +1,9 @@
+[dumpfile] "flopenr.vcd"
+[timestart] 0
+@28
+tb_flopenr.clk
+tb_flopenr.reset
+tb_flopenr.en
+@22
+tb_flopenr.d[31:0]
+tb_flopenr.q[31:0]

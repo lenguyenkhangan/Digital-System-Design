@@ -1,0 +1,2 @@
+﻿adder: 1004 tests, 0 errors -> PASS
+tb/tb_adder.v:26: $finish called at 1004000 (1ps)

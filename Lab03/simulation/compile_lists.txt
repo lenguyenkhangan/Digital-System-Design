@@ -1,0 +1,60 @@
+Compile lists (ModelSim/Questa: vlog <files> ; vsim tb_<id> ; add wave * ; run -all)
+
+A1  : A1/A1_gates3.v  A1/tb_A1.v
+A2  : A2/A2_nand_universal.v  A2/tb_A2.v
+A3  : A3/A3_nor_universal.v  A3/tb_A3.v
+A4  : A4/A4_range_detect.v  A4/tb_A4.v
+A5  : A5/A5_pos_nor.v  A5/tb_A5.v
+A6  : A6/A6_majority.v  A6/tb_A6.v
+A7  : A7/A7_parity.v  A7/tb_A7.v
+A8  : A8/A8_tristate.v  A8/tb_A8.v
+B1  : B1/B1_ha_nand.v  B1/tb_B1.v
+B2  : B2/B2_fa_from_ha.v  B2/tb_B2.v
+B3  : B3/B3_fa_nand9.v  B3/tb_B3.v
+B4  : B4/B4_subtractors.v  B4/tb_B4.v
+B5a : B2/B2_fa_from_ha.v B5/B5_rca.v  B5/tb_B5a.v
+B5b : B2/B2_fa_from_ha.v B5/B5_rca.v  B5/tb_B5b.v
+B6  : B2/B2_fa_from_ha.v B6/B6_addsub4.v  B6/tb_B6.v
+B7  : B7/B7_cla4.v  B7/tb_B7.v
+B8  : B8/B8_comparator.v  B8/tb_B8.v
+B9  : B2/B2_fa_from_ha.v B9/B9_mult2x2.v  B9/tb_B9.v
+B10 : B2/B2_fa_from_ha.v B5/B5_rca.v B10/B10_mult4x4.v  B10/tb_B10.v
+B11 : B2/B2_fa_from_ha.v B5/B5_rca.v B11/B11_bcd_adder.v  B11/tb_B11.v
+B12 : B2/B2_fa_from_ha.v B12/B12_inc_neg.v  B12/tb_B12.v
+C1  : C1/C1_mux2.v  C1/tb_C1.v
+C2  : C1/C1_mux2.v C2/C2_mux4.v  C2/tb_C2.v
+C3a : C1/C1_mux2.v C2/C2_mux4.v C3/C3_mux8_16.v  C3/tb_C3a.v
+C3b : C1/C1_mux2.v C2/C2_mux4.v C3/C3_mux8_16.v  C3/tb_C3b.v
+C4  : C1/C1_mux2.v C2/C2_mux4.v C4/C4_mux_function.v  C4/tb_C4.v
+C5  : C5/C5_demux4.v  C5/tb_C5.v
+C6a : C6/C6_decoders.v  C6/tb_C6a.v
+C6b : C6/C6_decoders.v  C6/tb_C6b.v
+C6c : C6/C6_decoders.v  C6/tb_C6c.v
+C7  : C6/C6_decoders.v C7/C7_fa_decoder.v  C7/tb_C7.v
+C8a : C8/C8_encoders.v  C8/tb_C8a.v
+C8b : C8/C8_encoders.v  C8/tb_C8b.v
+C9  : C9/C9_seg7.v  C9/tb_C9.v
+C10 : C10/C10_gray.v  C10/tb_C10.v
+C11 : C1/C1_mux2.v C11/C11_shifter.v  C11/tb_C11.v
+C12 : B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v  C12/tb_C12.v
+D1  : D1/D1_sr_latch.v  D1/tb_D1.v
+D2  : D1/D1_sr_latch.v D2/D2_gated_latch.v  D2/tb_D2.v
+D3  : D1/D1_sr_latch.v D2/D2_gated_latch.v D3/D3_dff_ms.v  D3/tb_D3.v
+D4  : D4/D4_dff_6nand.v  D4/tb_D4.v
+D5  : D4/D4_dff_6nand.v D5/D5_jk_t_ff.v  D5/tb_D5.v
+E1  : C1/C1_mux2.v D4/D4_dff_6nand.v E1/E1_reg4.v  E1/tb_E1.v
+E2  : D4/D4_dff_6nand.v E2/E2_shift_sipo.v  E2/tb_E2.v
+E3  : C1/C1_mux2.v C2/C2_mux4.v D4/D4_dff_6nand.v E3/E3_univ_shift.v  E3/tb_E3.v
+E4  : D4/D4_dff_6nand.v E4/E4_ripple_cnt.v  E4/tb_E4.v
+E5  : D4/D4_dff_6nand.v D5/D5_jk_t_ff.v E5/E5_sync_cnt.v  E5/tb_E5.v
+E6  : D4/D4_dff_6nand.v D5/D5_jk_t_ff.v E6/E6_down_cnt_jk.v  E6/tb_E6.v
+E7  : D4/D4_dff_6nand.v D5/D5_jk_t_ff.v E7/E7_bcd_cnt.v  E7/tb_E7.v
+E8  : D4/D4_dff_6nand.v E8/E8_ring_johnson.v  E8/tb_E8.v
+E9  : D4/D4_dff_6nand.v E9/E9_seq_counter.v  E9/tb_E9.v
+E10 : D4/D4_dff_6nand.v E10/E10_gray_cnt.v  E10/tb_E10.v
+E11 : D4/D4_dff_6nand.v E11/E11_lfsr4.v  E11/tb_E11.v
+F1  : D4/D4_dff_6nand.v F1/F1_moore101.v  F1/tb_F1.v
+F2  : D4/D4_dff_6nand.v F2/F2_mealy101.v  F2/tb_F2.v
+F3  : B2/B2_fa_from_ha.v D4/D4_dff_6nand.v F3/F3_serial_adder.v  F3/tb_F3.v
+G1  : G1/G1_lab1_fixed.v  G1/tb_G1.v
+G2  : B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v D4/D4_dff_6nand.v E1/E1_reg4.v G2/G2_accumulator.v  G2/tb_G2.v

@@ -1,0 +1,1 @@
+instructions=20000 cycles=20004 stalls=0 flushes=0 CPI(incl. fill)=1.000

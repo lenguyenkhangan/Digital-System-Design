@@ -1,0 +1,7 @@
+ok  fetch: PC+4      pcen=1 alucontrol=010
+ok  decode: BTA      pcen=0 alucontrol=010
+ok  beq not taken    pcen=0 alucontrol=110
+ok  beq taken        pcen=1 alucontrol=110
+ok  R-type sub       pcen=0 alucontrol=110
+ok  sub, zero=1      pcen=0 alucontrol=110
+controller: 0 errors -> PASS

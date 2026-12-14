@@ -1,0 +1,6 @@
+ERROR instr 9: pc=00000000 expected 00000028
+ERROR pc 00000028: reg write $2=00000005, expected kind 1 $4=00000001
+ERROR instr 10: pc=00000004 expected 0000002c
+ERROR pc 0000002c: reg write $3=0000000c, expected kind 1 $7=0000000c
+ERROR instr 11: pc=00000008 expected 00000030
+ERROR pc 00000030: reg write $7=00000003, expected kind 1 $7=00000007

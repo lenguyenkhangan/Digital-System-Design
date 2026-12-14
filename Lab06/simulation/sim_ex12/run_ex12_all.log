@@ -1,0 +1,103 @@
+﻿======== LINT  (ex12.v)
+(verilator not installed on this PC -> iverilog -Wall used as the lint step)
+> iverilog -g2005 -Wall -s ex12 -o NUL ex12.v
+lint: exit code 0
+======== ASSEMBLE  (asm.py golden model, now with bne)
+asm.py bne.asm : 
+10 words, 15 instructions executed, 56 cycles, CPI = 3.733
+asm.py ex12_all.asm : 
+24 words, 25 instructions executed, 93 cycles, CPI = 3.720
+======== SIMULATION  tb_ex12 +cov  (DUT = ex12.v)
+---- bne (new bne program)
+15 instructions, 56 cycles, CPI = 3.733
+FSM coverage: state visits S0..S12:
+ S0:16 S1:15 S2:1 S3:0 S4:0 S5:1 S6:0 S7:0 S8:0 S9:10 S10:10 S11:0 S12:4
+states covered 7/13, transitions covered 9/19
+new state S12 BNEEX visited 4 times: bne taken 2, not taken 2
+0 errors -> PASS: all instructions work
+---- ex12_all (new bne program)
+25 instructions, 93 cycles, CPI = 3.720
+FSM coverage: state visits S0..S12:
+ S0:26 S1:25 S2:3 S3:1 S4:1 S5:2 S6:7 S7:7 S8:2 S9:7 S10:7 S11:1 S12:5
+states covered 13/13, transitions covered 19/19
+new state S12 BNEEX visited 5 times: bne taken 3, not taken 2
+0 errors -> PASS: all instructions work
+---- main (old program)
+16 instructions, 62 cycles, CPI = 3.875
+FSM coverage: state visits S0..S12:
+ S0:17 S1:16 S2:3 S3:1 S4:1 S5:2 S6:7 S7:7 S8:2 S9:3 S10:3 S11:1 S12:0
+states covered 12/13, transitions covered 17/19
+new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+0 errors -> PASS: all instructions work
+---- rtype (old program)
+8 instructions, 32 cycles, CPI = 4.000
+FSM coverage: state visits S0..S12:
+ S0:9 S1:8 S2:0 S3:0 S4:0 S5:0 S6:5 S7:5 S8:0 S9:3 S10:3 S11:0 S12:0
+states covered 6/13, transitions covered 7/19
+new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+0 errors -> PASS: all instructions work
+---- memtest (old program)
+8 instructions, 34 cycles, CPI = 4.250
+FSM coverage: state visits S0..S12:
+ S0:9 S1:8 S2:5 S3:2 S4:2 S5:3 S6:1 S7:1 S8:0 S9:2 S10:2 S11:0 S12:0
+states covered 10/13, transitions covered 13/19
+new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+0 errors -> PASS: all instructions work
+======== BUG INJECTION  (3 bugs in the new bne logic)
+---- bug1: pcen uses (bne & zero) instead of (bne & ~zero)
+     change: (bne & ~zero)  ->  (bne & zero)
+  bne       -> 32 errors -> FAIL
+      ASSERTION FAILED at 125: S12: PCEn != ~Zero (state S12)
+      ERROR instr 3: pc=0000001c expected 0000000c
+      ERROR pc 0000000c: reg write $4=00000001, expected kind 1 $4=00000000
+      (1 assertion failures in mips_monitor12)
+      new state S12 BNEEX visited 1 times: bne taken 0, not taken 1
+  ex12_all  -> 52 errors -> FAIL
+      ASSERTION FAILED at 315: S12: PCEn != ~Zero (state S12)
+      ERROR instr 8: pc=00000020 expected 00000024
+      ERROR pc 00000024: reg write $5=00000000, expected kind 1 $4=00000000
+      (2 assertion failures in mips_monitor12)
+      new state S12 BNEEX visited 2 times: bne taken 1, not taken 1
+  main      -> 0 errors -> PASS: all instructions work
+      new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+---- bug2: DECODE sends BNE to BEQEX (S8) instead of BNEEX (S12)
+     change: BNE:     nextstate = BNEEX;  ->  BNE:     nextstate = BEQEX;
+  bne       -> 31 errors -> FAIL
+      ERROR instr 3: pc=0000001c expected 0000000c
+      ERROR pc 0000000c: reg write $4=00000001, expected kind 1 $4=00000000
+      ERROR instr 4: pc=00000020 expected 00000010
+      new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+  ex12_all  -> 50 errors -> FAIL
+      ERROR instr 8: pc=00000020 expected 00000024
+      ERROR pc 00000024: reg write $5=00000000, expected kind 1 $4=00000000
+      ERROR instr 9: pc=00000024 expected 00000028
+      new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+  main      -> 0 errors -> PASS: all instructions work
+      new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+---- bug3: BNEEX ALUOp = 00 (add) instead of 01 (subtract)
+     change: BNEEX:   controls = 16'b0000101000_00_01_01;  ->  BNEEX:   controls = 16'b0000101000_00_01_00;
+  bne       -> 31 errors -> FAIL
+      ERROR instr 3: pc=0000001c expected 0000000c
+      ERROR pc 0000000c: reg write $4=00000001, expected kind 1 $4=00000000
+      ERROR instr 4: pc=00000020 expected 00000010
+      new state S12 BNEEX visited 1 times: bne taken 1, not taken 0
+  ex12_all  -> 0 errors -> PASS: all instructions work
+      new state S12 BNEEX visited 5 times: bne taken 3, not taken 2
+  main      -> 0 errors -> PASS: all instructions work
+      new state S12 BNEEX visited 0 times: bne taken 0, not taken 0
+======== SUMMARY: which test found which bug
+
+Bug  Program  Result           Assertions
+---  -------  ------           ----------
+bug1 bne      FAIL (found)              1
+bug1 ex12_all FAIL (found)              2
+bug1 main     PASS (not found)          0
+bug2 bne      FAIL (found)              0
+bug2 ex12_all FAIL (found)              0
+bug2 main     PASS (not found)          0
+bug3 bne      FAIL (found)              0
+bug3 ex12_all PASS (not found)          0
+bug3 main     PASS (not found)          0
+
+
+

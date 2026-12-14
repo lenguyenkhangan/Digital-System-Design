@@ -1,0 +1,11 @@
+[dumpfile] "mux4_wave.vcd"
+[timestart] 0
+*-24.000000 50000 -1
+@28
+tb_mux4_wave.s[1:0]
+@22
+tb_mux4_wave.d0[3:0]
+tb_mux4_wave.d1[3:0]
+tb_mux4_wave.d2[3:0]
+tb_mux4_wave.d3[3:0]
+tb_mux4_wave.y[3:0]

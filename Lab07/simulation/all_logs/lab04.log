@@ -1,0 +1,23 @@
+ok   add    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=010
+ok   sub    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=110
+ok   and    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=000
+ok   or     RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=001
+ok   slt    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=111
+ok   lw     RegWrite=1 RegDst=0 ALUSrc=1 Branch=0 MemWrite=0 MemtoReg=1 Jump=0 ALUControl=010
+ok   sw     RegWrite=0 RegDst=0 ALUSrc=1 Branch=0 MemWrite=1 MemtoReg=0 Jump=0 ALUControl=010
+ok   beq    RegWrite=0 RegDst=0 ALUSrc=0 Branch=1 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=110
+ok   addi   RegWrite=1 RegDst=0 ALUSrc=1 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=010
+ok   j      RegWrite=0 RegDst=0 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=1 ALUControl=010
+ok   nop    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=010
+PASS tb_decoders
+cyc  D     | E: RegW MtoR ASrc RDst ALUCtl | M: RegW MtoR MemW | W: RegW MtoR | Br J PCSrc
+ 1   lw    |      1    0    0    1   010    |      0    0    0   |      0    0   |  0 0  0          ok
+ 2   sub   |      1    1    1    0   010    |      1    0    0   |      0    0   |  0 0  0          ok
+ 3   sw    |      1    0    0    1   110    |      1    1    0   |      1    0   |  0 0  0          ok
+ 4   addi  |      0    0    1    0   010    |      1    0    0   |      1    1   |  0 0  0          ok
+ 5   beq   |      1    0    1    0   010    |      0    0    1   |      1    0   |  1 0  1          ok
+ 6   slt   |      0    0    0    0   110    |      1    0    0   |      0    0   |  0 0  0          ok
+ 7   j     |      0    0    0    0   000    |      0    0    0   |      1    0   |  0 1  0          ok
+ 8   nop   |      0    0    0    0   010    |      0    0    0   |      0    0   |  0 0  0          ok
+ 9   nop   |      1    0    0    1   010    |      0    0    0   |      0    0   |  0 0  0          ok
+PASS tb_controller

@@ -1,0 +1,10 @@
+﻿VCD info: dumpfile flopenr.vcd opened for output.
+12000 q=00000000  qe=00000000  ok
+22000 q=00000004  qe=00000004  ok
+25000 q=00000004  qe=00000004  ok
+32000 q=00000044  qe=00000044  ok
+42000 q=00000088  qe=00000044  ok
+52000 q=00000088  qe=00000088  ok
+53000 q=00000000  qe=00000000  ok
+flopr/flopenr: 0 errors -> PASS
+tb/tb_flopenr.v:27: $finish called at 53000 (1ps)

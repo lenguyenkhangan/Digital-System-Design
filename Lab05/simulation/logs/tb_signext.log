@@ -1,0 +1,7 @@
+﻿imm=0005  signext=00000005  sl2=00000014         ok
+imm=7fff  signext=00007fff  sl2=0001fffc         ok
+imm=fff7  signext=fffffff7  sl2=ffffffdc         ok
+imm=8000  signext=ffff8000  sl2=fffe0000         ok
+imm=0001  signext=00000001  sl2=00000004         ok
+signext/sl2: 0 errors -> PASS
+tb/tb_signext.v:25: $finish called at 5000 (1ps)
