@@ -1,0 +1,25 @@
+[*] wave_step6.gtkw - Lab 12, riscvtest_nops on step 6 (Figure 12.3)
+[timestart] 0
+[size] 1400 700
+[pos] -1 -1
+*-17.000000 50000 -1
+@28
+tb_top.clk
+tb_top.reset
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.PCF[31:0]
+tb_top.dut.rv.dp.InstrD[31:0]
+@28
+tb_top.dut.rv.RegWriteW
+tb_top.dut.rv.ResultSrcW[1:0]
+@24
+tb_top.dut.rv.RdW[4:0]
+@22
+tb_top.dut.rv.dp.ResultW[31:0]
+@28
+tb_top.MemWriteM
+@22
+tb_top.DataAdrM[31:0]
+tb_top.WriteDataM[31:0]

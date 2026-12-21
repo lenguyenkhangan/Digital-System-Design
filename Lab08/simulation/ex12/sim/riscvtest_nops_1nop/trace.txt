@@ -1,0 +1,43 @@
+0000 addi x2,x0,5           W@5    x2=5
+0004 addi x3,x0,12          W@6    x3=12
+0008 nop                    W@7    
+000C nop                    W@8    
+0010 addi x7,x3,-9          W@9    x7=3
+0014 nop                    W@10   
+0018 nop                    W@11   
+001C or x4,x7,x2            W@12   x4=7
+0020 nop                    W@13   
+0024 nop                    W@14   
+0028 and x5,x3,x4           W@15   x5=4
+002C nop                    W@16   
+0030 nop                    W@17   
+0034 add x5,x5,x4           W@18   x5=11
+0038 nop                    W@19   
+003C nop                    W@20   
+0040 beq x5,x7,+100         W@21   
+0044 slt x4,x3,x4           W@22   x4=0
+0048 nop                    W@23   
+004C nop                    W@24   
+0050 beq x4,x0,+12          W@25   taken -> 005C
+005C slt x4,x7,x2           W@28   x4=1
+0060 nop                    W@29   
+0064 nop                    W@30   
+0068 add x7,x4,x5           W@31   x7=12
+006C nop                    W@32   
+0070 nop                    W@33   
+0074 sub x7,x7,x2           W@34   x7=7
+0078 nop                    W@35   
+007C nop                    W@36   
+0080 sw x7,84(x3)           W@37   M[96]=7
+0084 lw x2,96(x0)           W@38   x2=7
+0088 nop                    W@39   
+008C nop                    W@40   
+0090 add x9,x2,x5           W@41   x9=18
+0094 jal x3,+16             W@42   x3=152  taken -> 00A4
+00A4 add x2,x2,x9           W@45   x2=25
+00A8 nop                    W@46   
+00AC nop                    W@47   
+00B0 sw x2,32(x3)           W@48   M[184]=25
+00B4 beq x2,x2,+0           W@49   taken -> 00B4
+
+41 instructions, last one in Writeback in cycle 49, 0 stall cycles, 4 flushed slots, CPI = 1.098

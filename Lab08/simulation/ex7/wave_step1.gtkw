@@ -1,0 +1,15 @@
+[timestart] 0
+[size] 1400 600
+*-12.000000 0
+@28
+tb_step1.clk
+tb_step1.reset
+@22
+tb_step1.PCF[31:0]
+tb_step1.InstrF[31:0]
+tb_step1.PCPlus4F[31:0]
+@28
+tb_step1.PCSrcE
+@22
+tb_step1.PCTargetE[31:0]
+tb_step1.dut.PCNextF[31:0]

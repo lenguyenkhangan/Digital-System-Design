@@ -1,0 +1,24 @@
+0000 addi x1,x0,40          W@5    x1=40
+0004 addi x2,x0,7           W@6    x2=7
+0008 sw x2,0(x1)            W@7    M[40]=7
+000C addi x3,x0,9           W@8    x3=9
+0010 sw x3,4(x1)            W@9    M[44]=9
+0014 sw x1,12(x1)           W@10   M[52]=40
+0018 lw x4,0(x1)            W@11   x4=7
+001C add x5,x4,x2           W@13   x5=14  (after 1 stall)
+0020 lw x6,4(x1)            W@14   x6=9
+0024 sub x7,x2,x6           W@16   x7=-2  (after 1 stall)
+0028 lw x8,0(x1)            W@17   x8=7
+002C sw x8,8(x1)            W@19   M[48]=7  (after 1 stall)
+0030 lw x9,8(x1)            W@20   x9=7
+0034 nop                    W@21   
+0038 add x10,x9,x9          W@22   x10=14
+003C lw x11,12(x1)          W@23   x11=40
+0040 lw x12,4(x11)          W@25   x12=9  (after 1 stall)
+0044 lw x0,0(x1)            W@26   
+0048 add x13,x0,x2          W@28   x13=7  (after 1 stall)
+004C sw x12,16(x1)          W@29   M[56]=9
+0050 sw x5,20(x1)           W@30   M[60]=14
+0054 beq x0,x0,+0           W@31   taken -> 0054
+
+22 instructions, last one in Writeback in cycle 31, 5 stall cycles, 0 flushed slots, CPI = 1.227

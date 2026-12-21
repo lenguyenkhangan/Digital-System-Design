@@ -1,0 +1,28 @@
+[*] wave_fwd.gtkw - riscvtest_fwd on step 7, cycles 4-11 (Figure 13.2, Table 13.1)
+[timestart] 40000
+[size] 1400 750
+[pos] -1 -1
+*-16.000000 40000 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.InstrD[31:0]
+@24
+tb_top.dut.rv.Rs1E[4:0]
+tb_top.dut.rv.Rs2E[4:0]
+tb_top.dut.rv.RdM[4:0]
+tb_top.dut.rv.RdW[4:0]
+@28
+tb_top.dut.rv.RegWriteM
+tb_top.dut.rv.RegWriteW
+tb_top.dut.rv.ForwardAE[1:0]
+tb_top.dut.rv.ForwardBE[1:0]
+@22
+tb_top.dut.rv.dp.RD1E[31:0]
+tb_top.dut.rv.dp.ALUResultM[31:0]
+tb_top.dut.rv.dp.ResultW[31:0]
+tb_top.dut.rv.dp.SrcAE[31:0]
+tb_top.dut.rv.dp.SrcBE[31:0]
+tb_top.dut.rv.dp.ALUResultE[31:0]

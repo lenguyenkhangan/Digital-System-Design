@@ -1,0 +1,31 @@
+[*] wave_br.gtkw - riscvtest_br: stall in cycle 18 (lw x2 -> add x9), ForwardAE = 01 in cycle 20
+[timestart] 160000
+[size] 1400 750
+[pos] -1 -1
+*-16.000000 160000 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.PCF[31:0]
+tb_top.dut.rv.dp.InstrD[31:0]
+@24
+tb_top.dut.rv.Rs1D[4:0]
+tb_top.dut.rv.Rs2D[4:0]
+tb_top.dut.rv.RdE[4:0]
+@28
+tb_top.dut.rv.ResultSrcE0
+tb_top.dut.rv.StallF
+tb_top.dut.rv.StallD
+tb_top.dut.rv.FlushE
+tb_top.dut.rv.PCSrcE
+tb_top.dut.rv.ForwardAE[1:0]
+tb_top.dut.rv.ForwardBE[1:0]
+@22
+tb_top.dut.rv.dp.SrcAE[31:0]
+tb_top.dut.rv.dp.SrcBE[31:0]
+tb_top.dut.rv.dp.ALUResultE[31:0]
+tb_top.dut.rv.dp.ResultW[31:0]
+@24
+tb_top.dut.rv.RdW[4:0]

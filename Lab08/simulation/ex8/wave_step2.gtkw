@@ -1,0 +1,18 @@
+[timestart] 0
+[size] 1400 650
+*-12.000000 0
+@28
+tb_step2.clk
+tb_step2.reset
+@22
+tb_step2.PCF[31:0]
+tb_step2.InstrF[31:0]
+tb_step2.PCD[31:0]
+tb_step2.InstrD[31:0]
+@24
+tb_step2.Rs1D[4:0]
+tb_step2.Rs2D[4:0]
+tb_step2.RdD[4:0]
+@22
+tb_step2.RD1D[31:0]
+tb_step2.RD2D[31:0]

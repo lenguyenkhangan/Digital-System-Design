@@ -1,0 +1,40 @@
+0000 addi x1,x0,0           W@5    x1=0
+0004 addi x2,x0,1           W@6    x2=1
+0008 addi x3,x0,11          W@7    x3=11
+000C add x1,x1,x2           W@8    x1=1
+0010 addi x2,x2,1           W@9    x2=2
+0014 bne x2,x3,-8           W@10   taken -> 000C
+000C add x1,x1,x2           W@13   x1=3
+0010 addi x2,x2,1           W@14   x2=3
+0014 bne x2,x3,-8           W@15   taken -> 000C
+000C add x1,x1,x2           W@18   x1=6
+0010 addi x2,x2,1           W@19   x2=4
+0014 bne x2,x3,-8           W@20   taken -> 000C
+000C add x1,x1,x2           W@23   x1=10
+0010 addi x2,x2,1           W@24   x2=5
+0014 bne x2,x3,-8           W@25   taken -> 000C
+000C add x1,x1,x2           W@28   x1=15
+0010 addi x2,x2,1           W@29   x2=6
+0014 bne x2,x3,-8           W@30   taken -> 000C
+000C add x1,x1,x2           W@33   x1=21
+0010 addi x2,x2,1           W@34   x2=7
+0014 bne x2,x3,-8           W@35   taken -> 000C
+000C add x1,x1,x2           W@38   x1=28
+0010 addi x2,x2,1           W@39   x2=8
+0014 bne x2,x3,-8           W@40   taken -> 000C
+000C add x1,x1,x2           W@43   x1=36
+0010 addi x2,x2,1           W@44   x2=9
+0014 bne x2,x3,-8           W@45   taken -> 000C
+000C add x1,x1,x2           W@48   x1=45
+0010 addi x2,x2,1           W@49   x2=10
+0014 bne x2,x3,-8           W@50   taken -> 000C
+000C add x1,x1,x2           W@53   x1=55
+0010 addi x2,x2,1           W@54   x2=11
+0014 bne x2,x3,-8           W@55   
+0018 sw x1,0(x0)            W@56   M[0]=55
+001C bne x1,x1,+8           W@57   
+0020 beq x1,x1,+8           W@58   taken -> 0028
+0028 sw x2,4(x0)            W@61   M[4]=11
+002C beq x0,x0,+0           W@62   taken -> 002C
+
+38 instructions, last one in Writeback in cycle 62, 0 stall cycles, 20 flushed slots, CPI = 1.526

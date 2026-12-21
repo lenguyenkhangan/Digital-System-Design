@@ -1,0 +1,15 @@
+[timestart] 0
+[size] 1400 600
+*-9.000000 35000
+[treeopen] tb_mem.
+@22
+tb_mem.pc[31:0]
+tb_mem.instr[31:0]
+@28
+tb_mem.clk
+tb_mem.we
+@24
+tb_mem.a[31:0]
+tb_mem.wd[31:0]
+@22
+tb_mem.rd[31:0]

@@ -1,0 +1,18 @@
+0000 addi x1,x0,10          W@5    x1=10
+0004 addi x2,x1,5           W@6    x2=15
+0008 add x3,x1,x2           W@7    x3=25
+000C sub x4,x3,x1           W@8    x4=15
+0010 addi x1,x0,1           W@9    x1=1
+0014 addi x1,x1,2           W@10   x1=3
+0018 add x5,x1,x1           W@11   x5=6
+001C or x6,x5,x4            W@12   x6=15
+0020 addi x0,x6,1           W@13   
+0024 add x7,x0,x6           W@14   x7=15
+0028 sw x7,0(x0)            W@15   M[0]=15
+002C andi x8,x7,12          W@16   x8=12
+0030 sw x5,4(x8)            W@17   M[16]=6
+0034 slt x9,x8,x7           W@18   x9=1
+0038 sw x9,8(x0)            W@19   M[8]=1
+003C beq x0,x0,+0           W@20   taken -> 003C
+
+16 instructions, last one in Writeback in cycle 20, 0 stall cycles, 0 flushed slots, CPI = 1.000

@@ -1,0 +1,19 @@
+[timestart] 150000
+[size] 1400 650
+*-10.000000 180000
+@28
+tb_step5.clk
+@22
+tb_step5.PCPlus4M[31:0]
+@28
+tb_step5.MemWriteM
+@22
+tb_step5.ALUResultM[31:0]
+tb_step5.WriteDataM[31:0]
+tb_step5.ReadDataM[31:0]
+@28
+tb_step5.RegWriteM
+@24
+tb_step5.RdM[4:0]
+@28
+tb_step5.ResultSrcM[1:0]

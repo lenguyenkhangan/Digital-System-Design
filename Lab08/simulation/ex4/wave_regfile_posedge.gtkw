@@ -1,0 +1,15 @@
+[timestart] 320000
+[size] 1400 600
+*-9.000000 340000
+[treeopen] tb_regfile.
+@28
+tb_regfile.clk
+tb_regfile.we3
+@24
+tb_regfile.a3[4:0]
+@22
+tb_regfile.wd3[31:0]
+@24
+tb_regfile.a1[4:0]
+@22
+tb_regfile.rd1[31:0]

@@ -1,0 +1,26 @@
+[*] wave_board.gtkw - tb_board: one CPU clock per STEP press, hazard LEDs, done
+[timestart] 0
+[size] 1400 750
+[pos] -1 -1
+@28
+tb_board.btn_reset
+tb_board.btn_step
+tb_board.dut.cpu_clk
+@24
+tb_board.dut.cycles[31:0]
+@22
+tb_board.dut.PCF[31:0]
+tb_board.dut.InstrD[31:0]
+@28
+tb_board.dut.ForwardAE[1:0]
+tb_board.dut.ForwardBE[1:0]
+tb_board.dut.FlushE
+tb_board.dut.FlushD
+tb_board.dut.StallD
+tb_board.memwrite_led
+tb_board.done_led
+@24
+tb_board.sel[2:0]
+tb_board.addr[4:0]
+@22
+tb_board.value[31:0]

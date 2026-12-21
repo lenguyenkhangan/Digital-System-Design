@@ -1,0 +1,31 @@
+[*] wave_ext.gtkw - extended processor: bne (BneE, ZeroE) and jalr (JalrE, target = ALUResultE)
+[timestart] 0
+[size] 1400 800
+[pos] -1 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.PCF[31:0]
+tb_top.dut.rv.dp.InstrD[31:0]
+tb_top.dut.rv.dp.PCE[31:0]
+@28
+tb_top.dut.rv.c.BranchE
+tb_top.dut.rv.c.BneE
+tb_top.dut.rv.ZeroE
+tb_top.dut.rv.JalrE
+tb_top.dut.rv.PCSrcE
+@22
+tb_top.dut.rv.dp.ALUResultE[31:0]
+tb_top.dut.rv.dp.BranchTargetE[31:0]
+tb_top.dut.rv.dp.PCTargetE[31:0]
+@28
+tb_top.dut.rv.StallD
+tb_top.dut.rv.FlushD
+tb_top.dut.rv.FlushE
+tb_top.dut.rv.ForwardAE[1:0]
+@24
+tb_top.dut.rv.RdW[4:0]
+@22
+tb_top.dut.rv.dp.ResultW[31:0]

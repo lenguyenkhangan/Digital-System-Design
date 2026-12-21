@@ -1,0 +1,14 @@
+﻿VCD info: dumpfile logs/tb_lab8_ex3.vcd opened for output.
+--- Table 3.1 (board test) ---
+ok   SW8..6=000 a= 3 b= 2 | HEX7..0 = 03 02 0005  zero=0
+ok   SW8..6=001 a= 3 b= 3 | HEX7..0 = 03 03 0000  zero=1
+ok   SW8..6=001 a= 1 b= 3 | HEX7..0 = 01 03 fffe  zero=0
+ok   SW8..6=101 a=-4 b= 1 | HEX7..0 = fc 01 0001  zero=0
+ok   SW8..6=101 a= 1 b=-4 | HEX7..0 = 01 fc 0000  zero=1
+ok   SW8..6=010 a= 3 b=-2 | HEX7..0 = 03 fe 0002  zero=0
+ok   SW8..6=011 a=-3 b= 2 | HEX7..0 = fd 02 ffff  zero=0
+--- all a, b in -4..3 for add, sub, and, or, slt ---
+     320 cases checked
+Errors = 0
+PASS tb_lab8_ex3
+tb/tb_lab8_ex3.v:84: $finish called at 3270000 (1ps)

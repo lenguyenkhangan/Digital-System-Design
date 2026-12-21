@@ -1,0 +1,14 @@
+﻿VCD info: dumpfile logs/tb_lab8_ex1.vcd opened for output.
+--- Table H1.1 (one STEP press per row) ---
+ok   edge 1    : en=1 clr=0 d=aa | flopr=aa flopenr=aa floprc=aa flopenrc=aa
+ok   edge 2    : en=0 clr=0 d=55 | flopr=55 flopenr=aa floprc=55 flopenrc=aa
+ok   edge 3    : en=1 clr=1 d=77 | flopr=77 flopenr=77 floprc=00 flopenrc=00
+ok   edge 4    : en=0 clr=1 d=99 | flopr=99 flopenr=77 floprc=00 flopenrc=00
+ok   edge 5    : en=1 clr=0 d=3c | flopr=3c flopenr=3c floprc=3c flopenrc=3c
+--- manual steps (lab1_demo) ---
+ok   d=03 en=1 : en=1 clr=0 d=03 | flopr=03 flopenr=03 floprc=03 flopenrc=03
+ok   stall     : en=0 clr=0 d=05 | flopr=05 flopenr=03 floprc=05 flopenrc=03
+ok   clr > en  : en=0 clr=1 d=07 | flopr=07 flopenr=03 floprc=00 flopenrc=00
+Errors = 0
+PASS tb_lab8_ex1
+tb/tb_lab8_ex1.v:75: $finish called at 15990000 (1ps)

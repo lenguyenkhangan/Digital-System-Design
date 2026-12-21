@@ -1,0 +1,17 @@
+[timestart] 0
+[size] 1400 600
+*-6.000000 0
+@22
+tb_decoders.op[6:0]
+tb_decoders.funct3[2:0]
+@28
+tb_decoders.funct7b5
+tb_decoders.RegWrite
+tb_decoders.ImmSrc[1:0]
+tb_decoders.ALUSrc
+tb_decoders.MemWrite
+tb_decoders.ResultSrc[1:0]
+tb_decoders.Branch
+tb_decoders.Jump
+tb_decoders.ALUOp[1:0]
+tb_decoders.ALUControl[2:0]

@@ -1,0 +1,7 @@
+ERROR cycle 10: got   M[0] <- 00000001
+                 expected M[0] <- 00000037 in cycle 55
+ERROR cycle 14: got   M[0] <- 00000000
+                 expected M[4] <- 0000000b in cycle 60
+ERROR cycle 15: got   M[4] <- 00000002
+FAIL sim/ext_t4_bne : 3 errors, 5 of 23 writes and 3 of 2 stores seen
+tb/tb_top.v:89: $finish called at 640000 (1ps)

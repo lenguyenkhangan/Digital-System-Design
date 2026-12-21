@@ -1,0 +1,47 @@
+0000 addi x2,x0,252         W@5    x2=252
+0004 addi x10,x0,6          W@6    x10=6
+0008 jal x1,+24             W@7    x1=12  taken -> 0020
+0020 addi x5,x0,0           W@10   x5=0
+0024 add x5,x5,x10          W@11   x5=6
+0028 addi x10,x10,-1        W@12   x10=5
+002C bne x10,x0,-8          W@13   taken -> 0024
+0024 add x5,x5,x10          W@16   x5=11
+0028 addi x10,x10,-1        W@17   x10=4
+002C bne x10,x0,-8          W@18   taken -> 0024
+0024 add x5,x5,x10          W@21   x5=15
+0028 addi x10,x10,-1        W@22   x10=3
+002C bne x10,x0,-8          W@23   taken -> 0024
+0024 add x5,x5,x10          W@26   x5=18
+0028 addi x10,x10,-1        W@27   x10=2
+002C bne x10,x0,-8          W@28   taken -> 0024
+0024 add x5,x5,x10          W@31   x5=20
+0028 addi x10,x10,-1        W@32   x10=1
+002C bne x10,x0,-8          W@33   taken -> 0024
+0024 add x5,x5,x10          W@36   x5=21
+0028 addi x10,x10,-1        W@37   x10=0
+002C bne x10,x0,-8          W@38   
+0030 addi x10,x5,0          W@39   x10=21
+0034 sw x1,-4(x2)           W@40   M[248]=12
+0038 lw x6,-4(x2)           W@41   x6=12
+003C jalr x0,0(x6)          W@43   taken -> 000C  (after 1 stall)
+000C sw x10,0(x0)           W@46   M[0]=21
+0010 addi x10,x0,3          W@47   x10=3
+0014 jal x1,+12             W@48   x1=24  taken -> 0020
+0020 addi x5,x0,0           W@51   x5=0
+0024 add x5,x5,x10          W@52   x5=3
+0028 addi x10,x10,-1        W@53   x10=2
+002C bne x10,x0,-8          W@54   taken -> 0024
+0024 add x5,x5,x10          W@57   x5=5
+0028 addi x10,x10,-1        W@58   x10=1
+002C bne x10,x0,-8          W@59   taken -> 0024
+0024 add x5,x5,x10          W@62   x5=6
+0028 addi x10,x10,-1        W@63   x10=0
+002C bne x10,x0,-8          W@64   
+0030 addi x10,x5,0          W@65   x10=6
+0034 sw x1,-4(x2)           W@66   M[248]=24
+0038 lw x6,-4(x2)           W@67   x6=24
+003C jalr x0,0(x6)          W@69   taken -> 0018  (after 1 stall)
+0018 sw x10,4(x0)           W@72   M[4]=6
+001C beq x0,x0,+0           W@73   taken -> 001C
+
+45 instructions, last one in Writeback in cycle 73, 2 stall cycles, 22 flushed slots, CPI = 1.533

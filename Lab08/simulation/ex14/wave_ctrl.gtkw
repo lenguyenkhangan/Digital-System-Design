@@ -1,0 +1,31 @@
+[*] wave_ctrl.gtkw - riscvtest: cycle 11 beq taken (PCSrcE=1) but addi x5,x0,0 is not flushed -> x5 <- 0 in cycle 14
+[timestart] 100000
+[size] 1400 750
+[pos] -1 -1
+*-16.000000 100000 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.PCF[31:0]
+tb_top.dut.rv.dp.InstrD[31:0]
+@24
+tb_top.dut.rv.Rs1D[4:0]
+tb_top.dut.rv.Rs2D[4:0]
+tb_top.dut.rv.RdE[4:0]
+@28
+tb_top.dut.rv.ResultSrcE0
+tb_top.dut.rv.StallF
+tb_top.dut.rv.StallD
+tb_top.dut.rv.FlushE
+tb_top.dut.rv.PCSrcE
+tb_top.dut.rv.ForwardAE[1:0]
+tb_top.dut.rv.ForwardBE[1:0]
+@22
+tb_top.dut.rv.dp.SrcAE[31:0]
+tb_top.dut.rv.dp.SrcBE[31:0]
+tb_top.dut.rv.dp.ALUResultE[31:0]
+tb_top.dut.rv.dp.ResultW[31:0]
+@24
+tb_top.dut.rv.RdW[4:0]

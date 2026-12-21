@@ -1,0 +1,10 @@
+0000 addi x6,x0,20          W@5    x6=20
+0004 jalr x1,1(x6)          W@6    x1=8  taken -> 0014
+0014 jal x7,+4              W@9    x7=24  taken -> 0018
+0018 addi x10,x0,7          W@12   x10=7
+001C jalr x0,0(x1)          W@13   taken -> 0008
+0008 sw x1,0(x0)            W@16   M[0]=8
+000C sw x7,4(x0)            W@17   M[4]=24
+0010 beq x0,x0,+0           W@18   taken -> 0010
+
+8 instructions, last one in Writeback in cycle 18, 0 stall cycles, 6 flushed slots, CPI = 1.750

@@ -1,0 +1,24 @@
+[*] wave_hazard.gtkw - Lab 12 Part B, riscvtest WITHOUT nops on step 6 (Figure 12.4)
+[timestart] 0
+[size] 1400 700
+[pos] -1 -1
+*-16.000000 90000 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.PCF[31:0]
+tb_top.dut.rv.dp.InstrD[31:0]
+@24
+tb_top.dut.rv.Rs1E[4:0]
+@22
+tb_top.dut.rv.dp.SrcAE[31:0]
+tb_top.dut.rv.dp.SrcBE[31:0]
+tb_top.dut.rv.dp.ALUResultE[31:0]
+@28
+tb_top.dut.rv.RegWriteW
+@24
+tb_top.dut.rv.RdW[4:0]
+@22
+tb_top.dut.rv.dp.ResultW[31:0]

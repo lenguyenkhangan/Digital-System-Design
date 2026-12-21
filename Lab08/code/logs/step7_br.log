@@ -1,0 +1,9 @@
+ERROR cycle 21: got   x9 <- 0000006b
+                 expected x9 <- 00000012 in cycle 22
+ERROR cycle 22: got   x3 <- 0000004c
+                 expected x3 <- 0000004c in cycle 23
+ERROR cycle 25: got   x2 <- 00000072
+                 expected x2 <- 00000019 in cycle 26
+ERROR cycle 25: got   M[108] <- 00000072
+                 expected M[108] <- 00000019 in cycle 26
+FAIL sim/riscvtest_br : 4 errors, 14 of 14 writes and 2 of 2 stores seen

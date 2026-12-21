@@ -1,0 +1,22 @@
+[timestart] 0
+[size] 1400 700
+*-7.000000 0
+@24
+tb_hazard.Rs1D[4:0]
+tb_hazard.Rs2D[4:0]
+tb_hazard.Rs1E[4:0]
+tb_hazard.Rs2E[4:0]
+tb_hazard.RdE[4:0]
+tb_hazard.RdM[4:0]
+tb_hazard.RdW[4:0]
+@28
+tb_hazard.PCSrcE
+tb_hazard.ResultSrcE0
+tb_hazard.RegWriteM
+tb_hazard.RegWriteW
+tb_hazard.ForwardAE[1:0]
+tb_hazard.ForwardBE[1:0]
+tb_hazard.StallF
+tb_hazard.StallD
+tb_hazard.FlushD
+tb_hazard.FlushE

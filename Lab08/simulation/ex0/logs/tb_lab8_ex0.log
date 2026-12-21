@@ -1,0 +1,6 @@
+﻿VCD info: dumpfile logs/tb_lab8_ex0.vcd opened for output.
+ok   SW9..0=0000001010 -> LEDR9..0=0000001010, digits show 00a
+ok   SW9..0=1111111111 -> LEDR9..0=1111111111, digits show 3ff
+1024 values checked, Errors = 0
+PASS tb_lab8_ex0
+tb/tb_lab8_ex0.v:44: $finish called at 10240000 (1ps)

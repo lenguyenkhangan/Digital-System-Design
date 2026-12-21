@@ -1,0 +1,28 @@
+[*] wave_t1.gtkw - t1_forward on step 7 (cycle 9: Memory wins, cycle 11: x0 not forwarded)
+[timestart] 80000
+[size] 1400 750
+[pos] -1 -1
+*-16.000000 80000 -1
+@28
+tb_top.clk
+@24
+tb_top.cycle
+@22
+tb_top.dut.rv.dp.InstrD[31:0]
+@24
+tb_top.dut.rv.Rs1E[4:0]
+tb_top.dut.rv.Rs2E[4:0]
+tb_top.dut.rv.RdM[4:0]
+tb_top.dut.rv.RdW[4:0]
+@28
+tb_top.dut.rv.RegWriteM
+tb_top.dut.rv.RegWriteW
+tb_top.dut.rv.ForwardAE[1:0]
+tb_top.dut.rv.ForwardBE[1:0]
+@22
+tb_top.dut.rv.dp.RD1E[31:0]
+tb_top.dut.rv.dp.ALUResultM[31:0]
+tb_top.dut.rv.dp.ResultW[31:0]
+tb_top.dut.rv.dp.SrcAE[31:0]
+tb_top.dut.rv.dp.SrcBE[31:0]
+tb_top.dut.rv.dp.ALUResultE[31:0]

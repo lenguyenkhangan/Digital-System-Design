@@ -1,0 +1,29 @@
+[timestart] 0
+[size] 1400 700
+*-10.000000 0
+@28
+tb_controller.clk
+tb_controller.reset
+tb_controller.FlushE
+tb_controller.ZeroE
+@22
+tb_controller.instrD[31:0]
+@28
+tb_controller.ImmSrcD[1:0]
+@200
+-Execute
+@28
+tb_controller.ALUControlE[2:0]
+tb_controller.ALUSrcE
+tb_controller.ResultSrcE0
+tb_controller.PCSrcE
+@200
+-Memory
+@28
+tb_controller.MemWriteM
+tb_controller.RegWriteM
+@200
+-Writeback
+@28
+tb_controller.RegWriteW
+tb_controller.ResultSrcW[1:0]

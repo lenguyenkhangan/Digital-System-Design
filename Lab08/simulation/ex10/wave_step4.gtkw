@@ -1,0 +1,21 @@
+[timestart] 150000
+[size] 1400 700
+*-10.000000 200000
+@28
+tb_step4.clk
+@22
+tb_step4.PCF[31:0]
+tb_step4.InstrD[31:0]
+tb_step4.PCE[31:0]
+@28
+tb_step4.ALUControlE[2:0]
+tb_step4.ALUSrcE
+@22
+tb_step4.SrcAE[31:0]
+tb_step4.SrcBE[31:0]
+tb_step4.ALUResultE[31:0]
+@28
+tb_step4.ZeroE
+tb_step4.PCSrcE
+@22
+tb_step4.PCTargetE[31:0]

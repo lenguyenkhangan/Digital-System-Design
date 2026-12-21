@@ -1,0 +1,19 @@
+[timestart] 130000
+[size] 1400 700
+*-10.000000 130000
+@28
+tb_step3.clk
+@22
+tb_step3.InstrD[31:0]
+@28
+tb_step3.ImmSrcD[1:0]
+@22
+tb_step3.ImmExtD[31:0]
+@28
+tb_step3.RegWriteD
+tb_step3.ALUSrcD
+tb_step3.MemWriteD
+tb_step3.ResultSrcD[1:0]
+tb_step3.BranchD
+tb_step3.JumpD
+tb_step3.ALUControlD[2:0]

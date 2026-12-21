@@ -1,0 +1,25 @@
+﻿VCD info: dumpfile logs/tb_lab8_ex2.vcd opened for output.
+--- Table H2.1 ---
+ok   SW5..2= 0 SW1..0=00      addi x2,x0,5       (I) ImmExt=00000005 (5) LEDR9=0
+ok   SW5..2= 1 SW1..0=00      addi x7,x3,-9      (I) ImmExt=fffffff7 (-9) LEDR9=1
+ok   SW5..2= 2 SW1..0=00      lw x2,96(x0)       (I) ImmExt=00000060 (96) LEDR9=0
+ok   SW5..2= 3 SW1..0=01      sw x7,84(x3)       (S) ImmExt=00000054 (84) LEDR9=0
+ok   SW5..2= 4 SW1..0=01      sw x2,0x20(x3)     (S) ImmExt=00000020 (32) LEDR9=0
+ok   SW5..2= 5 SW1..0=10      beq x5,x7,+48      (B) ImmExt=00000030 (48) LEDR9=0
+ok   SW5..2= 6 SW1..0=10      beq x4,x0,+8       (B) ImmExt=00000008 (8) LEDR9=0
+ok   SW5..2= 7 SW1..0=10      beq x2,x2,-4       (B) ImmExt=fffffffc (-4) LEDR9=1
+ok   SW5..2= 8 SW1..0=11      jal x3,+8          (J) ImmExt=00000008 (8) LEDR9=0
+ok   SW5..2= 9 SW1..0=11      jal x1,-8          (J) ImmExt=fffffff8 (-8) LEDR9=1
+--- wrong ImmSrc (decoder error) ---
+ok   SW5..2= 7 SW1..0=00     beq x2,x2,-4 as I-type  ImmExt=ffffffe2 (-30) LEDR9=1
+--- extreme immediates ---
+ok   SW5..2=10 SW1..0=00      addi x3,x0,12      (I) ImmExt=0000000c (12) LEDR9=0
+ok   SW5..2=11 SW1..0=00      addi x2,x0,1       (I) ImmExt=00000001 (1) LEDR9=0
+ok   SW5..2=12 SW1..0=00      addi imm = -2048   (I) ImmExt=fffff800 (-2048) LEDR9=1
+ok   SW5..2=13 SW1..0=00      addi imm = +2047   (I) ImmExt=000007ff (2047) LEDR9=0
+ok   SW5..2=14 SW1..0=10      beq  imm = -4096   (B) ImmExt=fffff000 (-4096) LEDR9=1
+ok   SW5..2=15 SW1..0=11      jal  imm = -2^20   (J) ImmExt=fff00000 (-1048576) LEDR9=1
+ok   SW17=1: digits show the instruction 0471aa23
+Errors = 0
+PASS tb_lab8_ex2
+tb/tb_lab8_ex2.v:70: $finish called at 180000 (1ps)
