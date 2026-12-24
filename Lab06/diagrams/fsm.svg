@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1330" width="1200" height="1330"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m5a6672" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#5a6672"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="435.0" y="58.0" width="330" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="600" y="86.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S0  FETCH</text>
+<text x="600" y="112.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">irwrite = 1, pcwrite = 1</text>
+<text x="600" y="134.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrcb = 01</text>
+<path d="M300 110 L433 110" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="292" y="116" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">reset</text>
+<rect x="460.0" y="258.0" width="280" height="84" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="600" y="286.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S1  DECODE</text>
+<text x="600" y="312.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrcb = 11</text>
+<path d="M600 162 L600 256" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="25.0" y="478.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="130" y="506.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S2  MEMADR</text>
+<text x="130" y="532.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrca = 1</text>
+<text x="130" y="554.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrcb = 10</text>
+<rect x="260.0" y="478.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="365" y="506.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S6  RTYPEEX</text>
+<text x="365" y="532.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrca = 1</text>
+<text x="365" y="554.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluop = 10</text>
+<rect x="495.0" y="478.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="600" y="506.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S9  ADDIEX</text>
+<text x="600" y="532.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrca = 1</text>
+<text x="600" y="554.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrcb = 10</text>
+<rect x="730.0" y="458.0" width="210" height="144" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="835" y="486.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S8  BEQEX</text>
+<text x="835" y="512.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrca = 1</text>
+<text x="835" y="534.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluop = 01</text>
+<text x="835" y="556.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">branch = 1</text>
+<text x="835" y="578.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcsrc = 01</text>
+<rect x="965.0" y="478.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="1070" y="506.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S11  JEX</text>
+<text x="1070" y="532.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcwrite = 1</text>
+<text x="1070" y="554.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcsrc = 10</text>
+<path d="M600 342 L600 476" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M130 400 L1070 400" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="600" cy="400" r="5" fill="#3a4656"/>
+<path d="M130 399 L130 476" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M365 399 L365 476" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M1070 399 L1070 476" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M835 399 L835 456" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="140" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">lw, sw</text>
+<text x="375" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">R-type</text>
+<text x="610" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">addi</text>
+<text x="845" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">beq</text>
+<text x="1080" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">j</text>
+<rect x="25.0" y="718.0" width="210" height="84" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="130" y="746.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S3  MEMRD</text>
+<text x="130" y="772.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">iord = 1</text>
+<rect x="25.0" y="878.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="130" y="906.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S4  MEMWB</text>
+<text x="130" y="932.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regwrite = 1</text>
+<text x="130" y="954.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">memtoreg = 1</text>
+<path d="M110 582 L110 716" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="102" y="660" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="end" xml:space="preserve">lw</text>
+<path d="M130 802 L130 876" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="260.0" y="878.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="365" y="906.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S5  MEMWR</text>
+<text x="365" y="932.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">memwrite = 1</text>
+<text x="365" y="954.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">iord = 1</text>
+<path d="M150 582 L150 650 L247 650 L247 850 L365 850 L365 876" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="172" y="642" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">sw</text>
+<rect x="375.0" y="708.0" width="210" height="104" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="480" y="736.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S7  RTYPEWB</text>
+<text x="480" y="762.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regwrite = 1</text>
+<text x="480" y="784.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regdst = 1</text>
+<path d="M400 582 L400 650 L450 650 L450 706" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="615.0" y="718.0" width="210" height="84" rx="26" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.6" />
+<text x="720" y="746.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S10  ADDIWB</text>
+<text x="720" y="772.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regwrite = 1</text>
+<path d="M620 582 L620 650 L700 650 L700 716" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="855.0" y="688.0" width="210" height="144" rx="26" fill="#dff3e6" stroke="#1d8050" stroke-width="2.6" />
+<text x="960" y="716.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">S12  BNEEX</text>
+<text x="960" y="742.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">alusrca = 1</text>
+<text x="960" y="764.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluop = 01</text>
+<text x="960" y="786.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">bne = 1</text>
+<text x="960" y="808.0" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcsrc = 01</text>
+<path d="M740 300 L1185 300 L1185 650 L960 650 L960 686" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<text x="965" y="290" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">bne  (only in Exercise 12)</text>
+<path d="M130 982 L130 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M365 982 L365 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M480 812 L480 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M720 802 L720 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M840 602 L840 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M960 832 L960 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M1080 582 L1080 1040" fill="none" stroke="#5a6672" stroke-width="2.2" />
+<path d="M1080 1040 L12 1040 L12 40 L600 40 L600 56" fill="none" stroke="#5a6672" stroke-width="2.6"  marker-end="url(#m5a6672)"/>
+<circle cx="130" cy="1040" r="5" fill="#5a6672"/>
+<circle cx="365" cy="1040" r="5" fill="#5a6672"/>
+<circle cx="480" cy="1040" r="5" fill="#5a6672"/>
+<circle cx="720" cy="1040" r="5" fill="#5a6672"/>
+<circle cx="840" cy="1040" r="5" fill="#5a6672"/>
+<circle cx="960" cy="1040" r="5" fill="#5a6672"/>
+<text x="600" y="1066" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">all instructions end here: the next clock edge goes back to S0</text>
+<rect x="12" y="1090" width="1176" height="226" rx="5" fill="#fff" stroke="#9aa4af" stroke-width="1.5" />
+<text x="30" y="1120" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">What is written at the clock edge that ends the state</text>
+<text x="30" y="1150" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S0   IR &lt;- Mem[PC],  PC &lt;- PC + 4</text>
+<text x="30" y="1178" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S1   A &lt;- R[rs],  B &lt;- R[rt],  ALUOut &lt;- PC + (SignImm &lt;&lt; 2)</text>
+<text x="30" y="1206" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S2, S9   ALUOut &lt;- A + SignImm</text>
+<text x="30" y="1234" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S3   Data &lt;- Mem[ALUOut]</text>
+<text x="30" y="1262" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S4   R[rt] &lt;- Data</text>
+<text x="30" y="1290" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S5   Mem[ALUOut] &lt;- B</text>
+<text x="640" y="1150" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S6   ALUOut &lt;- A op B  (op from funct)</text>
+<text x="640" y="1178" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S7   R[rd] &lt;- ALUOut</text>
+<text x="640" y="1206" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S8   if Zero = 1:  PC &lt;- ALUOut</text>
+<text x="640" y="1234" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S10  R[rt] &lt;- ALUOut</text>
+<text x="640" y="1262" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S11  PC &lt;- {PC[31:28], addr, 00}</text>
+<text x="640" y="1290" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">S12  if Zero = 0:  PC &lt;- ALUOut</text></svg>

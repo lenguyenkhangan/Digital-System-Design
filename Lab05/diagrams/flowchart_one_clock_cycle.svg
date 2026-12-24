@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1190" width="1100" height="1190"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="120" y="96" width="860" height="790" rx="8" fill="#f5f9ff" stroke="#1f63b5" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="966" y="124" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="end" xml:space="preserve">combinational: settles inside one clock period</text>
+<rect x="330" y="20" width="380" height="50" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="51.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">rising edge of clk: new pc</text>
+<path d="M520 70 L520 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="270" y="140" width="500" height="58" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="164.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Fetch</text>
+<text x="520.0" y="185.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">instr = imem[pc[7:2]]</text>
+<path d="M520 198 L520 226" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="270" y="228" width="500" height="58" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="252.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Decode</text>
+<text x="520.0" y="273.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">maindec(op), aludec(aluop, funct)</text>
+<path d="M520 286 L520 314" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="270" y="316" width="500" height="58" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="340.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Read registers</text>
+<text x="520.0" y="361.63199999999995" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">srca = R[rs]    writedata = R[rt]</text>
+<path d="M520 374 L520 400" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="520,402 670,448 520,494 370,448" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="520" y="453.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">alusrc = 1 ?</text>
+<path d="M370 448 L300 448 L300 500" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="340" y="438" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="end" xml:space="preserve">No</text>
+<rect x="180" y="502" width="240" height="44" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="300.0" y="530.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">srcb = writedata</text>
+<path d="M670 448 L740 448 L740 500" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="700" y="438" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="620" y="502" width="240" height="44" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="740.0" y="530.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">srcb = signimm</text>
+<path d="M300 546 L300 570 L520 570" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M740 546 L740 570 L520 570 L520 592" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="270" y="594" width="500" height="58" rx="7" fill="#fdeedd" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="618.0799999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ALU</text>
+<text x="520.0" y="639.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluout, zero = f(srca, srcb)</text>
+<path d="M520 652 L520 680" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="520,682 680,728 520,774 360,728" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="520" y="733.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">memtoreg = 1 ?</text>
+<path d="M360 728 L300 728 L300 776" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="330" y="718" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="end" xml:space="preserve">No</text>
+<rect x="180" y="778" width="240" height="44" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="300.0" y="806.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">result = aluout</text>
+<path d="M680 728 L740 728 L740 776" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="700" y="718" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="600" y="778" width="290" height="44" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="745.0" y="806.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">result = dmem[aluout[7:2]]</text>
+<path d="M300 822 L300 850 L520 850" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M740 822 L740 850 L520 850 L520 908" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="290" y="910" width="460" height="44" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="938.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">wait for the next rising edge of clk</text>
+<path d="M520 954 L520 976" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="520,978 640,1020 520,1062 400,1020" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="520" y="1025.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 1 ?</text>
+<text x="650" y="1010" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<text x="532" y="1084" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<path d="M640 1020 L1050 1020 L1050 30 L712 30" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="840" y="1012" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">hold pc, R and dmem</text>
+<path d="M520 1062 L520 1092" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="130" y="1094" width="780" height="72" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="520.0" y="1126.07" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">All storage is written at the same edge</text>
+<text x="520.0" y="1146.038" font-family="Consolas,monospace" font-size="15.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pc &lt;= pcnext   R[writereg] &lt;= result if regwrite   dmem &lt;= writedata if memwrite</text>
+<path d="M130 1130 L60 1130 L60 45 L328 45" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/></svg>

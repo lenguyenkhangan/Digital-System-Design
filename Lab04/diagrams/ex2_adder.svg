@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="140" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Block symbol</text>
+<rect x="80" y="120" width="130" height="118" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="145.0" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">adder</text>
+<path d="M18 176 L79 176" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="182" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a</text>
+<text x="46" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M18 210 L79 210" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="216" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">b</text>
+<text x="46" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M211 176 L272 176" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="200" y="182" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">y</text>
+<text x="240" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<text x="690" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Board top level lab4_ex2</text>
+<rect x="310" y="70" width="120" height="60" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="106.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[15:8]</text>
+<rect x="310" y="200" width="120" height="60" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="236.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[7:0]</text>
+<rect x="480" y="66" width="140" height="68" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="550.0" y="95.39" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign extend</text>
+<text x="550.0" y="115.68599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">8 to 32 bit</text>
+<rect x="480" y="196" width="140" height="68" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="550.0" y="225.39" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign extend</text>
+<text x="550.0" y="245.68599999999998" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">8 to 32 bit</text>
+<rect x="690" y="120" width="110" height="90" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="745.0" y="172.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">adder</text>
+<rect x="850" y="120" width="110" height="90" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="905.0" y="161.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">select</text>
+<text x="905.0" y="182.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">16 bits</text>
+<rect x="990" y="120" width="100" height="90" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="1040.0" y="170.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX3-0</text>
+<path d="M430 100 L478 100" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M430 230 L478 230" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M620 100 L655 100 L655 145 L688 145" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M620 230 L655 230 L655 185 L688 185" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="662" y="96" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a</text>
+<text x="662" y="246" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">b</text>
+<path d="M800 165 L848 165" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="818" y="154" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">y</text>
+<path d="M960 165 L988 165" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M905 262 L905 212" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="905" y="282" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW17</text>
+<text x="905" y="304" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">0: y[15:0]   1: y[31:16]</text>
+<text x="480" y="310" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX7-6 show a, HEX5-4 show b</text></svg>

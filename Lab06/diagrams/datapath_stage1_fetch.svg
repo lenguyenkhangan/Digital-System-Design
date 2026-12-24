@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="150" y="150" width="110" height="96" rx="4" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.4" />
+<text x="205.0" y="194.0" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcreg</text>
+<text x="205.0" y="218.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">PC</text>
+<polygon points="158,246 166,235 174,246" fill="none" stroke="#1f63b5" stroke-width="1.8"/>
+<rect x="850" y="150" width="120" height="96" rx="4" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2.4" />
+<text x="910.0" y="194.0" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">instrreg</text>
+<text x="910.0" y="218.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">IR</text>
+<polygon points="858,246 866,235 874,246" fill="none" stroke="#1f63b5" stroke-width="1.8"/>
+<rect x="480" y="120" width="190" height="160" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2.4" />
+<text x="575" y="205" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mem</text>
+<path d="M260 198 L478 198" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="370" y="188" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">adr = pc</text>
+<path d="M670 198 L848 198" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="760" y="188" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">readdata</text>
+<path d="M970 198 L1080 198" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="184" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">instr</text>
+<path d="M205 100 L205 148" fill="none" stroke="#b45309" stroke-width="2.2"  marker-end="url(#mb45309)"/>
+<text x="205" y="92" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">pcen</text>
+<path d="M910 100 L910 148" fill="none" stroke="#b45309" stroke-width="2.2"  marker-end="url(#mb45309)"/>
+<text x="910" y="92" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">irwrite</text>
+<circle cx="300" cy="198" r="5" fill="#3a4656"/>
+<path d="M300 198 L300 330 L428 330" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="430,305 510,335 510,375 430,405 430,370 442,355 430,340" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="478" y="362" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">alu</text>
+<path d="M390 382 L428 382" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="380" y="388" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">32&#x27;d4</text>
+<path d="M510 355 L560 355 L560 420 L60 420 L60 198 L148 198" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="575" y="362" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#6a3fa0" text-anchor="start" xml:space="preserve">aluresult = pc + 4</text></svg>

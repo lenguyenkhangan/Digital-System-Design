@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="10" y="30" width="170" height="90" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="95.0" y="70.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">riscvtest.s</text>
+<text x="95.0" y="92.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">assembly program</text>
+<rect x="240" y="30" width="190" height="90" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="335.0" y="70.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">assembler</text>
+<text x="335.0" y="92.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">asm.sh / asm.py</text>
+<rect x="490" y="30" width="190" height="90" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="585.0" y="70.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">prog.hex</text>
+<text x="585.0" y="92.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">21 words, 32 bit</text>
+<rect x="740" y="10" width="200" height="70" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="840.0" y="40.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Verilog processor</text>
+<text x="840.0" y="62.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">top.v</text>
+<rect x="740" y="190" width="200" height="80" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="840.0" y="225.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">rvgold.py</text>
+<text x="840.0" y="247.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">golden model</text>
+<rect x="1000" y="60" width="190" height="130" rx="7" fill="#fff6d6" stroke="#b98900" stroke-width="2" />
+<text x="1095.0" y="109.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tb_top.v</text>
+<text x="1095.0" y="131.512" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">compares register,</text>
+<text x="1095.0" y="153.952" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">value and cycle</text>
+<path d="M180 75 L238 75" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M430 75 L488 75" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M680 45 L738 45" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M585 120 L585 230 L738 230" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<path d="M940 45 L970 45 L970 90 L998 90" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M940 230 L970 230 L970 160 L998 160" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<text x="750" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">register writes, stores</text>
+<text x="1095" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">PASS or FAIL</text>
+<path d="M1095 190 L1095 212" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="590" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1d8050" text-anchor="start" xml:space="preserve">same program</text>
+<text x="735" y="300" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1d8050" text-anchor="start" xml:space="preserve">expected.tv: one line per event</text></svg>

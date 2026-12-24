@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330"><defs><marker id="md9480f" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#d9480f"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="120" y="70" width="150" height="120" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="195.0" y="125.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcreg</text>
+<text x="195.0" y="146.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">flopenr, 32 bit</text>
+<rect x="520" y="70" width="190" height="120" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="615.0" y="113.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">imem</text>
+<text x="615.0" y="135.412" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">64 x 32 bit</text>
+<text x="615.0" y="157.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">word = pc[7:2]</text>
+<rect x="520" y="226" width="190" height="70" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="615.0" y="256.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcadd1</text>
+<text x="615.0" y="277.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pc + 4</text>
+<path d="M270 130 L518 130" fill="none" stroke="#d9480f" stroke-width="4"  marker-end="url(#md9480f)"/>
+<text x="340" y="120" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pc</text>
+<text x="460" y="120" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pc[7:2]</text>
+<circle cx="400" cy="130" r="5" fill="#d9480f"/>
+<path d="M400 130 L400 262 L518 262" fill="none" stroke="#d9480f" stroke-width="4"  marker-end="url(#md9480f)"/>
+<path d="M710 130 L850 130" fill="none" stroke="#d9480f" stroke-width="4"  marker-end="url(#md9480f)"/>
+<text x="866" y="136" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">instr[31:0]</text>
+<path d="M710 262 L780 262 L780 312 L60 312 L60 130 L118 130" fill="none" stroke="#d9480f" stroke-width="4"  marker-end="url(#md9480f)"/>
+<text x="150" y="303" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">pcplus4 (next pc)</text>
+<text x="195" y="30" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">clk, reset, en = 1</text>
+<path d="M195 38 L195 68" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/></svg>

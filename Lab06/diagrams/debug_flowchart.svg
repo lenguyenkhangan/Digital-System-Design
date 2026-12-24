@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1180" width="1160" height="1180"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="160" y="20" width="460" height="70" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="390.0" y="50.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Run tb_top with +cov</text>
+<text x="390.0" y="72.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">compare with the golden model, instruction by instruction</text>
+<path d="M390 90 L390 120" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="390,122 560,175 390,228 220,175" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="390" y="181.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">0 errors?</text>
+<path d="M560 175 L708 175" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="570" y="166" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="710" y="142" width="240" height="66" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="830.0" y="170.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">PASS</text>
+<text x="830.0" y="192.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">check the coverage</text>
+<path d="M390 228 L390 262" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="400" y="252" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="start" xml:space="preserve">no</text>
+<rect x="160" y="264" width="460" height="70" rx="7" fill="#fbdcdc" stroke="#c81e1e" stroke-width="2" />
+<text x="390.0" y="294.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Read only the FIRST error line</text>
+<text x="390.0" y="316.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">later lines are often only a result of the first one</text>
+<path d="M390 334 L390 364" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="390,366 605,428 390,490 175,428" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="390" y="422.6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">Assertion or</text>
+<text x="390" y="446.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">wrong PC / write?</text>
+<path d="M605 428 L708 428" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="612" y="419" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">assertion</text>
+<rect x="710" y="384" width="430" height="88" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="925.0" y="411.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">The message names the signal and the state</text>
+<text x="925.0" y="433.412" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">example: IR changed without IRWrite (S9)</text>
+<text x="925.0" y="455.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">-&gt; look at the instance of IR</text>
+<path d="M390 490 L390 522" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="400" y="514" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">wrong PC or write</text>
+<rect x="160" y="524" width="460" height="70" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="390.0" y="554.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Which instruction was executed just before?</text>
+<text x="390.0" y="576.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the trace gives its PC and its states</text>
+<path d="M390 594 L390 624" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="160" y="626" width="460" height="70" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="390.0" y="656.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">In which state is the wrong thing written?</text>
+<text x="390.0" y="678.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">PC: S0, S8, S11   register: S4, S7, S10   memory: S5</text>
+<path d="M390 696 L390 726" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="160" y="728" width="460" height="70" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="390.0" y="758.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Compare this state with its row in the table</text>
+<text x="390.0" y="780.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">all control signals, then the ALU inputs and the result</text>
+<path d="M390 798 L390 828" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="390,830 605,890 390,950 175,890" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="390" y="884.5999999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">Control word</text>
+<text x="390" y="908.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">correct?</text>
+<path d="M605 890 L708 890" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="612" y="881" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#c81e1e" text-anchor="start" xml:space="preserve">no</text>
+<rect x="710" y="846" width="392" height="88" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="906.0" y="873.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Bug in maindec (or aludec)</text>
+<text x="906.0" y="895.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">example: S8 has PCSrc = 00, so the taken beq</text>
+<text x="906.0" y="917.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">loads A - B = 0 and the PC becomes 0</text>
+<path d="M390 950 L390 984" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="400" y="974" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1d8050" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="160" y="986" width="460" height="70" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="390.0" y="1016.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Bug in the datapath</text>
+<text x="390.0" y="1038.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">wrong wire, wrong mux input, or missing enable</text>
+<path d="M390 1056 L390 1098" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="160" y="1100" width="460" height="54" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="390.0" y="1133.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Correct one thing and run all tests again</text>
+<path d="M925 934 L925 1127 L622 1127" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M1125 472 L1125 1127 L925 1127" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="925" cy="1127" r="5" fill="#3a4656"/>
+<path d="M160 1127 L60 1127 L60 55 L158 55" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400"><defs><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="860" y="140" width="150" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="935.0" y="180.88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">C1</text>
+<text x="935.0" y="201.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">full_adder</text>
+<text x="935.0" y="222.89600000000002" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">_STRU</text>
+<path d="M905 86 L905 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M965 86 L965 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="905" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a[0]</text>
+<text x="965" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b[0]</text>
+<text x="905" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW4</text>
+<text x="965" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW0</text>
+<path d="M935 250 L935 308" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="935" y="332" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">s[0]</text>
+<text x="935" y="358" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG0</text>
+<path d="M860 195 L772 195" fill="none" stroke="#c81e1e" stroke-width="4"  marker-end="url(#mc81e1e)"/>
+<text x="815.0" y="178" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">w_carry</text>
+<text x="815.0" y="224" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">[0]</text>
+<rect x="620" y="140" width="150" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="695.0" y="180.88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">C2</text>
+<text x="695.0" y="201.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">full_adder</text>
+<text x="695.0" y="222.89600000000002" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">_STRU</text>
+<path d="M665 86 L665 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M725 86 L725 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="665" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a[1]</text>
+<text x="725" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b[1]</text>
+<text x="665" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW5</text>
+<text x="725" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW1</text>
+<path d="M695 250 L695 308" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="695" y="332" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">s[1]</text>
+<text x="695" y="358" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG1</text>
+<path d="M620 195 L532 195" fill="none" stroke="#c81e1e" stroke-width="4"  marker-end="url(#mc81e1e)"/>
+<text x="575.0" y="178" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">w_carry</text>
+<text x="575.0" y="224" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">[1]</text>
+<rect x="380" y="140" width="150" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="455.0" y="180.88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">C3</text>
+<text x="455.0" y="201.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">full_adder</text>
+<text x="455.0" y="222.89600000000002" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">_STRU</text>
+<path d="M425 86 L425 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M485 86 L485 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="425" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a[2]</text>
+<text x="485" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b[2]</text>
+<text x="425" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW6</text>
+<text x="485" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW2</text>
+<path d="M455 250 L455 308" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="455" y="332" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">s[2]</text>
+<text x="455" y="358" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG2</text>
+<path d="M380 195 L292 195" fill="none" stroke="#c81e1e" stroke-width="4"  marker-end="url(#mc81e1e)"/>
+<text x="335.0" y="178" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">w_carry</text>
+<text x="335.0" y="224" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">[2]</text>
+<rect x="140" y="140" width="150" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="215.0" y="180.88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">C4</text>
+<text x="215.0" y="201.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">full_adder</text>
+<text x="215.0" y="222.89600000000002" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">_STRU</text>
+<path d="M185 86 L185 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M245 86 L245 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="185" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a[3]</text>
+<text x="245" y="76" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b[3]</text>
+<text x="185" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW7</text>
+<text x="245" y="50" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW3</text>
+<path d="M215 250 L215 308" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="215" y="332" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">s[3]</text>
+<text x="215" y="358" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG3</text>
+<path d="M1062 195 L1012 195" fill="none" stroke="#c81e1e" stroke-width="4"  marker-end="url(#mc81e1e)"/>
+<text x="1056" y="178" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">cin</text>
+<text x="1056" y="224" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW8</text>
+<path d="M140 195 L82 195" fill="none" stroke="#c81e1e" stroke-width="4"  marker-end="url(#mc81e1e)"/>
+<text x="50" y="201" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">cout</text>
+<text x="50" y="230" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG4</text>
+<text x="550" y="390" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">the carry goes from right to left: C2 needs the carry of C1, C3 needs the carry of C2, ...</text></svg>

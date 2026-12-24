@@ -8,9 +8,10 @@ module lab1_ex4(SW, LEDG, LEDR);
 	assign LEDR      = SW;
 	assign LEDG[7:5] = 3'b0;
 
-	// Change model here: four_bit_adder_STRU / Four_bit_Adder_DF
+	// Change model here: four_bit_adder_STRU / Four_bit_Adder_DF / Four_bit_Adder_BH
 	four_bit_adder_STRU DUT ( .cin(SW[8]), .a(SW[7:4]), .b(SW[3:0]), .s(LEDG[3:0]), .cout(LEDG[4]) );
 	// Four_bit_Adder_DF DUT ( .Cin(SW[8]), .A(SW[7:4]), .B(SW[3:0]), .Sum(LEDG[3:0]), .Cout(LEDG[4]) );
+	// Four_bit_Adder_BH DUT ( .Cin(SW[8]), .A(SW[7:4]), .B(SW[3:0]), .Sum(LEDG[3:0]), .Cout(LEDG[4]) );
 endmodule
 
 //Structural Model:
@@ -47,4 +48,22 @@ wire [4:0]temp;
 assign temp=A+B+Cin;
 assign Sum=temp[3:0];
 assign Cout=temp[4];
+endmodule
+
+//Behavioral model:
+module Four_bit_Adder_BH(A,B,Cin,Sum,Cout);
+	input [3:0] A,B;
+	input Cin;
+	output reg [3:0] Sum;
+	output reg Cout;
+	reg c;           // carry between two bits
+	integer i;
+	always @(*) begin
+		c = Cin;
+		for (i = 0; i < 4; i = i + 1) begin
+			Sum[i] = A[i] ^ B[i] ^ c;
+			c = (A[i] & B[i]) | (A[i] & c) | (B[i] & c);
+		end
+		Cout = c;
+	end
 endmodule

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="250" y="16" width="320" height="56" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="410.0" y="50.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">every rising edge of CLOCK_50</text>
+<path d="M410 72 L410 100" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="230" y="102" width="360" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="410.0" y="129.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">sync &lt;= {sync[0], btn}</text>
+<text x="410.0" y="151.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">two flip-flops for the outside signal</text>
+<path d="M410 166 L410 196" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="410,198 600,254 410,310 220,254" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="410" y="260.3" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sync[1] == q ?</text>
+<path d="M600 254 L698 254" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="612" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="700" y="222" width="270" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="835.0" y="249.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt &lt;= 0</text>
+<text x="835.0" y="271.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">nothing new, or a bounce</text>
+<path d="M410 310 L410 342" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="420" y="332" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="start" xml:space="preserve">no</text>
+<rect x="230" y="344" width="360" height="60" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="410.0" y="369.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt &lt;= cnt + 1</text>
+<text x="410.0" y="391.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the new level is still there</text>
+<path d="M410 404 L410 432" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="410,434 600,490 410,546 220,490" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="410" y="496.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt all ones ?</text>
+<path d="M600 490 L698 490" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="612" y="481" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="700" y="458" width="270" height="64" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="835.0" y="485.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q &lt;= sync[1]</text>
+<text x="835.0" y="507.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the level is accepted</text>
+<path d="M410 546 L410 590 L90 590 L90 44 L248 44" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="420" y="574" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="start" xml:space="preserve">no</text>
+<path d="M970 254 L988 254 L988 590 L410 590" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M835 522 L835 590" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="835" cy="590" r="5" fill="#3a4656"/>
+<circle cx="410" cy="590" r="5" fill="#3a4656"/></svg>

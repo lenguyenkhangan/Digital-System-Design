@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="170" y="40" width="740" height="430" rx="8" fill="#f5f9ff" stroke="#7c93b5" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="186" y="66" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#4a5e7c" text-anchor="start" xml:space="preserve">controller c</text>
+<rect x="230" y="90" width="240" height="250" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="350.0" y="199.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">maindec md</text>
+<text x="350.0" y="221.512" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">case (op)</text>
+<text x="350.0" y="243.952" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">controls[8:0]</text>
+<rect x="600" y="180" width="220" height="90" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="710.0" y="210.88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">aludec ad</text>
+<text x="710.0" y="231.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">case (aluop)</text>
+<text x="710.0" y="252.89600000000002" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">case (funct)</text>
+<rect x="600" y="370" width="220" height="66" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="710.0" y="398.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcsrc</text>
+<text x="710.0" y="420.73199999999997" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">branch &amp; zero</text>
+<text x="16" y="221" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">op = [31:26]</text>
+<path d="M130 215 L228 215" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="16" y="436" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">funct = [5:0]</text>
+<path d="M146 430 L545 430 L545 250 L598 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M470 112 L938 112" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="700" y="105" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="middle" xml:space="preserve">regwrite, regdst, alusrc</text>
+<path d="M470 146 L938 146" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="700" y="139" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="middle" xml:space="preserve">memwrite, memtoreg, jump</text>
+<text x="1015" y="125" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">to datapath</text>
+<text x="1015" y="147" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">and dmem</text>
+<path d="M470 205 L598 205" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="520" y="196" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="middle" xml:space="preserve">aluop</text>
+<path d="M820 225 L938 225" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="946" y="231" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">alucontrol</text>
+<path d="M470 320 L575 320 L575 392 L598 392" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="508" y="311" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="middle" xml:space="preserve">branch</text>
+<path d="M820 403 L938 403" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="946" y="409" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">pcsrc</text>
+<path d="M940 455 L560 455 L560 418 L598 418" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="946" y="461" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">zero (ALU)</text></svg>

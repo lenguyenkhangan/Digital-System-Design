@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1330" width="1100" height="1330"><defs><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="12" y="10" width="1076" height="330" rx="8" fill="#fbfcfe" stroke="#cfd6de" stroke-width="1.5" />
+<text x="28" y="38" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">1  Forwarding to Execute (ForwardAE; ForwardBE is the same circuit with rtE)</text>
+<rect x="40" y="60" width="290" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="185.0" y="85.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsE != 0</text>
+<rect x="40" y="110" width="290" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="185.0" y="135.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsE == WriteRegM</text>
+<text x="150" y="179" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">RegWriteM</text>
+<path d="M242.60000000000002 173 L430 173" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="40" y="210" width="290" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="185.0" y="235.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsE == WriteRegW</text>
+<text x="150" y="279" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">RegWriteW</text>
+<path d="M242.60000000000002 273 L430 273" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="430" y="60" width="74" height="136" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="134.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="430" y="206" width="74" height="90" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="257.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M330 79 L430 79" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<circle cx="376" cy="79" r="5" fill="#1f63b5"/>
+<path d="M376 79 L376 250 L430 250" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M330 129 L430 129" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M330 226 L430 226" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="620" y="90" width="200" height="190" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="720.0" y="157.99" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">priority</text>
+<text x="720.0" y="179.742" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">hit in M  -&gt; 10</text>
+<text x="720.0" y="202.182" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">else hit in W -&gt; 01</text>
+<text x="720.0" y="224.62199999999999" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">else -&gt; 00</text>
+<path d="M504 128 L620 128" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="562" y="120" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">hit in M</text>
+<path d="M504 250 L620 250" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="562" y="242" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">hit in W</text>
+<path d="M820 185 L900 185" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="191" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">ForwardAE[1:0]</text>
+<text x="560" y="322" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">The Memory stage is asked first, because it holds the newer value.</text>
+<rect x="12" y="356" width="1076" height="200" rx="8" fill="#fbfcfe" stroke="#cfd6de" stroke-width="1.5" />
+<text x="28" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">2  Forwarding to Decode (ForwardAD; ForwardBD is the same circuit with rtD)</text>
+<rect x="40" y="402" width="290" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="185.0" y="427.73199999999997" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsD != 0</text>
+<rect x="40" y="452" width="290" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="185.0" y="477.73199999999997" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsD == WriteRegM</text>
+<text x="150" y="521" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">RegWriteM</text>
+<path d="M242.60000000000002 515 L430 515" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="430" y="400" width="74" height="136" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="474.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M330 421 L430 421" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M330 471 L430 471" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M504 468 L900 468" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="474" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">ForwardAD</text>
+<rect x="12" y="572" width="1076" height="560" rx="8" fill="#fbfcfe" stroke="#cfd6de" stroke-width="1.5" />
+<text x="28" y="600" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">3  Stalls</text>
+<rect x="40" y="618" width="330" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="205.0" y="643.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">rsD == rtE  or  rtD == rtE</text>
+<text x="200" y="689" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">MemtoRegE</text>
+<path d="M292.6 683 L430 683" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="430" y="614" width="74" height="92" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="666.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M370 637 L430 637" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M504 660 L720 660 L720 800" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="612" y="650" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">lwstall</text>
+<text x="200" y="749" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">BranchD</text>
+<path d="M273.8 743 L430 743" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="200" y="789" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">RegWriteE</text>
+<path d="M292.6 783 L430 783" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="40" y="810" width="330" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="205.0" y="835.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">WriteRegE == rsD or rtD</text>
+<rect x="430" y="725" width="74" height="124" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="793.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M370 829 L430 829" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="200" y="899" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">BranchD</text>
+<path d="M273.8 893 L430 893" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="200" y="939" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">MemtoRegM</text>
+<path d="M292.6 933 L430 933" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="40" y="960" width="330" height="38" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="205.0" y="985.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">WriteRegM == rsD or rtD</text>
+<rect x="430" y="875" width="74" height="124" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="943.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M370 979 L430 979" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="570" y="810" width="74" height="100" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="607.0" y="866.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M504 787 L537 787 L537 835 L570 835" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<path d="M504 937 L537 937 L537 885 L570 885" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<path d="M644 860 L690 860" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="606" y="800" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">branchstall</text>
+<rect x="690" y="800" width="74" height="120" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="727.0" y="866.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M764 860 L830 860" fill="none" stroke="#1d8050" stroke-width="3" />
+<path d="M830 800 L830 920" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="830" cy="860" r="5" fill="#1d8050"/>
+<path d="M830 800 L900 800" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="803" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">StallF</text>
+<text x="908" y="823" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">PC holds</text>
+<path d="M830 860 L900 860" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="863" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">StallD</text>
+<text x="908" y="883" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">regD holds</text>
+<path d="M830 920 L900 920" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="923" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">FlushE</text>
+<text x="908" y="943" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">regE = 0</text>
+<text x="40" y="1040" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">lwstall: a lw in Execute has its data only at the end of Memory.</text>
+<text x="40" y="1068" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">branchstall, first AND: the operand of beq is still being computed in Execute.</text>
+<text x="40" y="1096" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">branchstall, second AND: the operand comes from a lw that is still in Memory.</text>
+<rect x="12" y="1148" width="1076" height="170" rx="8" fill="#fbfcfe" stroke="#cfd6de" stroke-width="1.5" />
+<text x="28" y="1176" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">4  Flush of the instruction that was fetched after a taken beq or a j</text>
+<text x="200" y="1214" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">PCSrcD</text>
+<path d="M264.4 1208 L430 1208" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="200" y="1268" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">JumpD</text>
+<path d="M255.0 1262 L430 1262" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="430" y="1188" width="74" height="94" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="467.0" y="1241.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M504 1235 L900 1235" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="908" y="1238" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">FlushD</text>
+<text x="908" y="1258" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">regD = 0</text></svg>

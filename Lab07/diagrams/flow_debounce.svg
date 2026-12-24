@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="60" width="190" height="64" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="115.0" y="87.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">rising edge clk</text>
+<text x="115.0" y="108.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sync &lt;= {sync[0], btn}</text>
+<polygon points="380,38 505,92 380,146 255,92" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="380" y="97.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sync[1] == q ?</text>
+<polygon points="730,38 855,92 730,146 605,92" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="730" y="97.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt all ones ?</text>
+<path d="M210 92 L255 92" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M505 92 L605 92" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="535" y="82" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M855 92 L910 92" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="864" y="82" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="910" y="60" width="170" height="64" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="995.0" y="87.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q &lt;= sync[1]</text>
+<text x="995.0" y="108.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">level accepted</text>
+<path d="M380 146 L380 190" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="392" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="270" y="190" width="220" height="60" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="380.0" y="215.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt &lt;= 0</text>
+<text x="380.0" y="236.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">nothing to do</text>
+<path d="M730 146 L730 190" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="742" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="620" y="190" width="220" height="60" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="730.0" y="215.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt &lt;= cnt + 1</text>
+<text x="730.0" y="236.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">wait</text>
+<text x="20" y="300" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">With DB = 19 the new level must stay for 2^19 clocks of 50 MHz = 10.5 ms. Bouncing sets cnt to 0 again and again.</text></svg>

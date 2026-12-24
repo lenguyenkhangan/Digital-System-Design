@@ -1,0 +1,44 @@
+VCD info: dumpfile step4.vcd opened for output.
+--- T1 reset values
+[91000]  ok  ID = FIF1                          @01c = 46494631
+[151000]  ok  STATUS: TX_EMPTY, RX_EMPTY         @008 = 000a0000
+[211000]  ok  CTRL: B_EN = 1, OP 0, PACE 0       @00c = 00000001
+[271000]  ok  THRESH: TX_LOW 4, RX_HIGH 12       @010 = 00000c04
+--- T2 four words through the worker (OP = pass)
+[1011000]  ok  RX_LEVEL 4, TX_LEVEL 0             @008 = 00020400
+[1071000]  ok  VALID + word (upper half dropped)  @004 = 80000100
+[1131000]  ok  VALID + word (upper half dropped)  @004 = 80000101
+[1191000]  ok  VALID + word (upper half dropped)  @004 = 80000102
+[1251000]  ok  VALID + word (upper half dropped)  @004 = 80000103
+[1311000]  ok  empty: VALID = 0                   @004 = 00000000
+[1371000]  ok  RX_UNF set by the empty read       @008 = 002a0000
+--- T3 OP = +1, invert, swap
+[2451000]  ok  transformed word                   @004 = 80001235
+[3511000]  ok  transformed word                   @004 = 8000edcb
+[4571000]  ok  transformed word                   @004 = 80003412
+--- T4 worker stopped: TX fills, TX_OVF, thresholds, interrupts
+[6271000]  ok  TX_FULL, TX_LEVEL 16, TX_OVF       @008 = 00190010
+[6331000]  ok  only ERR (TX not low, RX empty)    @018 = 00000008
+[6451000]  ok  ERR cleared by W1C                 @018 = 00000000
+--- T5 restart with PACE = 3: RX fills to RX_HIGH, order kept
+[8391000]  ok  RX_AVAIL + RX_HIGH                 @018 = 00000007
+[9871000]  ok  RX_FULL, RX 16, TX 0               @008 = 00061000
+[10831000]  ok  16 words 0..15 read back in order (the 17th push was dropped)
+[10831000]  ok  the worker moved 4 + 3 + 16 = 23 words
+--- T6 back-pressure: RX full stops the worker, TX keeps the rest
+[14171000]  ok  X_FULL, RX 16, TX 8 (worker waits) @008 = 00041008
+[16511000]  ok  24 words in order: the 8 waiting words moved when RX had room
+--- T7 errors and strobes
+[16751000]  ok  PSTRB = 0010 writes only byte 1    @010 = 00001f04
+[16751000]  ok  PSLVERR on a STATUS write and at 0x020
+    APB assertions (checked / failed):
+      A1 PENABLE only with PSEL               122 / 0
+      A2 SETUP is followed by ACCESS          122 / 0
+      A3 signals stable in a wait state         0 / 0
+      A4 PENABLE drops after the transfer     121 / 0
+      A5 PSTRB = 0 on a read                  124 / 0
+      A6 no X on PREADY / PSLVERR             122 / 0
+      A7 no X on PRDATA                        62 / 0
+      A8 PSLVERR only in the last clock         2 / 0
+*** STEP 4 PASS ***
+../tb/tb_step4_apb_fifo.v:79: $finish called at 16751000 (1ps)

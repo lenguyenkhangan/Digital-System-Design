@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="140" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Block symbol</text>
+<rect x="80" y="70" width="150" height="220" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="155.0" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">dmem</text>
+<path d="M18 126 L79 126" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="90" y="132" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">clk</text>
+<text x="46" y="118" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M18 160 L79 160" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="90" y="166" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">we</text>
+<text x="46" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M18 194 L79 194" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="200" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a</text>
+<text x="46" y="186" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M18 228 L79 228" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="234" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">wd</text>
+<text x="46" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M18 262 L79 262" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="268" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a2</text>
+<text x="46" y="254" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">6</text>
+<path d="M231 126 L292 126" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="220" y="132" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">rd</text>
+<text x="260" y="118" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M231 160 L292 160" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="220" y="166" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">rd2</text>
+<text x="260" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<text x="720" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Inside: 64 words, write on the clock edge, read at once</text>
+<rect x="420" y="44" width="560" height="336" rx="4" fill="#f7f9fc" stroke="#6b7683" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="432" y="69" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#4a5666" text-anchor="start" xml:space="preserve"></text>
+<rect x="450" y="90" width="130" height="90" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="515.0" y="130.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">decoder</text>
+<text x="515.0" y="151.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">6 to 64</text>
+<rect x="640" y="80" width="150" height="280" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="715.0" y="159.68" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">RAM</text>
+<text x="715.0" y="181.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">64 words</text>
+<text x="715.0" y="204.072" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x 32 bit</text>
+<text x="715.0" y="226.512" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve"></text>
+<text x="715.0" y="248.952" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">word 0</text>
+<text x="715.0" y="271.392" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">...</text>
+<text x="715.0" y="293.832" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">word 63</text>
+<path d="M370 115 L448 115" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="362" y="121" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">a[7:2]</text>
+<path d="M370 155 L448 155" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="362" y="161" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">we</text>
+<path d="M580 135 L638 135" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="609" y="126" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">en</text>
+<path d="M370 240 L638 240" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="362" y="246" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">wd</text>
+<path d="M370 320 L638 320" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="362" y="326" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">clk</text>
+<path d="M860 94 L900 116 L900 164 L860 186 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M790 140 L858 140" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M900 140 L1020 140" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="146" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">rd</text>
+<path d="M880 212 L880 178" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="890" y="210" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a[7:2]</text>
+<path d="M860 234 L900 256 L900 304 L860 326 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M790 280 L858 280" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M900 280 L1020 280" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="286" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">rd2</text>
+<path d="M880 352 L880 318" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="890" y="350" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a2</text></svg>

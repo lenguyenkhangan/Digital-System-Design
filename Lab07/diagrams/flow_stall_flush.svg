@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1150" width="1100" height="1150"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="170" y="6" width="320" height="50" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="26.739999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">instruction in Decode</text>
+<text x="330.0" y="47.236000000000004" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">one new decision in every cycle</text>
+<polygon points="330,86 545,150 330,214 115,150" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="145.2" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">MemtoRegE = 1 and</text>
+<text x="330" y="166.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">rtE == rsD or rtD ?</text>
+<polygon points="330,262 545,310 330,358 115,310" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="315.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">BranchD = 1 ?</text>
+<polygon points="330,404 545,470 330,536 115,470" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="465.20000000000005" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">RegWriteE = 1 and</text>
+<text x="330" y="486.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">WriteRegE == rsD or rtD ?</text>
+<polygon points="330,574 545,640 330,706 115,640" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="635.2" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">MemtoRegM = 1 and</text>
+<text x="330" y="656.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">WriteRegM == rsD or rtD ?</text>
+<polygon points="330,752 545,800 330,848 115,800" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="805.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">EqualD = 1 ?</text>
+<polygon points="330,902 545,950 330,998 115,950" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="955.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">JumpD = 1 ?</text>
+<path d="M330 56 L330 86" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M330 214 L330 262" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="242.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M330 358 L330 404" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="385.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M330 536 L330 574" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="559.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M330 706 L330 752" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="733.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M330 998 L330 1050" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="1028" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="110" y="1050" width="440" height="86" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="330.0" y="1078.5300000000002" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">normal cycle</text>
+<text x="330.0" y="1099.226" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">PC = PC + 4, all registers load</text>
+<text x="330.0" y="1120.3460000000002" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">StallF = StallD = FlushE = FlushD = 0</text>
+<path d="M115 310 L50 310 L50 950 L115 950" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="72" y="300" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M115 800 L80 800 L80 1093 L110 1093" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="90" y="790" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="690" y="370" width="390" height="170" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="885.0" y="417.47" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">STALL</text>
+<text x="885.0" y="439.622" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">StallF = StallD = FlushE = 1</text>
+<text x="885.0" y="462.062" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">PC and regD keep their value</text>
+<text x="885.0" y="484.502" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regE is cleared: a bubble goes to Execute</text>
+<text x="885.0" y="506.942" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">next cycle: decide again</text>
+<path d="M545 150 L885 150 L885 370" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="556" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes: lwstall</text>
+<path d="M545 470 L690 470" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="556" y="460" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M545 640 L885 640 L885 540" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="556" y="630" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<text x="640" y="664" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">branchstall (both questions about beq)</text>
+<rect x="690" y="790" width="390" height="150" rx="7" fill="#fde3e3" stroke="#c81e1e" stroke-width="2" />
+<text x="885.0" y="827.47" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">FLUSH</text>
+<text x="885.0" y="849.622" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">FlushD = 1</text>
+<text x="885.0" y="872.062" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">PC = PCBranchD (beq) or PCJumpD (j)</text>
+<text x="885.0" y="894.502" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regD is cleared: the instruction that was</text>
+<text x="885.0" y="916.942" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">fetched after the beq or j is removed</text>
+<path d="M545 800 L690 800" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="556" y="790" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M545 950 L620 950 L620 900 L690 900" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="556" y="940" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<text x="690" y="1004" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">During a stall FlushD can already be 1, because</text>
+<text x="690" y="1026" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">EqualD is made from old values. It has no effect:</text>
+<text x="690" y="1048" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in regD the enable is tested before the clear.</text></svg>

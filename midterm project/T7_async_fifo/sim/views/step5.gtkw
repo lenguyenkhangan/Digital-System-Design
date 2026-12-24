@@ -1,0 +1,28 @@
+[*] GTKWave save file - T7 step5
+[timestart] 36000000
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step5_random.wclk
+@28
+tb_step5_random.winc
+@28
+tb_step5_random.wfull
+@24
+tb_step5_random.wlevel[4:0]
+@28
+tb_step5_random.rclk
+@28
+tb_step5_random.rinc
+@28
+tb_step5_random.rempty
+@24
+tb_step5_random.rlevel[4:0]
+@22
+tb_step5_random.rdata[15:0]
+[pattern_trace] 1
+[pattern_trace] 0

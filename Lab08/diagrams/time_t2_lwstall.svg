@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650"><defs><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="m0f766e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#0f766e"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="10" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">instruction</text>
+<text x="250.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">7</text>
+<text x="301.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">8</text>
+<text x="352.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">9</text>
+<text x="403.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">10</text>
+<text x="454.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">11</text>
+<text x="505.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">12</text>
+<text x="556.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">13</text>
+<text x="607.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">14</text>
+<text x="658.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">15</text>
+<text x="709.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">16</text>
+<text x="760.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">17</text>
+<text x="811.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">18</text>
+<text x="862.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">19</text>
+<text x="913.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">20</text>
+<text x="964.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">21</text>
+<text x="1015.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">22</text>
+<text x="1066.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">23</text>
+<text x="1117.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">24</text>
+<text x="1168.5" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#5a6672" text-anchor="middle" xml:space="preserve">25</text>
+<rect x="4" y="36" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="57.120000000000005" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">08  sw x2,0(x1)</text>
+<rect x="227.0" y="39" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="250.5" y="57.760000000000005" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="89.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">0c  addi x3,x0,9</text>
+<rect x="227.0" y="71" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="250.5" y="89.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="278.0" y="71" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="301.5" y="89.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="100" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="121.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">10  sw x3,4(x1)</text>
+<rect x="227.0" y="103" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="250.5" y="121.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="278.0" y="103" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="301.5" y="121.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="329.0" y="103" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="352.5" y="121.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="153.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">14  sw x1,12(x1)</text>
+<rect x="227.0" y="135" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="250.5" y="153.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="278.0" y="135" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="301.5" y="153.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="329.0" y="135" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="352.5" y="153.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="380.0" y="135" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="403.5" y="153.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="164" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="185.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">18  lw x4,0(x1)</text>
+<rect x="227.0" y="167" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="250.5" y="185.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="278.0" y="167" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="301.5" y="185.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="329.0" y="167" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="352.5" y="185.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="380.0" y="167" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="403.5" y="185.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="431.0" y="167" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="454.5" y="185.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="217.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">1c  add x5,x4,x2</text>
+<rect x="278.0" y="199" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="301.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="329.0" y="199" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="352.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="380.0" y="199" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="403.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D*</text>
+<rect x="431.0" y="199" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="454.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="482.0" y="199" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="505.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="533.0" y="199" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="556.5" y="217.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="228" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="249.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">20  lw x6,4(x1)</text>
+<rect x="329.0" y="231" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="352.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="380.0" y="231" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="403.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F*</text>
+<rect x="431.0" y="231" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="454.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="482.0" y="231" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="505.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="533.0" y="231" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="556.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="584.0" y="231" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="607.5" y="249.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="281.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">24  sub x7,x2,x6</text>
+<rect x="431.0" y="263" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="454.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="482.0" y="263" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="505.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="533.0" y="263" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="556.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D*</text>
+<rect x="584.0" y="263" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="607.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="635.0" y="263" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="658.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="686.0" y="263" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="709.5" y="281.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="292" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="313.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">28  lw x8,0(x1)</text>
+<rect x="482.0" y="295" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="505.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="533.0" y="295" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="556.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F*</text>
+<rect x="584.0" y="295" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="607.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="635.0" y="295" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="658.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="686.0" y="295" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="709.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="737.0" y="295" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="760.5" y="313.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="345.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">2c  sw x8,8(x1)</text>
+<rect x="584.0" y="327" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="607.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="635.0" y="327" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="658.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="686.0" y="327" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="709.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D*</text>
+<rect x="737.0" y="327" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="760.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="788.0" y="327" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="811.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="839.0" y="327" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="862.5" y="345.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="356" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="377.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">30  lw x9,8(x1)</text>
+<rect x="635.0" y="359" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="658.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="686.0" y="359" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="709.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F*</text>
+<rect x="737.0" y="359" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="760.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="788.0" y="359" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="811.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="839.0" y="359" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="862.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="890.0" y="359" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="913.5" y="377.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="409.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">34  nop</text>
+<rect x="737.0" y="391" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="760.5" y="409.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="788.0" y="391" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="811.5" y="409.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="839.0" y="391" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="862.5" y="409.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="890.0" y="391" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="913.5" y="409.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="941.0" y="391" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="964.5" y="409.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="420" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="441.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">38  add x10,x9,x9</text>
+<rect x="788.0" y="423" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="811.5" y="441.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="839.0" y="423" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="862.5" y="441.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="890.0" y="423" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="913.5" y="441.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="941.0" y="423" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="964.5" y="441.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="992.0" y="423" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1015.5" y="441.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="473.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">3c  lw x11,12(x1)</text>
+<rect x="839.0" y="455" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="862.5" y="473.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="890.0" y="455" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="913.5" y="473.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="941.0" y="455" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="964.5" y="473.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="992.0" y="455" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1015.5" y="473.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="1043.0" y="455" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1066.5" y="473.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<rect x="4" y="484" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="505.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">40  lw x12,4(x11)</text>
+<rect x="890.0" y="487" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="913.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="941.0" y="487" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="964.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="992.0" y="487" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1015.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D*</text>
+<rect x="1043.0" y="487" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1066.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="1094.0" y="487" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1117.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="1145.0" y="487" width="47.0" height="26" rx="4" fill="#d9f2ef" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1168.5" y="505.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">W</text>
+<text x="10" y="537.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">44  lw x0,0(x1)</text>
+<rect x="941.0" y="519" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="964.5" y="537.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="992.0" y="519" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1015.5" y="537.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F*</text>
+<rect x="1043.0" y="519" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1066.5" y="537.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="1094.0" y="519" width="47.0" height="26" rx="4" fill="#fdeedd" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1117.5" y="537.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="1145.0" y="519" width="47.0" height="26" rx="4" fill="#f1e9fb" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1168.5" y="537.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="4" y="548" width="1192" height="32" rx="0" fill="#f7f9fb" stroke="#f7f9fb" stroke-width="0" />
+<text x="10" y="569.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">48  add x13,x0,x2</text>
+<rect x="1043.0" y="551" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1066.5" y="569.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="1094.0" y="551" width="47.0" height="26" rx="4" fill="#dcfce7" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1117.5" y="569.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="1145.0" y="551" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1168.5" y="569.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">D*</text>
+<text x="10" y="601.12" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1b2430" text-anchor="start" xml:space="preserve">4c  sw x12,16(x1)</text>
+<rect x="1094.0" y="583" width="47.0" height="26" rx="4" fill="#dbeafe" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1117.5" y="601.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="1145.0" y="583" width="47.0" height="26" rx="4" fill="#fff3bf" stroke="#8a94a0" stroke-width="1.3" />
+<text x="1168.5" y="601.76" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">F*</text>
+<path d="M265.8 94 L265.8 105" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<path d="M439.2 190 L439.2 201" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<path d="M592.2 254 L592.2 265" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<path d="M745.2 318 L745.2 329" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<path d="M898.2 382 L898.2 425" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<path d="M898.2 382 L898.2 425" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<path d="M1051.2 478 L1051.2 489" fill="none" stroke="#0f766e" stroke-width="3"  marker-end="url(#m0f766e)"/>
+<text x="10" y="636" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">Red arrow: ALUResultM is forwarded (select 10). Green arrow: ResultW is forwarded (select 01).  Yellow *: the instruction waits one cycle.</text></svg>

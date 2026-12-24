@@ -1,0 +1,19 @@
+﻿VCD info: dumpfile step1.vcd opened for output.
+--- T1 one bit changes per step (5-bit pointer, 32 codes)
+[60000]  ..  bin  1  gray 00001
+[80000]  ..  bin  2  gray 00011
+[100000]  ..  bin  3  gray 00010
+[120000]  ..  bin  4  gray 00110
+[140000]  ..  bin  5  gray 00111
+[160000]  ..  bin  6  gray 00101
+[180000]  ..  bin  7  gray 00100
+[200000]  ..  bin  8  gray 01100
+[660000]  ..  bin 31  gray 10000
+[680000]  ..  bin  0  gray 00000
+[680000]  ok  the counter went once around (31 -> 0 also changes one bit)
+--- T2 gray2bin(bin2gray(x)) = x for 0..255
+[936000]  ok  256 values converted back
+--- T3 random increments, compare with a model
+[6960000]  ok  300 random clocks, 4 wrap-arounds
+*** STEP 1 PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step1_gray.v:50: $finish called at 6960000 (1ps)

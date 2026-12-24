@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 720" width="1160" height="720"><defs><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="410" y="8" width="340" height="46" rx="22" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="580" y="37" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">copy of the correct src/ folder</text>
+<rect x="400" y="84" width="360" height="62" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="580.0" y="110.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">put in ONE error (mutant Mi)</text>
+<text x="580.0" y="132.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">example M6: stall tests only Rs1D</text>
+<path d="M580 54 L580 82" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M580 146 L580 172" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="400" y="174" width="360" height="62" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="580.0" y="200.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">run the unit tests</text>
+<text x="580.0" y="222.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">tb_hazard, tb_alu, tb_regfile ...</text>
+<path d="M580 236 L580 262" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="400" y="264" width="360" height="62" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="580.0" y="290.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">run the system tests</text>
+<text x="580.0" y="312.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">riscvtest, t1, t2, t3, random</text>
+<path d="M580 326 L580 352" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="580,352 770,406 580,460 390,406" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="580" y="412.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">does a test FAIL ?</text>
+<path d="M770 406 L858 406" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="812" y="396" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="860" y="372" width="290" height="68" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="1005.0" y="401.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mutant is KILLED</text>
+<text x="1005.0" y="423.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the tests can see this error</text>
+<path d="M390 406 L302 406" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="372" y="396" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="10" y="372" width="290" height="68" rx="7" fill="#fee2e2" stroke="#c81e1e" stroke-width="2" />
+<text x="155.0" y="401.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mutant is ALIVE</text>
+<text x="155.0" y="423.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a test is missing</text>
+<path d="M155 440 L155 500" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<rect x="10" y="502" width="290" height="84" rx="7" fill="#fff" stroke="#c81e1e" stroke-width="2" />
+<text x="155.0" y="528.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">improve the test suite</text>
+<text x="155.0" y="550.512" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">ZeroE = 0 for beq (M13)</text>
+<text x="155.0" y="572.952" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">new program t6_m16 (M16)</text>
+<path d="M155 586 L155 612 L4 612 L4 205 L398 205" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="170" y="196" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#c81e1e" text-anchor="start" xml:space="preserve">run again</text>
+<path d="M1005 440 L1005 560 L752 560" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<polygon points="580,510 750,560 580,610 410,560" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="580" y="566.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">last mutant (18) ?</text>
+<path d="M580 610 L580 642" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="592" y="632" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M410 560 L350 560 L350 115 L398 115" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="372" y="550" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="330" y="644" width="500" height="66" rx="7" fill="#fff6d6" stroke="#b98900" stroke-width="2" />
+<text x="580.0" y="672.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mutation score = killed / 18</text>
+<text x="580.0" y="694.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">unit 15, system 16, together 18; improved: unit 16, system 17</text></svg>

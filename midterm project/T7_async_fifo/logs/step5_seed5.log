@@ -1,0 +1,23 @@
+VCD info: dumpfile step5.vcd opened for output.
+=== async_fifo random test, SEED = 5, 4000 words
+[50000]  ..  phase 1: fast writer, slow reader (write 100.0 MHz, read 29.4 MHz, p_push 50%, p_pop 90%)
+[36505000]  ..  phase 2: slow writer, fast reader (write 21.7 MHz, read 111.1 MHz, p_push 90%, p_pop 40%)
+[88651000]  ..  phase 3: nearly equal clocks (write 50.0 MHz, read 48.2 MHz, p_push 60%, p_pop 60%)
+[123264000]  ..  phase 4: random clock and probability changes every 2 us
+=== coverage: full 3138 write clocks, push-while-full 1541, empty 3940 read clocks, pop-while-empty 1741, max wlevel 16
+    student checks: push+pop within 2.0 ns 450 times, rempty fell 1119 times, a_empty_fall failures 0
+    coverage holes: 0
+    4006 words written, 4006 read, 0 data mismatches, 0 level errors
+    FIFO assertions (checked / failed):
+      F1  write Gray pointer changes at most 1 bit     9748 / 0
+      F2  wlevel <= DEPTH                              9749 / 0
+      F3  wfull = (wlevel == DEPTH)                    9749 / 0
+      F4  write pointer stays while full               1541 / 0
+      F5  read Gray pointer changes at most 1 bit     11225 / 0
+      F6  rlevel <= DEPTH                             11226 / 0
+      F7  rempty = (rlevel == 0)                      11226 / 0
+      F8  read pointer stays while empty               1740 / 0
+      F9  walmost_full = (wlevel >= 14)                9749 / 0
+      F10 ralmost_empty = (rlevel <= 2)               11226 / 0
+*** STEP 5 PASS ***
+../tb/tb_step5_random.v:129: $finish called at 194171060 (1ps)

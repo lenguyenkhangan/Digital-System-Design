@@ -1,0 +1,34 @@
+[*] GTKWave save file - T7 step7
+[timestart] 0
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step7_sync_fifo.u_a.clk
+@28
+tb_step7_sync_fifo.u_a.winc
+@22
+tb_step7_sync_fifo.u_a.wdata[15:0]
+@28
+tb_step7_sync_fifo.u_a.rinc
+@22
+tb_step7_sync_fifo.u_a.rdata[15:0]
+@24
+tb_step7_sync_fifo.u_a.count[4:0]
+@28
+tb_step7_sync_fifo.u_a.full
+@28
+tb_step7_sync_fifo.u_a.afull
+@28
+tb_step7_sync_fifo.u_a.empty
+@28
+tb_step7_sync_fifo.u_a.aempty
+@28
+tb_step7_sync_fifo.u_a.ovf
+@28
+tb_step7_sync_fifo.u_a.unf
+[pattern_trace] 1
+[pattern_trace] 0

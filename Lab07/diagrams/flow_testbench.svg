@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="40" width="200" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="120.0" y="65.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">program .asm</text>
+<text x="120.0" y="86.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">example forward.asm</text>
+<rect x="300" y="10" width="280" height="56" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="440.0" y="33.739999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mipsgold.py assembler</text>
+<text x="440.0" y="54.236000000000004" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">prog.hex</text>
+<rect x="300" y="86" width="280" height="56" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="440.0" y="109.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mipsgold.py model</text>
+<text x="440.0" y="130.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">expected.tv, regs.tv</text>
+<path d="M220 60 L260 60 L260 38 L300 38" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M220 80 L260 80 L260 114 L300 114" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="680" y="10" width="220" height="56" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="790.0" y="33.739999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">processor (top)</text>
+<text x="790.0" y="54.236000000000004" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">Verilog, simulated</text>
+<path d="M580 38 L680 38" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="680" y="130" width="220" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="790.0" y="155.39" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">each negedge clk:</text>
+<text x="790.0" y="175.68599999999998" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">write or store ?</text>
+<path d="M790 66 L790 130" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M790 190 L790 226" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="802" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<polygon points="790,226 990,284 790,342 590,284" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="790" y="278.9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">type, cycle, number</text>
+<text x="790" y="301.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">and value equal ?</text>
+<path d="M440 142 L440 284 L590 284" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="450" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">next line</text>
+<path d="M790 342 L790 372" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="802" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="690" y="372" width="200" height="44" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="790.0" y="400.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">next event</text>
+<path d="M990 284 L1010 284 L1010 330" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="1000" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="930" y="330" width="160" height="60" rx="7" fill="#fde3e3" stroke="#c81e1e" stroke-width="2" />
+<text x="1010.0" y="355.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ERROR</text>
+<text x="1010.0" y="376.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">errors + 1</text>
+<rect x="20" y="330" width="420" height="86" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="230.0" y="358.18" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">end of the test</text>
+<text x="230.0" y="378.676" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">all events seen, final registers equal,</text>
+<text x="230.0" y="399.796" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">errors = 0  -&gt;  PASS</text>
+<path d="M690 394 L440 394" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="565" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">after the last event</text>
+<path d="M1010 390 L1010 404 L890 404" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M900 160 L1060 160 L1060 100 L850 100 L850 130" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="910" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text></svg>

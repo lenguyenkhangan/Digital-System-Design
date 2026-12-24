@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 650" width="630" height="650"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><path d="M90 54.0 L250 54.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="54.0" r="5" fill="#3a4656"/>
+<path d="M135 82.0 L250 82.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="82.0" r="5" fill="#3a4656"/>
+<path d="M334 68.0 L440 68.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="74.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">yand</text>
+<text x="540" y="74.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG6</text>
+<path d="M90 138.0 L259.45 138.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="138.0" r="5" fill="#3a4656"/>
+<path d="M135 166.0 L259.45 166.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="166.0" r="5" fill="#3a4656"/>
+<path d="M334 152.0 L440 152.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="158.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">yor</text>
+<text x="540" y="158.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG5</text>
+<path d="M90 236.0 L250 236.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="236.0" r="5" fill="#3a4656"/>
+<path d="M346 236.0 L440 236.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="242.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">ynot</text>
+<text x="540" y="242.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG4</text>
+<path d="M90 306.0 L250 306.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="306.0" r="5" fill="#3a4656"/>
+<path d="M135 334.0 L250 334.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="334.0" r="5" fill="#3a4656"/>
+<path d="M346 320.0 L440 320.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="326.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">ynand</text>
+<text x="540" y="326.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG3</text>
+<path d="M90 390.0 L259.45 390.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="390.0" r="5" fill="#3a4656"/>
+<path d="M135 418.0 L259.45 418.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="418.0" r="5" fill="#3a4656"/>
+<path d="M346 404.0 L440 404.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="410.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">ynor</text>
+<text x="540" y="410.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG2</text>
+<path d="M90 474.0 L258.4375 474.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="474.0" r="5" fill="#3a4656"/>
+<path d="M135 502.0 L258.4375 502.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="502.0" r="5" fill="#3a4656"/>
+<path d="M334 488.0 L440 488.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="494.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">yxor</text>
+<text x="540" y="494.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG1</text>
+<path d="M90 558.0 L258.4375 558.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="558.0" r="5" fill="#3a4656"/>
+<path d="M135 586.0 L258.4375 586.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="135" cy="586.0" r="5" fill="#3a4656"/>
+<path d="M346 572.0 L440 572.0" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="452" y="578.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">yxnor</text>
+<text x="540" y="578.0" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">LEDG0</text>
+<path d="M90 30 L90 558" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M135 30 L135 586" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="90" y="20" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a</text>
+<text x="135" y="20" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b</text>
+<text x="68" y="56" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="end" xml:space="preserve">SW1</text>
+<text x="155" y="30" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">SW0</text>
+<path d="M250 40 H306.0 A28.0 28.0 0 0 1 306.0 96 H250 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="287.8" y="73.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G1</text>
+<path d="M250 124 Q302.08 124 334 152.0 Q302.08 180 250 180 Q275.2 152.0 250 124 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="289.48" y="157.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G2</text>
+<path d="M250 208 L334 236.0 L250 264 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="340" cy="236.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="277.72" y="241.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G3</text>
+<path d="M250 292 H306.0 A28.0 28.0 0 0 1 306.0 348 H250 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="340" cy="320.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="287.8" y="325.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G4</text>
+<path d="M250 376 Q302.08 376 334 404.0 Q302.08 432 250 432 Q275.2 404.0 250 376 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="340" cy="404.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="289.48" y="409.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G5</text>
+<path d="M250 460 Q272.5 488.0 250 516" fill="none" stroke="#1f63b5" stroke-width="2.4"/><path d="M259 460 Q305.5 460 334 488.0 Q305.5 516 259 516 Q281.5 488.0 259 460 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="294.25" y="493.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G6</text>
+<path d="M250 544 Q272.5 572.0 250 600" fill="none" stroke="#1f63b5" stroke-width="2.4"/><path d="M259 544 Q305.5 544 334 572.0 Q305.5 600 259 600 Q281.5 572.0 259 544 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="340" cy="572.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="294.25" y="577.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">G7</text></svg>

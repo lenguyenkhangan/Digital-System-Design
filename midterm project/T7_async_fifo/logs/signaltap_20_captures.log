@@ -1,0 +1,21 @@
+1 word 305 wgray ('11001', '11011') | s2 ('11001', '11011') result 305 seq ok same word
+2 word 309 wgray ('11111', '11101') | s2 ('11111', '11101') result 309 seq ok same word
+3 word 313 wgray ('10101', '10111') | s2 ('10101', '10111') result 313 seq ok same word
+4 word 317 wgray ('10011', '10001') | s2 ('10011', '10001') result 317 seq ok same word
+5 word 321 wgray ('00001', '00011') | s2 ('00001', '00011') result 321 seq ok same word
+6 word 325 wgray ('00111', '00101') | s2 ('00111', '00101') result 325 seq ok same word
+7 word 329 wgray ('01101', '01111') | s2 ('01101', '01111') result 329 seq ok same word
+8 word 333 wgray ('01011', '01001') | s2 ('01011', '01001') result 333 seq ok same word
+9 word 337 wgray ('11001', '11011') | s2 ('11001', '11011') result 337 seq ok same word
+10 word 341 wgray ('11111', '11101') | s2 ('11111', '11101') result 341 seq ok same word
+11 word 345 wgray ('10101', '10111') | s2 ('10101', '10111') result 345 seq ok same word
+12 word 349 wgray ('10011', '10001') | s2 ('10011', '10001') result 349 seq ok same word
+13 word 353 wgray ('00001', '00011') | s2 ('00001', '00011') result 353 seq ok same word
+14 word 357 wgray ('00111', '00101') | s2 ('00111', '00101') result 357 seq ok same word
+15 word 360 wgray ('01100', '01101') | s2 ('01100', '01101') result 360 seq ok same word
+16 word 364 wgray ('01010', '01011') | s2 ('01010', '01011') result 364 seq ok same word
+17 word 368 wgray ('11000', '11001') | s2 ('11000', '11001') result 368 seq ok same word
+18 word 372 wgray ('11110', '11111') | s2 ('11110', '11111') result 372 seq ok same word
+19 word 376 wgray ('10100', '10101') | s2 ('10100', '10101') result 376 seq ok same word
+20 word 380 wgray ('10010', '10011') | s2 ('10010', '10011') result 380 seq ok same word
+sequence ok 20 same word 20 pointer = word mod 32 20 different words 20

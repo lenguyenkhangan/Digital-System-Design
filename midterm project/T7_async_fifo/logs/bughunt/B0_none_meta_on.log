@@ -1,0 +1,12 @@
+﻿VCD info: dumpfile step5.vcd opened for output.
+=== async_fifo random test, SEED = 1, 4000 words
+[50000]  ..  phase 1: fast writer, slow reader (write 100.0 MHz, read 29.4 MHz, p_push 50%, p_pop 90%)
+[36785000]  ..  phase 2: slow writer, fast reader (write 21.7 MHz, read 111.1 MHz, p_push 90%, p_pop 40%)
+[88103000]  ..  phase 3: nearly equal clocks (write 50.0 MHz, read 48.2 MHz, p_push 60%, p_pop 60%)
+[122436000]  ..  phase 4: random clock and probability changes every 2 us
+=== coverage: full 3301 write clocks, push-while-full 1773, empty 4436 read clocks, pop-while-empty 1783, max wlevel 16
+    student checks: push+pop within 2.0 ns 429 times, rempty fell 1096 times, a_empty_fall failures 0
+    coverage holes: 0
+    4050 words written, 4050 read, 0 data mismatches, 0 level errors
+*** STEP 5 PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step5_random.v:125: $finish called at 208841070 (1ps)

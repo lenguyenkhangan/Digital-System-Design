@@ -1,0 +1,23 @@
+VCD info: dumpfile step8.vcd opened for output.
+[46000]  ok  after reset: walmost_full = 0, ralmost_empty = 1
+--- T1 fill to 16 words, then drain
+[600000]  ok  walmost_full rises right after push 14
+[1680000]  ok  ralmost_empty rises right after the pop that leaves 2 words
+--- T2 random clocks and traffic, SEED = 3
+    3599 words (16-word FIFO), 3323 words (8-word FIFO)
+    true level >= 14: 5405 clocks, true level <= 2: 5850 clocks (8-word FIFO: 6904, 7362)
+    flags on the safe side: walmost_full still 1 for 615 clocks, ralmost_empty still 1 for 534 clocks
+    FIFO assertions (checked / failed):
+      F1  write Gray pointer changes at most 1 bit    11096 / 0
+      F2  wlevel <= DEPTH                             11097 / 0
+      F3  wfull = (wlevel == DEPTH)                   11097 / 0
+      F4  write pointer stays while full               2656 / 0
+      F5  read Gray pointer changes at most 1 bit     12109 / 0
+      F6  rlevel <= DEPTH                             12110 / 0
+      F7  rempty = (rlevel == 0)                      12110 / 0
+      F8  read pointer stays while empty               2606 / 0
+      F9  walmost_full = (wlevel >= 14)               11097 / 0
+      F10 ralmost_empty = (rlevel <= 2)               12110 / 0
+    8-word FIFO: 0 assertion failures
+*** STEP 8 PASS ***
+../tb/tb_step8_almost.v:89: $finish called at 301920000 (1ps)

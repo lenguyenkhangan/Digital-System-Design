@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 1050" width="1720" height="1050"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><path d="M1570 905 L1596 905 L1596 1026 L90 1026 L90 500 L168 500" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="104" y="1018" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">pcnext</text>
+<path d="M240 500 L328 500" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<path d="M285 500 L285 870 L328 870" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="285" cy="500" r="5" fill="#3a4656"/>
+<text x="284" y="489" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pc[7:2]</text>
+<path d="M430 890 L1181 890" fill="none" stroke="#3a4656" stroke-width="2.6" />
+<text x="620" y="881" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcplus4</text>
+<path d="M1180 890 L1208 890" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="1180" cy="890" r="5" fill="#3a4656"/>
+<path d="M1180 890 L1180 922 L1418 922" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="1180" cy="890" r="5" fill="#3a4656"/>
+<path d="M1000 890 L1000 958" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="1000" cy="890" r="5" fill="#3a4656"/>
+<path d="M440 500 L500 500" fill="none" stroke="#3a4656" stroke-width="2.6" />
+<circle cx="500" cy="500" r="5" fill="#3a4656"/>
+<text x="466" y="489" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">instr</text>
+<path d="M500 500 L500 135 L558 135" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="492" y="330" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">op = instr[31:26]</text>
+<path d="M500 140 L500 40 L1120 40 L1120 78" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="500" cy="135" r="5" fill="#3a4656"/>
+<text x="690" y="32" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">funct = instr[5:0]</text>
+<path d="M500 450 L718 450" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="500" cy="450" r="5" fill="#3a4656"/>
+<text x="659" y="441" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">instr[25:21]</text>
+<path d="M500 490 L718 490" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="659" y="481" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">instr[20:16]</text>
+<path d="M500 500 L500 580 L574 580" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="500" cy="580" r="5" fill="#3a4656"/>
+<text x="538" y="571" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">[20:16]</text>
+<path d="M500 500 L500 625 L574 625" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="500" cy="625" r="5" fill="#3a4656"/>
+<text x="538" y="616" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">[15:11]</text>
+<path d="M606 602 L718 602" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="662" y="593" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">writereg</text>
+<path d="M500 500 L500 800 L718 800" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="500" cy="800" r="5" fill="#3a4656"/>
+<text x="610" y="791" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">instr[15:0]</text>
+<path d="M500 800 L500 980 L828 980" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="610" y="971" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">instr[25:0]</text>
+<path d="M1192 980 L1500 980 L1500 940 L1538 940" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1290" y="971" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">jump target</text>
+<path d="M890 460 L1058 460" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1014" y="451" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">srca</text>
+<path d="M890 600 L948 600" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<path d="M912 600 L912 705 L1250 705 L1250 650 L1288 650" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="912" cy="600" r="5" fill="#3a4656"/>
+<text x="1180" y="697" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">writedata</text>
+<path d="M935 800 L935 660 L948 660" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="935" cy="800" r="5" fill="#3a4656"/>
+<path d="M850 800 L936 800" fill="none" stroke="#3a4656" stroke-width="2.6" />
+<text x="892" y="791" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">signimm</text>
+<path d="M935 800 L1008 800" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="935" cy="800" r="5" fill="#3a4656"/>
+<path d="M1110 800 L1208 800" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1160" y="791" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">signimmsh</text>
+<path d="M980 630 L1058 630" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1018" y="621" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">srcb</text>
+<path d="M1170 530 L1231 530" fill="none" stroke="#3a4656" stroke-width="2.6" />
+<path d="M1230 530 L1288 530" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1230" y="555" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">aluout</text>
+<path d="M1230 530 L1230 400 L1455 400 L1455 505 L1498 505" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<circle cx="1230" cy="530" r="5" fill="#3a4656"/>
+<text x="1292" y="391" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">aluout</text>
+<path d="M1170 500 L1205 500 L1205 330 L1290 330 L1290 192" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1250" y="321" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">zero</text>
+<path d="M1410 565 L1498 565" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1453" y="556" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">readdata</text>
+<path d="M1530 535 L1570 535 L1570 742 L680 742 L680 660 L718 660" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1400" y="734" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">result</text>
+<path d="M1310 850 L1418 850" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1364" y="841" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcbranch</text>
+<path d="M1450 880 L1538 880" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="1496" y="871" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcnextbr</text>
+<path d="M593 190 L593 558" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="599" y="400" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">regdst</text>
+<path d="M805 190 L805 328" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<path d="M805 358 L805 418" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="811" y="300" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">regwrite</text>
+<path d="M965 190 L965 578" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="959" y="400" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="end" xml:space="preserve">alusrc</text>
+<path d="M985 190 L985 272 L1660 272 L1660 815 L1555 815 L1555 857" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1666" y="640" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">jump</text>
+<path d="M998 190 L998 252 L1515 252 L1515 483" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1521" y="420" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">memtoreg</text>
+<path d="M1011 190 L1011 232 L1350 232 L1350 328" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<path d="M1350 358 L1350 438" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1356" y="308" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">memwrite</text>
+<path d="M1024 190 L1024 212 L1230 212 L1230 192" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1134" y="207" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="start" xml:space="preserve">branch</text>
+<path d="M1030 120 L1058 120" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<path d="M1120 190 L1120 458" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1112" y="375" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="end" xml:space="preserve">alucontrol</text>
+<path d="M1350 135 L1620 135 L1620 795 L1435 795 L1435 837" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="1480" y="126" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1f63b5" text-anchor="middle" xml:space="preserve">pcsrc</text>
+<rect x="540" y="56" width="830" height="166" rx="8" fill="none" stroke="#7c93b5" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="610" y="213" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#4a5e7c" text-anchor="start" xml:space="preserve">controller c</text>
+<rect x="560" y="80" width="470" height="110" rx="6" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="795.0" y="131.15" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">maindec md</text>
+<text x="795.0" y="153.15" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">opcode to control signals</text>
+<rect x="1060" y="80" width="120" height="110" rx="6" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="1120.0" y="131.15" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">aludec ad</text>
+<text x="1120.0" y="153.15" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">ALUOp, funct</text>
+<rect x="1200" y="80" width="150" height="110" rx="6" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="1275.0" y="131.15" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcsrc =</text>
+<text x="1275.0" y="153.15" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">branch &amp; zero</text>
+<rect x="771" y="328" width="68" height="30" rx="5" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="805" y="350" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">&amp; en</text>
+<rect x="1316" y="328" width="68" height="30" rx="5" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="1350" y="350" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">&amp; en</text>
+<rect x="170" y="440" width="70" height="120" rx="6" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="205.0" y="495.45" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcreg</text>
+<text x="205.0" y="517.45" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">flopenr</text>
+<rect x="330" y="440" width="110" height="130" rx="6" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="385.0" y="490.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">imem</text>
+<text x="385.0" y="512.65" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">64 x 32</text>
+<text x="385.0" y="534.65" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">program</text>
+<rect x="720" y="420" width="170" height="270" rx="6" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="805.0" y="551.15" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">regfile rf</text>
+<text x="805.0" y="573.15" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">32 x 32 bit</text>
+<text x="727" y="455" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">ra1</text>
+<text x="727" y="495" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">ra2</text>
+<text x="727" y="607" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">wa3</text>
+<text x="727" y="665" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">wd3</text>
+<text x="883" y="465" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="end" xml:space="preserve">rd1</text>
+<text x="883" y="605" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="end" xml:space="preserve">rd2</text>
+<text x="815" y="438" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">we3</text>
+<rect x="1290" y="440" width="120" height="250" rx="6" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="1350" y="500" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">dmem</text>
+<text x="1350" y="618" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">64 x 32 data</text>
+<text x="1297" y="535" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">a</text>
+<text x="1297" y="655" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">wd</text>
+<text x="1403" y="570" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="end" xml:space="preserve">rd</text>
+<text x="1360" y="458" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">we</text>
+<polygon points="1060,430 1170,488 1170,602 1060,660 1060,565.7 1084,545.0 1060,524.3" fill="#fdeedd" stroke="#3a4656" stroke-width="2"/>
+<text x="1126" y="552.0" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">alu</text>
+<rect x="720" y="775" width="130" height="50" rx="6" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="785.0" y="806.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">signext se</text>
+<rect x="1010" y="775" width="100" height="50" rx="6" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="1060.0" y="806.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">sl2 immsh</text>
+<rect x="330" y="850" width="100" height="80" rx="6" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="380.0" y="886.15" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcadd1</text>
+<text x="380.0" y="908.15" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">+ 4</text>
+<rect x="1210" y="780" width="100" height="125" rx="6" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="1260.0" y="838.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcadd2</text>
+<text x="1260.0" y="860.65" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">+</text>
+<rect x="830" y="960" width="360" height="40" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="1010" y="986" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">{pcplus4[31:28], instr[25:0], 2&#x27;b00}</text>
+<polygon points="576,558 606,572 606,634 576,648" fill="#fff" stroke="#3a4656" stroke-width="2"/>
+<text x="587" y="586" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="587" y="631" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1</text>
+<text x="591" y="672" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">wrmux</text>
+<polygon points="950,578 980,592 980,668 950,682" fill="#fff" stroke="#3a4656" stroke-width="2"/>
+<text x="961" y="606" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="961" y="666" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1</text>
+<text x="1026" y="682" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">srcbmux</text>
+<polygon points="1500,485 1530,499 1530,571 1500,585" fill="#fff" stroke="#3a4656" stroke-width="2"/>
+<text x="1511" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1511" y="571" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1</text>
+<text x="1515" y="606" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">resmux</text>
+<polygon points="1420,830 1450,844 1450,928 1420,942" fill="#fff" stroke="#3a4656" stroke-width="2"/>
+<text x="1431" y="856" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1</text>
+<text x="1431" y="928" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1440" y="962" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcbrmux</text>
+<polygon points="1540,850 1570,864 1570,946 1540,960" fill="#fff" stroke="#3a4656" stroke-width="2"/>
+<text x="1551" y="886" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="1551" y="946" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1</text>
+<text x="1548" y="982" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcmux</text>
+<text x="205" y="582" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#4a5666" text-anchor="middle" xml:space="preserve">clk, reset, en</text>
+<text x="300" y="913" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">32&#x27;d4</text>
+<path d="M303 908 L328 908" fill="none" stroke="#3a4656" stroke-width="2"  marker-end="url(#m3a4656)"/>
+<rect x="30" y="40" width="400" height="250" rx="6" fill="#fff" stroke="#9aa5b1" stroke-width="2" />
+<text x="48" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">Legend</text>
+<rect x="48" y="86" width="34" height="22" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="94" y="103" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">clocked storage inside mips</text>
+<rect x="48" y="120" width="34" height="22" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="94" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">memory outside mips (in top / lab8_top)</text>
+<rect x="48" y="154" width="34" height="22" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="94" y="171" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">controller (combinational)</text>
+<path d="M48 200 L84 200" fill="none" stroke="#3a4656" stroke-width="2.6"  marker-end="url(#m3a4656)"/>
+<text x="94" y="206" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">data</text>
+<path d="M210 200 L246 200" fill="none" stroke="#1f63b5" stroke-width="2.2"  marker-end="url(#m1f63b5)"/>
+<text x="256" y="206" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">control signal</text>
+<text x="48" y="240" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">aluop: from maindec to aludec</text>
+<text x="48" y="268" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">mux: input 0 is used when select = 0</text></svg>

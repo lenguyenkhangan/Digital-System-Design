@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="270" y="14" width="300" height="56" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="420.0" y="48.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Rising edge of CLOCK_50</text>
+<path d="M420 70 L420 98" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="420,100 550,146 420,192 290,146" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="420" y="151.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY1 pressed ?</text>
+<path d="M550 146 L648 146" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="590" y="136" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="650" y="120" width="190" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="745.0" y="153.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pc = 0</text>
+<path d="M420 192 L420 226" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="432" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">no</text>
+<polygon points="420,228 550,276 420,324 290,276" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="420" y="281.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW17 = 1 ?</text>
+<path d="M290 276 L150 276 L150 336" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="270" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">no</text>
+<path d="M550 276 L690 276 L690 336" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="570" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="50" y="338" width="200" height="56" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="150.0" y="361.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = step</text>
+<text x="150.0" y="383.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">1 when KEY0 goes down</text>
+<rect x="590" y="338" width="200" height="56" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="690.0" y="361.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = tick</text>
+<text x="690.0" y="383.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">1 once per second</text>
+<path d="M150 394 L150 424 L690 424 L690 394" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="420" cy="424" r="5" fill="#3a4656"/>
+<path d="M420 424 L420 452" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="420,454 550,500 420,546 290,500" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="420" y="505.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 1 ?</text>
+<path d="M550 500 L880 500" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="566" y="490" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">no: pc keeps its value</text>
+<circle cx="880" cy="500" r="5" fill="#3a4656"/>
+<path d="M420 546 L420 580" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="432" y="568" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="320" y="582" width="200" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="420.0" y="615.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pc = pc + 4</text>
+<path d="M520 608 L880 608 L880 42 L572 42" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M840 146 L880 146" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="880" cy="146" r="5" fill="#3a4656"/>
+<text x="20" y="540" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">instr = RAM[pc[7:2]]</text>
+<text x="20" y="564" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">follows pc without a clock.</text>
+<text x="20" y="600" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">The reset also works</text>
+<text x="20" y="622" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">without a clock edge.</text></svg>

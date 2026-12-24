@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 456" width="1100" height="456"><defs></defs><rect width="100%" height="100%" fill="#fff"/><text x="16" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">instruction</text>
+<text x="284" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">cycle</text>
+<text x="349.25" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">21</text>
+<text x="447.75" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">22</text>
+<rect x="398.5" y="44" width="98.5" height="224" rx="4" fill="#fff3f3" stroke="#f3b9b9" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="546.25" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">23</text>
+<rect x="497.0" y="44" width="98.5" height="224" rx="4" fill="#fff3f3" stroke="#f3b9b9" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="644.75" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">24</text>
+<text x="743.25" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">25</text>
+<text x="841.75" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">26</text>
+<text x="940.25" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">27</text>
+<text x="1038.75" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">28</text>
+<text x="16" y="84" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">40</text>
+<text x="52" y="84" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">lw $15, 0($13)</text>
+<rect x="303.0" y="58" width="92.5" height="40" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="349.25" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="401.5" y="58" width="92.5" height="40" rx="6" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="447.75" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="500.0" y="58" width="92.5" height="40" rx="6" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="546.25" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="598.5" y="58" width="92.5" height="40" rx="6" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="644.75" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#3a4656" text-anchor="middle" xml:space="preserve">W</text>
+<text x="16" y="136" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">44</text>
+<text x="52" y="136" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">beq $15, $12, ok</text>
+<rect x="303.0" y="110" width="92.5" height="40" rx="6" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="349.25" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="401.5" y="110" width="92.5" height="40" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="447.75" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="500.0" y="110" width="92.5" height="40" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="546.25" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="598.5" y="110" width="92.5" height="40" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="644.75" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="697.0" y="110" width="92.5" height="40" rx="6" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="743.25" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="795.5" y="110" width="92.5" height="40" rx="6" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="841.75" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">M</text>
+<rect x="894.0" y="110" width="92.5" height="40" rx="6" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="940.25" y="137" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#3a4656" text-anchor="middle" xml:space="preserve">W</text>
+<text x="16" y="188" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">48</text>
+<text x="52" y="188" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">addi $16, $0, 1</text>
+<rect x="401.5" y="162" width="92.5" height="40" rx="6" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="447.75" y="189" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="500.0" y="162" width="92.5" height="40" rx="6" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="546.25" y="189" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="598.5" y="162" width="92.5" height="40" rx="6" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="644.75" y="189" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="697.0" y="162" width="92.5" height="40" rx="6" fill="#fff" stroke="#c81e1e" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="743.25" y="188" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">flushed</text>
+<text x="16" y="240" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">4C</text>
+<text x="52" y="240" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">addi $17, $0, 2</text>
+<rect x="697.0" y="214" width="92.5" height="40" rx="6" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="743.25" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="795.5" y="214" width="92.5" height="40" rx="6" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="841.75" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="894.0" y="214" width="92.5" height="40" rx="6" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="940.25" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="992.5" y="214" width="92.5" height="40" rx="6" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="1038.75" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">M</text>
+<text x="284" y="306" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="end" xml:space="preserve">PCF</text>
+<rect x="303.0" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="349.25" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">44</text>
+<rect x="401.5" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="447.75" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">48</text>
+<rect x="500.0" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="546.25" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">48</text>
+<rect x="598.5" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="644.75" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">48</text>
+<rect x="697.0" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="743.25" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">4C</text>
+<rect x="795.5" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="841.75" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="894.0" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="940.25" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">54</text>
+<rect x="992.5" y="288" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="1038.75" y="307" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">50</text>
+<text x="284" y="340" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="end" xml:space="preserve">StallF, StallD, FlushE</text>
+<rect x="303.0" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="349.25" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="401.5" y="322" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="447.75" y="341" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="500.0" y="322" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="546.25" y="341" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="598.5" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="644.75" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="697.0" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="743.25" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="795.5" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="841.75" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="894.0" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="940.25" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="992.5" y="322" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="1038.75" y="341" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<text x="284" y="374" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="end" xml:space="preserve">FlushD</text>
+<rect x="303.0" y="356" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="349.25" y="375" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="401.5" y="356" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="447.75" y="375" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">x</text>
+<rect x="500.0" y="356" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="546.25" y="375" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="598.5" y="356" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="644.75" y="375" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="697.0" y="356" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="743.25" y="375" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="795.5" y="356" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="841.75" y="375" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="894.0" y="356" width="92.5" height="26" rx="4" fill="#fdeedd" stroke="#b98900" stroke-width="1.5" />
+<text x="940.25" y="375" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="992.5" y="356" width="92.5" height="26" rx="4" fill="#fff" stroke="#d5dbe2" stroke-width="1.5" />
+<text x="1038.75" y="375" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#7a8593" text-anchor="middle" xml:space="preserve">0</text>
+<text x="16" y="408" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Cycle 22: lwstall and branchstall, lw is in Execute. Cycle 23: branchstall, lw is in Memory.</text>
+<text x="16" y="432" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Cycle 24: lw writes $15 at the falling edge, beq reads it in the second half of the cycle. The branch is taken.</text></svg>

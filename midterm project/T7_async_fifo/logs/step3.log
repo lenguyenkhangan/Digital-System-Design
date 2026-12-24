@@ -1,0 +1,16 @@
+﻿VCD info: dumpfile step3.vcd opened for output.
+--- T1 reset
+[46000]  ok  rempty = 1, wfull = 0, levels 0
+--- T2 fill: 16 pushes
+[680000]  ok  wfull = 1 and wlevel = 16 right after the 16th push
+[796000]  ok  read side sees 16 words (after the 2-FF crossing)
+--- T3 push while full is ignored
+--- T4 drain in order
+[930000]  ..  wfull dropped 3 write clocks after the first pop (expected 3..4)
+[1860000]  ok  16 words in order, then rempty = 1 (0xDEAD was not stored)
+--- T5 empty -> not empty latency
+[1995000]  ..  rempty dropped 4 read clocks after the push (expected 3..4: 1 write clock + 2 FF + flag register)
+--- T6 streaming 300 words, reader 3x faster than the writer
+[8079000]  ok  300 words streamed without loss or duplication
+*** STEP 3 PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step3_async_fifo.v:75: $finish called at 8078500 (1ps)

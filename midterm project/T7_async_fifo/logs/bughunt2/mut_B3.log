@@ -1,0 +1,169 @@
+VCD info: dumpfile step5.vcd opened for output.
+=== async_fifo random test, SEED = 1, 4000 words
+[50000]  ..  phase 1: fast writer, slow reader (write 100.0 MHz, read 29.4 MHz, p_push 50%, p_pop 90%)
+[36785000]  ..  phase 2: slow writer, fast reader (write 21.7 MHz, read 111.1 MHz, p_push 90%, p_pop 40%)
+[37279000] ASSERTION F7 FAILED
+[37283000] FAIL rlevel 31 > true level 0
+[37288000] ASSERTION F6 FAILED
+[37288000] ASSERTION F7 FAILED
+[37292000] FAIL rlevel 31 > true level 0
+[37292000] ASSERTION a_empty_fall FAILED: rempty fell but wgray = rgray = 11000
+[37297000] FAIL word 1008 = 4f06, expected a2b4
+[37297000] ASSERTION F6 FAILED
+[37306000] ASSERTION F6 FAILED
+[37306000] ASSERTION F7 FAILED
+[37315000] FAIL word 1009 = e971, expected cce3
+[37342000] FAIL true level -1
+[37342000] FAIL wlevel 6 < true level -1
+[37360000] FAIL word 1010 = 0ba8, expected 6eda
+[37369000] FAIL word 1011 = b5e3, expected 8911
+[37388000] FAIL true level -2
+[37414000] FAIL word 1012 = d7da, expected 2b48
+[37434000] FAIL true level -2
+[37441000] FAIL word 1013 = 7615, expected 5587
+[37450000] FAIL word 1014 = 904c, expected f7fe
+[37468000] FAIL word 1015 = 3287, expected 1635
+[37480000] FAIL true level -4
+[37486000] FAIL word 1016 = 5cff, expected b06d
+[37526000] FAIL true level -6
+[37572000] FAIL true level -8
+[37595000] ASSERTION F2 FAILED
+[37618000] FAIL true level -8
+[37641000] ASSERTION F2 FAILED
+[37664000] FAIL true level -10
+[37687000] ASSERTION F2 FAILED
+[37710000] FAIL true level -13
+[37756000] FAIL true level -13
+[37802000] FAIL true level -13
+[37848000] FAIL true level -15
+[37894000] FAIL true level -17
+[37940000] FAIL true level -19
+[37986000] FAIL true level -19
+[38032000] FAIL true level -19
+[38078000] FAIL true level -20
+[38124000] FAIL true level -25
+[38170000] FAIL true level -28
+[38216000] FAIL true level -28
+[38262000] FAIL true level -29
+[38308000] FAIL true level -32
+[38354000] FAIL true level -31
+[38381000] ASSERTION a_empty_fall FAILED: rempty fell but wgray = rgray = 00100
+[38400000] FAIL true level -33
+[38446000] FAIL true level -35
+[38492000] FAIL true level -37
+[38538000] FAIL true level -39
+[38584000] FAIL true level -40
+[38630000] FAIL true level -41
+[38676000] FAIL true level -41
+[38722000] FAIL true level -41
+[38768000] FAIL true level -41
+[38814000] FAIL true level -43
+[38860000] FAIL true level -43
+[38906000] FAIL true level -44
+[38952000] FAIL true level -45
+[38998000] FAIL true level -46
+[39044000] FAIL true level -46
+[39090000] FAIL true level -46
+[39136000] FAIL true level -46
+[39182000] FAIL true level -47
+[39228000] FAIL true level -47
+[39274000] FAIL true level -47
+[39320000] FAIL true level -48
+[39366000] FAIL true level -47
+[39412000] FAIL true level -50
+[39458000] FAIL true level -50
+[39504000] FAIL true level -49
+[39550000] FAIL true level -52
+[39596000] FAIL true level -53
+[39642000] FAIL true level -56
+[39688000] FAIL true level -56
+[39734000] FAIL true level -59
+[39780000] FAIL true level -62
+[39826000] FAIL true level -63
+[39866000] ASSERTION a_empty_fall FAILED: rempty fell but wgray = rgray = 00011
+[39872000] FAIL true level -65
+[39918000] FAIL true level -65
+[39964000] FAIL true level -64
+[40010000] FAIL true level -63
+[40037000] ASSERTION a_empty_fall FAILED: rempty fell but wgray = rgray = 00101
+[40056000] FAIL true level -66
+[40102000] FAIL true level -67
+[40148000] FAIL true level -67
+[40194000] FAIL true level -67
+[40240000] FAIL true level -67
+[40286000] FAIL true level -68
+[40332000] FAIL true level -70
+[40378000] FAIL true level -72
+[40424000] FAIL true level -74
+[40470000] FAIL true level -75
+[40516000] FAIL true level -77
+[40562000] FAIL true level -76
+[40608000] FAIL true level -79
+[40654000] FAIL true level -81
+[40700000] FAIL true level -83
+[40746000] FAIL true level -82
+[40792000] FAIL true level -85
+[40838000] FAIL true level -86
+[40884000] FAIL true level -88
+[40930000] FAIL true level -87
+[40976000] FAIL true level -88
+[41022000] FAIL true level -88
+[41068000] FAIL true level -92
+[41114000] FAIL true level -92
+[41160000] FAIL true level -94
+[41206000] FAIL true level -95
+[41252000] FAIL true level -98
+[41298000] FAIL true level -99
+[41344000] FAIL true level -101
+[41390000] FAIL true level -102
+[41436000] FAIL true level -102
+[41482000] FAIL true level -102
+[41528000] FAIL true level -105
+[41574000] FAIL true level -108
+[41620000] FAIL true level -110
+[41666000] FAIL true level -112
+[41712000] FAIL true level -114
+[41758000] FAIL true level -114
+[41804000] FAIL true level -115
+[41850000] FAIL true level -117
+[41896000] FAIL true level -117
+[41942000] FAIL true level -119
+[41988000] FAIL true level -120
+[42034000] FAIL true level -120
+[42080000] FAIL true level -122
+[42126000] FAIL true level -122
+[42172000] FAIL true level -123
+[42218000] FAIL true level -123
+[42264000] FAIL true level -124
+[42310000] FAIL true level -126
+[42356000] FAIL true level -127
+[42402000] FAIL true level -127
+[42448000] FAIL true level -127
+[42494000] FAIL true level -127
+[42540000] FAIL true level -127
+[42586000] FAIL true level -127
+[42632000] FAIL true level -128
+[42678000] FAIL true level -128
+[42724000] FAIL true level -127
+[42770000] FAIL true level -128
+[42816000] FAIL true level -127
+[42862000] FAIL true level -127
+[42908000] FAIL true level -128
+[42954000] FAIL true level -127
+[43000000] FAIL true level -128
+[43046000] FAIL true level -127
+[43092000] FAIL true level -126
+[43138000] FAIL true level -127
+[43184000] FAIL true level -127
+[43230000] FAIL true level -127
+[43276000] FAIL true level -127
+[43322000] FAIL true level -128
+[43368000] FAIL true level -127
+[43414000] FAIL true level -128
+[43460000] FAIL true level -127
+[43506000] FAIL true level -127
+[43552000] FAIL true level -128
+[43598000] FAIL true level -127
+[43644000] FAIL true level -128
+[43690000] FAIL true level -127
+[43736000] FAIL tr

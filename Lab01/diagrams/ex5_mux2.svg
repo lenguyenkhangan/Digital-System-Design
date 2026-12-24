@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390"><defs></defs><rect width="100%" height="100%" fill="#fff"/><circle cx="110" cy="61.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="98" y="67.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i0</text>
+<path d="M115 61.0 L400 61.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="110" cy="330" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="98" y="336.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">sel</text>
+<path d="M115 330 L180 330 L180 103.0 L230 103.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M298 103.0 L400 103.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M180 275.0 L400 275.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="180" cy="275.0" r="5" fill="#3a4656"/>
+<circle cx="110" cy="233.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="98" y="239.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i1</text>
+<path d="M115 233.0 L172 233.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M172 233.0 A8 8 0 0 1 188 233.0" fill="none" stroke="#3a4656" stroke-width="2.5"/>
+<path d="M188 233.0 L400 233.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M504 82.0 L560 82.0 L560 150.5 L621.25 150.5" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M504 254.0 L560 254.0 L560 185.5 L621.25 185.5" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M710 168.0 L755 168.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="760" cy="168.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="772" y="174.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">y</text>
+<text x="340" y="133.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">net1</text>
+<text x="528" y="73.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">net3</text>
+<text x="528" y="278.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">net2</text>
+<text x="50" y="41.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW0</text>
+<text x="50" y="213.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW1</text>
+<text x="50" y="364" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW2</text>
+<text x="775" y="204.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG0</text>
+<path d="M400 40 H462.0 A42.0 42.0 0 0 1 462.0 124 H400 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="446.8" y="87.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g3</text>
+<path d="M400 212 H462.0 A42.0 42.0 0 0 1 462.0 296 H400 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="446.8" y="259.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g2</text>
+<path d="M230 78 L286 103.0 L230 128 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="292" cy="103.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="248.48" y="108.25" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g1</text>
+<path d="M610 133 Q672.0 133 710 168.0 Q672.0 203 610 203 Q640.0 168.0 610 133 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="657.0" y="173.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g4</text></svg>

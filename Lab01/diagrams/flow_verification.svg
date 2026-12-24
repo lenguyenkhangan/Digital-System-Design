@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1010" width="900" height="1010"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="140" y="20" width="380" height="66" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="48.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Write the circuit in Verilog</text>
+<text x="330.0" y="70.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">dataflow, behavioral, gate level</text>
+<path d="M330 86 L330 116" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="140" y="118" width="380" height="66" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="146.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Write a testbench</text>
+<text x="330.0" y="168.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">all input values, expected value for each</text>
+<path d="M330 184 L330 214" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="140" y="216" width="380" height="66" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="244.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Simulate</text>
+<text x="330.0" y="266.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">all models get the same inputs</text>
+<path d="M330 282 L330 312" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="330,314 500,376 330,438 160,376" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="382.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">Errors = 0 ?</text>
+<path d="M330 438 L330 484" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="466" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<path d="M500 376 L658 376" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="516" y="366" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<rect x="660" y="340" width="220" height="72" rx="7" fill="#fdecec" stroke="#c81e1e" stroke-width="2" />
+<text x="770.0" y="371.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Find the bug</text>
+<text x="770.0" y="393.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">read the FAIL line</text>
+<path d="M770 340 L770 53 L522 53" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="140" y="486" width="380" height="66" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="330.0" y="514.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Write the top level</text>
+<text x="330.0" y="536.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">connect SW / KEY and LEDs, pins from the csv</text>
+<path d="M330 552 L330 582" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="140" y="584" width="380" height="66" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="330.0" y="612.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Compile and program the DE2</text>
+<text x="330.0" y="634.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">Quartus II 9.0, .sof by USB-Blaster</text>
+<path d="M330 650 L330 680" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="140" y="682" width="380" height="66" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="330.0" y="710.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Set the switches, read the LEDs</text>
+<text x="330.0" y="732.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">compare with the truth table</text>
+<path d="M330 748 L330 778" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="330,780 500,842 330,904 160,842" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="848.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDs correct ?</text>
+<path d="M330 904 L330 944" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="930" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="220" y="946" width="220" height="50" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="330.0" y="978.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Exercise done</text>
+<path d="M500 842 L658 842" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="516" y="832" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<rect x="660" y="802" width="220" height="80" rx="7" fill="#fdecec" stroke="#c81e1e" stroke-width="2" />
+<text x="770.0" y="837.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Check the pins</text>
+<text x="770.0" y="859.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">and the active-low KEY</text>
+<path d="M770 802 L770 519 L522 519" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/></svg>

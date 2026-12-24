@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="150" y="14" width="650" height="652" rx="6" fill="#f6f9fd" stroke="#1f63b5" stroke-width="2" />
+<text x="166" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">alu4</text>
+<rect x="8" y="90" width="110" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="63.0" y="117.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a</text>
+<text x="63.0" y="139.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SW[3:0]</text>
+<rect x="8" y="200" width="110" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="63.0" y="227.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b</text>
+<text x="63.0" y="249.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SW[7:4]</text>
+<rect x="8" y="580" width="110" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="63.0" y="607.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">op</text>
+<text x="63.0" y="629.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SW[10:8]</text>
+<path d="M118 122 L190 122" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M190 97 L190 466" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M118 232 L215 232" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M215 128 L215 308" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M190 97 L258 97" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M215 128 L258 128" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="260" y="70" width="220" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="100.77000000000001" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ADD</text>
+<text x="370.0" y="123.578" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">t = a + b</text>
+<path d="M480 106 L558 106" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M190 187 L258 187" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M215 218 L258 218" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="260" y="160" width="220" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="190.77" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SUB</text>
+<text x="370.0" y="213.578" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">t = a + ~b + 1</text>
+<path d="M480 196 L558 196" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M190 277 L258 277" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M215 308 L258 308" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="260" y="250" width="220" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="280.77" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND  OR  XOR</text>
+<text x="370.0" y="303.578" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">bit by bit</text>
+<path d="M480 286 L558 286" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M190 376 L258 376" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="260" y="340" width="220" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="370.77" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">NOT</text>
+<text x="370.0" y="393.578" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">~a</text>
+<path d="M480 376 L558 376" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M190 466 L258 466" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="260" y="430" width="220" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="370.0" y="460.77" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SHL  SHR</text>
+<text x="370.0" y="483.578" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">move by one bit</text>
+<path d="M480 466 L558 466" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="560" y="46" width="110" height="466" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="615" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">select</text>
+<text x="615" y="91" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">case (op)</text>
+<text x="568" y="132" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">000</text>
+<text x="568" y="222" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">001</text>
+<text x="568" y="312" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">010 .. 100</text>
+<text x="568" y="402" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">101</text>
+<text x="568" y="492" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">110, 111</text>
+<path d="M118 612 L615 612 L615 514" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M670 120 L858 120" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="752" y="110" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">y</text>
+<rect x="860" y="86" width="132" height="68" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="115.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX0</text>
+<text x="926.0" y="137.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">result Y</text>
+<circle cx="700" cy="120" r="5" fill="#1f63b5"/>
+<path d="M700 120 L700 242 L718 242" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="720" y="206" width="64" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="752.0" y="237.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">n</text>
+<text x="752.0" y="259.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">y[3]</text>
+<path d="M784 242 L858 242" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M700 242 L700 342 L718 342" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="720" y="306" width="64" height="72" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="752.0" y="337.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">z</text>
+<text x="752.0" y="359.73199999999997" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">y = 0</text>
+<path d="M784 342 L858 342" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M670 420 L858 420" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="752" y="411" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">c</text>
+<path d="M670 488 L858 488" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="752" y="479" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">v</text>
+<rect x="860" y="214" width="132" height="58" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="238.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDG[3]</text>
+<text x="926.0" y="260.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">negative</text>
+<rect x="860" y="314" width="132" height="58" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="338.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDG[0]</text>
+<text x="926.0" y="360.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">zero</text>
+<rect x="860" y="390" width="132" height="58" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="414.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDG[1]</text>
+<text x="926.0" y="436.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">carry</text>
+<rect x="860" y="460" width="132" height="58" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="484.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDG[2]</text>
+<text x="926.0" y="506.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">overflow</text>
+<text x="166" y="650" font-family="Segoe UI,Arial,sans-serif" font-size="17.5" font-weight="400" fill="#4a5666" text-anchor="start" xml:space="preserve">AND, OR, XOR and NOT give c = 0 and v = 0. SHL and SHR give v = 0.</text></svg>

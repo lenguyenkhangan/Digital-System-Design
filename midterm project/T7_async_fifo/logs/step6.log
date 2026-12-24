@@ -1,0 +1,12 @@
+﻿VCD info: dumpfile step6.vcd opened for output.
+--- T1 OP = pass, PACE = 8 B clocks
+[49270000]  ok  20 words, each equal to its number; TX level 0, RX level 2
+--- T2 OP = invert
+[56831000]  ..  first inverted word: number 22
+[150070000]  ok  words up to 21 were already buffered (TX + RX FIFO), then all inverted
+--- T3 pause the worker
+[400070000]  ok  paused after 62 words: RX drained to 0, TX full (16)
+--- T4 resume
+[448830000]  ok  82 words, sequence continued without a gap
+*** STEP 6 PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step6_system.v:50: $finish called at 448830000 (1ps)

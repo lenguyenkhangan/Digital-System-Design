@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1516" width="1100" height="1516"><defs><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="330" y="14" width="330" height="72" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="495.0" y="45.12" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[17:0]</text>
+<text x="495.0" y="68.128" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">18 switches: up = 1</text>
+<rect x="700" y="14" width="230" height="72" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="815.0" y="45.12" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY[1:0]</text>
+<text x="815.0" y="68.128" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">2 buttons: pressed = 0</text>
+<rect x="20" y="14" width="250" height="72" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="145.0" y="45.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">PC: Quartus II 9.0</text>
+<text x="145.0" y="67.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">lab1_exN.sof by USB-Blaster</text>
+<rect x="20" y="140" width="1060" height="1150" rx="6" fill="#f7f9fc" stroke="#6b7683" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="160" y="170" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#4a5666" text-anchor="start" xml:space="preserve">FPGA EP2C35F672C6 of the DE2</text>
+<text x="628" y="170" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#4a5666" text-anchor="start" xml:space="preserve">one of the 7 designs is loaded at a time</text>
+<path d="M145 86 L145 138" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="157" y="118" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">program</text>
+<text x="294.0" y="466" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">ADDERS</text>
+<text x="810.0" y="466" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">MULTIPLEXERS</text>
+<path d="M495 86 L495 112 L532 112 L532 1161" fill="none" stroke="#3a4656" stroke-width="4" />
+<path d="M815 86 L815 120 L580 120 L580 1212 L626 1212" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<rect x="501.3" y="167.55" width="26.700000000000003" height="19.549999999999997" fill="#f7f9fc"/>
+<text x="524" y="182" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#3a4656" text-anchor="end" xml:space="preserve">SW</text>
+<rect x="584" y="167.55" width="36.05" height="19.549999999999997" fill="#f7f9fc"/>
+<text x="588" y="182" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#6a3fa0" text-anchor="start" xml:space="preserve">KEY</text>
+<rect x="112" y="196" width="364" height="190" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<rect x="112" y="196" width="364" height="36" rx="7" fill="#1d8050" stroke="#1d8050" stroke-width="2" />
+<rect x="112" y="214" width="364" height="18" rx="0" fill="#1d8050" stroke="#1d8050" stroke-width="2" />
+<text x="124" y="221" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 1</text>
+<text x="464" y="221" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex1</text>
+<text x="294.0" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">7 logic gates</text>
+<text x="294.0" y="285" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">allgate_DF / _BH / _GL</text>
+<text x="126" y="314" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : a, b   = SW1, SW0</text>
+<text x="126" y="339" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">sel: model  = SW17, SW16</text>
+<text x="126" y="364" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: 7 gates = LEDG6..0</text>
+<circle cx="532" cy="291" r="5" fill="#3a4656"/>
+<path d="M532 291 L478 291" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<path d="M112 291 L66 291" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="66" cy="291" r="5" fill="#1d8050"/>
+<rect x="112" y="486" width="364" height="190" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="486" width="364" height="36" rx="7" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="504" width="364" height="18" rx="0" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<text x="124" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 2</text>
+<text x="464" y="511" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">Lab1_ex2</text>
+<text x="294.0" y="550" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Half adder</text>
+<text x="294.0" y="575" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">half_adder_dataflow</text>
+<text x="126" y="604" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : a, b   = SW1, SW0</text>
+<text x="126" y="629" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: sum    = LEDG1</text>
+<text x="126" y="654" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     carry  = LEDG0</text>
+<circle cx="532" cy="581" r="5" fill="#3a4656"/>
+<path d="M532 581 L478 581" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<path d="M112 581 L66 581" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="66" cy="581" r="5" fill="#1d8050"/>
+<rect x="112" y="776" width="364" height="190" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="776" width="364" height="36" rx="7" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="794" width="364" height="18" rx="0" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<text x="124" y="801" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 3</text>
+<text x="464" y="801" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex3</text>
+<text x="294.0" y="840" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Full adder</text>
+<text x="294.0" y="865" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">full_adder_DF</text>
+<text x="126" y="894" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : a b cin = SW2 SW1 SW0</text>
+<text x="126" y="919" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: sum    = LEDG1</text>
+<text x="126" y="944" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     carry  = LEDG0</text>
+<circle cx="532" cy="871" r="5" fill="#3a4656"/>
+<path d="M532 871 L478 871" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<path d="M112 871 L66 871" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="66" cy="871" r="5" fill="#1d8050"/>
+<rect x="112" y="1066" width="364" height="190" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="1066" width="364" height="36" rx="7" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<rect x="112" y="1084" width="364" height="18" rx="0" fill="#1f63b5" stroke="#1f63b5" stroke-width="2" />
+<text x="124" y="1091" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 4</text>
+<text x="464" y="1091" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex4</text>
+<text x="294.0" y="1130" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">4-bit ripple carry adder</text>
+<text x="294.0" y="1155" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">four_bit_adder_STRU</text>
+<text x="126" y="1184" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : a = SW7..4  b = SW3..0</text>
+<text x="126" y="1209" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     cin    = SW8</text>
+<text x="126" y="1234" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: cout, sum = LEDG4..0</text>
+<circle cx="532" cy="1161" r="5" fill="#3a4656"/>
+<path d="M532 1161 L478 1161" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<path d="M112 1161 L66 1161" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="66" cy="1161" r="5" fill="#1d8050"/>
+<rect x="628" y="486" width="364" height="190" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="486" width="364" height="36" rx="7" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="504" width="364" height="18" rx="0" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<text x="640" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 5</text>
+<text x="980" y="511" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex5</text>
+<text x="810.0" y="550" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">2:1 multiplexer</text>
+<text x="810.0" y="575" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">mux21_data_flow</text>
+<text x="642" y="604" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : i1, i0 = SW1, SW0</text>
+<text x="642" y="629" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     sel    = SW2</text>
+<text x="642" y="654" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: y      = LEDG0</text>
+<circle cx="532" cy="581" r="5" fill="#3a4656"/>
+<path d="M532 581 L626 581" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<rect x="628" y="776" width="364" height="190" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="776" width="364" height="36" rx="7" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="794" width="364" height="18" rx="0" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<text x="640" y="801" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 6</text>
+<text x="980" y="801" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex6</text>
+<text x="810.0" y="840" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">4:1 multiplexer</text>
+<text x="810.0" y="865" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">mux41_df</text>
+<text x="642" y="894" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : i3..i0 = SW3..0</text>
+<text x="642" y="919" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     s1, s0 = SW17, SW16</text>
+<text x="642" y="944" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: y      = LEDG0</text>
+<circle cx="532" cy="871" r="5" fill="#3a4656"/>
+<path d="M532 871 L626 871" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<rect x="628" y="1066" width="364" height="190" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="1066" width="364" height="36" rx="7" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<rect x="628" y="1084" width="364" height="18" rx="0" fill="#b45309" stroke="#b45309" stroke-width="2" />
+<text x="640" y="1091" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">Exercise 7</text>
+<text x="980" y="1091" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#fff" text-anchor="end" xml:space="preserve">lab1_ex7</text>
+<text x="810.0" y="1130" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">16:1 multiplexer</text>
+<text x="810.0" y="1155" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">mux161_structural</text>
+<text x="642" y="1179" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">in : d15..0 = SW15..0</text>
+<text x="642" y="1201" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     s1, s0 = SW17, SW16</text>
+<text x="642" y="1223" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">     s3, s2 = KEY1, KEY0</text>
+<text x="642" y="1245" font-family="Consolas,monospace" font-size="16.5" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">out: y      = LEDG0</text>
+<circle cx="532" cy="1161" r="5" fill="#3a4656"/>
+<path d="M532 1161 L626 1161" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<rect x="628" y="196" width="364" height="190" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="810.0" y="230" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">The same in all 7 top levels</text>
+<text x="810.0" y="266" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">LEDR = SW</text>
+<text x="810.0" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a red LED shows that</text>
+<text x="810.0" y="322" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">its switch is up</text>
+<text x="810.0" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">unused green LEDs = 0</text>
+<circle cx="532" cy="291" r="5" fill="#3a4656"/>
+<path d="M532 291 L626 291" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<path d="M992 291 L1054 291 L1054 1352" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<path d="M992 581 L1016 581" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="1016" cy="581" r="5" fill="#1d8050"/>
+<path d="M992 871 L1016 871" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="1016" cy="871" r="5" fill="#1d8050"/>
+<path d="M992 1161 L1016 1161" fill="none" stroke="#1d8050" stroke-width="3" />
+<circle cx="1016" cy="1161" r="5" fill="#1d8050"/>
+<path d="M66 291 L66 1352" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<path d="M1016 581 L1016 1322 L300 1322 L300 1352" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<rect x="40" y="1354" width="520" height="66" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="300.0" y="1382.12" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDG[7:0]</text>
+<text x="300.0" y="1405.128" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">8 green LEDs: the result (out)</text>
+<rect x="620" y="1354" width="456" height="66" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="848.0" y="1382.12" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDR[17:0]</text>
+<text x="848.0" y="1405.128" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">18 red LEDs: the switches</text>
+<path d="M202 676 L202 774" fill="none" stroke="#1f63b5" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m1f63b5)"/>
+<text x="216" y="721.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">same idea: two half</text>
+<text x="216" y="742.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">adders and one OR</text>
+<path d="M202 966 L202 1064" fill="none" stroke="#1f63b5" stroke-width="5"  marker-end="url(#m1f63b5)"/>
+<text x="216" y="1011.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">4 copies of</text>
+<text x="216" y="1032.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">full_adder_STRU</text>
+<path d="M718 676 L718 774" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#mb45309)"/>
+<text x="732" y="721.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#b45309" text-anchor="start" xml:space="preserve">same idea: 4 inputs,</text>
+<text x="732" y="742.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#b45309" text-anchor="start" xml:space="preserve">2 select bits</text>
+<path d="M718 966 L718 1064" fill="none" stroke="#b45309" stroke-width="5"  marker-end="url(#mb45309)"/>
+<text x="732" y="1011.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#b45309" text-anchor="start" xml:space="preserve">5 copies of</text>
+<text x="732" y="1032.5" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#b45309" text-anchor="start" xml:space="preserve">mux41_structural</text>
+<rect x="20" y="1440" width="1060" height="64" rx="5" fill="#fff" stroke="#9aa4af" stroke-width="1.5" />
+<path d="M32 1472 L72 1472" fill="none" stroke="#3a4656" stroke-width="4"  marker-end="url(#m3a4656)"/>
+<text x="80" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">switches</text>
+<path d="M178 1472 L218 1472" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="226" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">buttons</text>
+<path d="M320 1472 L360 1472" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="368" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">result</text>
+<path d="M446 1472 L486 1472" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="494" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">LEDR = SW</text>
+<path d="M608 1472 L648 1472" fill="none" stroke="#1f63b5" stroke-width="5"  marker-end="url(#m1f63b5)"/>
+<text x="656" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">module copied inside</text>
+<path d="M846 1472 L886 1472" fill="none" stroke="#1f63b5" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m1f63b5)"/>
+<text x="894" y="1478" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">only the idea reused</text></svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700"><defs></defs><rect width="100%" height="100%" fill="#fff"/><circle cx="90" cy="40" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="46.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">s1</text>
+<circle cx="90" cy="110" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="116.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">s0</text>
+<path d="M95 40 L290 40" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M120 40 L120 80 L150 80.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="120" cy="40" r="5" fill="#3a4656"/>
+<path d="M208 80.0 L250 80" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M95 110 L242 110" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M242 110 A8 8 0 0 1 258 110 M282 110 A8 8 0 0 1 298 110" fill="none" stroke="#3a4656" stroke-width="2.5"/>
+<path d="M258 110 L282 110" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M298 110 L370 110" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M120 110 L120 150 L150 150.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="120" cy="110" r="5" fill="#3a4656"/>
+<path d="M208 150.0 L242 150" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M242 150 A8 8 0 0 1 258 150 M282 150 A8 8 0 0 1 298 150" fill="none" stroke="#3a4656" stroke-width="2.5"/>
+<path d="M258 150 L282 150" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M298 150 L330 150" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="90" cy="221.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="227.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i0</text>
+<path d="M95 221.0 L500 221.0" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M250 242.0 L500 242.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M330 263.0 L500 263.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="30" y="227.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW0</text>
+<path d="M610 242.0 L720 242.0 L720 375.0 L810.56 375.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="650" y="232.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a0</text>
+<text x="555" y="306" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">s1 s0 = 00</text>
+<circle cx="90" cy="341.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="347.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i1</text>
+<path d="M95 341.0 L500 341.0" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M250 362.0 L500 362.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M370 383.0 L500 383.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="30" y="347.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW1</text>
+<path d="M610 362.0 L690 362.0 L690 405.0 L815.84 405.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="650" y="352.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a1</text>
+<text x="555" y="426" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">s1 s0 = 01</text>
+<circle cx="90" cy="461.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="467.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i2</text>
+<path d="M95 461.0 L500 461.0" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M290 482.0 L500 482.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M330 503.0 L500 503.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="30" y="467.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW2</text>
+<path d="M610 482.0 L690 482.0 L690 435.0 L815.84 435.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="650" y="472.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a2</text>
+<text x="555" y="546" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">s1 s0 = 10</text>
+<circle cx="90" cy="581.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="78" y="587.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">i3</text>
+<path d="M95 581.0 L500 581.0" fill="none" stroke="#1f63b5" stroke-width="3" />
+<path d="M290 602.0 L500 602.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M370 623.0 L500 623.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="30" y="587.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW3</text>
+<path d="M610 602.0 L720 602.0 L720 465.0 L810.56 465.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="650" y="592.0" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a3</text>
+<text x="555" y="666" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#b45309" text-anchor="middle" xml:space="preserve">s1 s0 = 11</text>
+<path d="M250 80 L250 362.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="250" cy="242.0" r="5" fill="#3a4656"/>
+<circle cx="250" cy="362.0" r="5" fill="#3a4656"/>
+<path d="M290 40 L290 602.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="290" cy="482.0" r="5" fill="#3a4656"/>
+<circle cx="290" cy="602.0" r="5" fill="#3a4656"/>
+<path d="M330 150 L330 503.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="330" cy="263.0" r="5" fill="#3a4656"/>
+<circle cx="330" cy="503.0" r="5" fill="#3a4656"/>
+<path d="M370 110 L370 623.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="370" cy="383.0" r="5" fill="#3a4656"/>
+<circle cx="370" cy="623.0" r="5" fill="#3a4656"/>
+<text x="244" y="186" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#1b2430" text-anchor="end" xml:space="preserve">n_s1</text>
+<text x="293" y="28" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">s1</text>
+<text x="326" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"></text>
+<text x="378" y="100" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">s0</text>
+<rect x="300.4" y="172.4" width="43.2" height="18.4" fill="#fff"/>
+<text x="322" y="186" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">n_s0</text>
+<text x="30" y="46" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW17</text>
+<text x="30" y="116" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">SW16</text>
+<path d="M910 420.0 L945 420.0" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="950" cy="420.0" r="5" fill="#fff" stroke="#3a4656" stroke-width="2.4"/>
+<text x="962" y="426.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">y</text>
+<text x="950" y="456.0" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="middle" xml:space="preserve">LEDG0</text>
+<path d="M800 345 Q868.2 345 910 420.0 Q868.2 495 800 495 Q833.0 420.0 800 345 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="851.7" y="425.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g6</text>
+<path d="M150 60 L196 80.0 L150 100 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="202" cy="80.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="165.18" y="84.9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g1</text>
+<path d="M150 130 L196 150.0 L150 170 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/><circle cx="202" cy="150.0" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.4"/>
+<text x="165.18" y="154.9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g0</text>
+<path d="M500 200 H568.0 A42.0 42.0 0 0 1 568.0 284 H500 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="549.5" y="247.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g2</text>
+<path d="M500 320 H568.0 A42.0 42.0 0 0 1 568.0 404 H500 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="549.5" y="367.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g3</text>
+<path d="M500 440 H568.0 A42.0 42.0 0 0 1 568.0 524 H500 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="549.5" y="487.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g4</text>
+<path d="M500 560 H568.0 A42.0 42.0 0 0 1 568.0 644 H500 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="549.5" y="607.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">g5</text></svg>

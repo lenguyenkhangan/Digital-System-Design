@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1060" width="1100" height="1060"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="150" y="16" width="420" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="360.0" y="41.739999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">final design (exercise 11)</text>
+<text x="360.0" y="62.236000000000004" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">src: 21 Verilog files</text>
+<path d="M360 76 L360 104" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="150" y="104" width="420" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="360.0" y="129.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">copy the design into a new folder</text>
+<text x="360.0" y="150.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the original is never changed</text>
+<path d="M360 164 L360 192" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="150" y="192" width="420" height="60" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="360.0" y="217.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">change one line: fault Fi</text>
+<text x="360.0" y="238.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">example F6: ForwardAD = 0</text>
+<path d="M360 252 L360 280" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="150" y="280" width="420" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="360.0" y="305.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">compile with tb_lab.v</text>
+<text x="360.0" y="326.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">iverilog -DLAB11</text>
+<path d="M360 340 L360 368" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="150" y="368" width="420" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="360.0" y="393.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">run one test program</text>
+<text x="360.0" y="414.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">each register write and each store is checked</text>
+<path d="M360 428 L360 462" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="360,462 575,526 360,590 145,526" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="360" y="520.9000000000001" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">value, order and cycle</text>
+<text x="360" y="543.0" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">equal to the list ?</text>
+<path d="M575 526 L690 526" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="590" y="516" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="690" y="492" width="390" height="68" rx="7" fill="#fde3e3" stroke="#c81e1e" stroke-width="2" />
+<text x="885.0" y="522.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">FAIL</text>
+<text x="885.0" y="543.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">this program finds the fault</text>
+<path d="M360 590 L360 622" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="372" y="612" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="150" y="622" width="420" height="60" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="360.0" y="647.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pass</text>
+<text x="360.0" y="668.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">this program does not see the fault</text>
+<path d="M360 682 L360 716" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M885 560 L885 700 L360 700" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="360,716 575,764 360,812 145,764" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="360" y="769.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">more programs ?</text>
+<path d="M145 764 L50 764 L50 398 L150 398" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="110" y="754" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M360 812 L360 846" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="372" y="834" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<polygon points="360,846 575,894 360,942 145,894" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="360" y="899.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">more faults ?</text>
+<path d="M145 894 L20 894 L20 134 L150 134" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="110" y="884" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M360 942 L360 976" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="372" y="964" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="150" y="976" width="420" height="60" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="360.0" y="1001.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">table: fault x program</text>
+<text x="360.0" y="1022.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a row with only &quot;pass&quot; is a gap: write a new test</text>
+<text x="640" y="60" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">Why this method?</text>
+<text x="640" y="90" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">A test that passes shows only that the</text>
+<text x="640" y="115" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">test did not find an error. A known</text>
+<text x="640" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">error in the design shows if the</text>
+<text x="640" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">test is strong enough.</text>
+<text x="640" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">10 faults and 8 programs = 80 runs,</text>
+<text x="640" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">and 8 runs of the correct design.</text></svg>

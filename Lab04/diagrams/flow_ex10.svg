@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="230" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">key_pulse with filter (runs at every clock)</text>
+<text x="750" y="24" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">One step on the board</text>
+<rect x="120" y="44" width="220" height="52" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="230.0" y="76.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">read sync[1]</text>
+<path d="M230 96 L230 124" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="230,126 370,172 230,218 90,172" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="230" y="177.6" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sync[1] = stable ?</text>
+<path d="M370 172 L420 172 L420 300 L392 300" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="392" y="162" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="300" y="274" width="90" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="345.0" y="305.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt = 0</text>
+<path d="M230 218 L230 250 L150 250 L150 272" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="240" y="240" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">no</text>
+<rect x="60" y="274" width="180" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="150.0" y="305.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt = cnt + 1</text>
+<path d="M150 326 L150 360" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="150,362 280,408 150,454 20,408" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="150" y="413.6" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">cnt all ones ?</text>
+<path d="M150 454 L150 488" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="162" y="476" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">yes (21 ms)</text>
+<rect x="40" y="490" width="220" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="150.0" y="517.39" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">stable = sync[1]</text>
+<text x="150.0" y="537.6859999999999" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">if 1 to 0: pulse = 1</text>
+<path d="M280 408 L345 408" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="300" y="398" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<path d="M345 326 L345 600" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="345" cy="408" r="5" fill="#3a4656"/>
+<path d="M150 554 L150 600" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="150" cy="600" r="5" fill="#3a4656"/>
+<path d="M345 600 L14 600 L14 70 L118 70" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="600" y="44" width="300" height="56" rx="7" fill="#fef6ec" stroke="#b45309" stroke-width="2" />
+<text x="750.0" y="78.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Set SW: op, rd, rs, rt</text>
+<path d="M750 100 L750 128" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="600" y="130" width="300" height="60" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="155.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ALU works at once</text>
+<text x="750.0" y="177.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">HEX3-0 = R[rs] op R[rt]</text>
+<path d="M750 190 L750 218" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="750,220 870,266 750,312 630,266" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="750" y="271.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">which key ?</text>
+<path d="M630 266 L590 266 L590 350" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="610" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY2</text>
+<path d="M870 266 L900 266 L900 350" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="890" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY0</text>
+<rect x="500" y="352" width="190" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="595.0" y="379.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">load = 1</text>
+<text x="595.0" y="400.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">wd = SW[9:0]</text>
+<rect x="800" y="352" width="190" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="895.0" y="379.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">exec = 1</text>
+<text x="895.0" y="400.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">wd = aluout</text>
+<path d="M590 416 L590 446 L900 446 L900 416" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="750" cy="446" r="5" fill="#3a4656"/>
+<path d="M750 446 L750 478" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="600" y="480" width="300" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="507.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">R[rd] = wd</text>
+<text x="750.0" y="529.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">at the next clock edge</text>
+<path d="M750 544 L750 574" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="600" y="576" width="300" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="608.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX7-4 = R[rd]</text></svg>

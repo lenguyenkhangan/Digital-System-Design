@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" width="1160" height="600"><defs><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="ma16207" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#a16207"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="410" y="8" width="340" height="44" rx="22" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="580" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">instruction in Execute, every cycle</text>
+<path d="M580 52 L580 72" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="580,74 795,132 580,190 365,132" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="580" y="126.6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">taken branch or jump ?</text>
+<text x="580" y="150.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">PCSrcE = 1</text>
+<path d="M795 132 L960 132 L960 248" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="860" y="122" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="780" y="250" width="370" height="150" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="965.0" y="284.48" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">FLUSH</text>
+<text x="965.0" y="307.488" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">FlushD = 1 : Decode register = 0</text>
+<text x="965.0" y="331.24800000000005" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">FlushE = 1 : Execute register = 0</text>
+<text x="965.0" y="355.00800000000004" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">PC register loads PCTargetE</text>
+<text x="965.0" y="378.76800000000003" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">cost: 2 cycles</text>
+<path d="M580 190 L580 228" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="592" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">no</text>
+<polygon points="580,230 760,290 580,350 400,290" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="580" y="284.6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">load in Execute ?</text>
+<text x="580" y="308.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">ResultSrcE0 = 1</text>
+<path d="M580 350 L580 388" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="592" y="376" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<polygon points="580,390 760,450 580,510 400,450" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="580" y="444.6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">RdE = Rs1D or</text>
+<text x="580" y="468.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">RdE = Rs2D ?</text>
+<path d="M400 450 L332 450" fill="none" stroke="#a16207" stroke-width="3"  marker-end="url(#ma16207)"/>
+<text x="366" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="10" y="370" width="320" height="170" rx="7" fill="#fef3c7" stroke="#a16207" stroke-width="2" />
+<text x="170.0" y="402.6" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">STALL</text>
+<text x="170.0" y="425.608" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">StallF = 1 : PC keeps its value</text>
+<text x="170.0" y="449.36800000000005" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">StallD = 1 : Decode keeps its value</text>
+<text x="170.0" y="473.12800000000004" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">FlushE = 1 : bubble in Execute</text>
+<text x="170.0" y="496.88800000000003" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">cost: 1 cycle, then ResultW</text>
+<text x="170.0" y="520.648" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">is forwarded</text>
+<path d="M400 290 L170 290 L170 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="366" y="280" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="10" y="180" width="320" height="68" rx="7" fill="#fff" stroke="#1d8050" stroke-width="2" />
+<text x="170.0" y="209.12" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">NORMAL</text>
+<text x="170.0" y="232.12800000000001" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">all stall and flush signals are 0</text>
+<path d="M760 450 L800 450" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="780" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="802" y="418" width="240" height="64" rx="7" fill="#fff" stroke="#1d8050" stroke-width="2" />
+<text x="922.0" y="445.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">NORMAL</text>
+<text x="922.0" y="467.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">(as on the left)</text>
+<text x="580" y="560" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">Both cases cannot happen together: only one instruction is in Execute.</text></svg>

@@ -1,0 +1,24 @@
+--- correct signals: no rule may fire
+  ok  0 false alarms
+--- one broken rule at a time
+  ok  F1 fires
+  ok  F2 fires
+  ok  F3 fires
+  ok  F4 fires
+  ok  F5 fires
+  ok  F6 fires
+  ok  F7 fires
+  ok  F8 fires
+  ok  F9 fires
+  ok  F10 fires
+  ok  A1 fires
+  ok  A2 fires
+  ok  A3 fires
+  ok  A4 fires
+  ok  A5 fires
+  ok  A6 fires
+  ok  A7 fires
+  ok  A8 fires
+    18 of 18 rules fired
+*** STEP 9 PASS ***
+../tb/tb_step9_checks.v:62: $finish called at 860000 (1ps)

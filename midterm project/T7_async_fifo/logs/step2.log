@@ -1,0 +1,10 @@
+﻿VCD info: dumpfile step2.vcd opened for output.
+--- T1 latency and reset
+[71000]  ok  q = A two clocks after d changed
+--- T2 crossing a counter A (20 ns) -> B (13.3 ns, drifting), metastability model on
+[60432000]  ..  3129 samples in domain B
+[60432000]  ..  Gray pointer : 0 impossible values
+[60432000]  ..  binary value : 52 impossible values (expected > 0: several bits change at once)
+[60432000]  ok  after the sender stops, B sees the final value 25
+*** STEP 2 PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step2_sync.v:66: $finish called at 60432350 (1ps)

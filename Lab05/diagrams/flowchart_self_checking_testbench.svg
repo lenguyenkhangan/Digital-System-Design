@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1010" width="1100" height="1010"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="20" width="360" height="770" rx="8" fill="#fef6ec" stroke="#b45309" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="200" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">GOLDEN MODEL (mipsasm.py)</text>
+<rect x="420" y="20" width="660" height="970" rx="8" fill="#f5f9ff" stroke="#1f63b5" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="750" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">TESTBENCH (tb_top.v)</text>
+<rect x="50" y="76" width="300" height="50" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="200.0" y="108.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">program.asm</text>
+<path d="M200 126 L200 156" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="50" y="158" width="300" height="62" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="200.0" y="184.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Assemble</text>
+<text x="200.0" y="206.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">write program.dat, .lst</text>
+<path d="M200 220 L200 262" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="50" y="264" width="300" height="76" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="200.0" y="297.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Execute one instruction</text>
+<text x="200.0" y="318.63199999999995" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">R[], mem[], pc in Python</text>
+<path d="M200 340 L200 370" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="50" y="372" width="300" height="76" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="200.0" y="395.18" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Write one trace line</text>
+<text x="200.0" y="415.676" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pc, instr, register write,</text>
+<text x="200.0" y="436.796" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">memory write</text>
+<path d="M200 448 L200 480" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="200,480 330,530 200,580 70,530" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="200" y="525.2" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">jump to itself or</text>
+<text x="200" y="546.0" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">end of program ?</text>
+<path d="M70 530 L36 530 L36 302 L48 302" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="44" y="558" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M200 580 L200 628" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="212" y="612" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="50" y="630" width="300" height="100" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="200.0" y="663.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Pad and finish</text>
+<text x="200.0" y="685.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">program_trace.tv: 512 lines</text>
+<text x="200.0" y="707.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">unused lines = x</text>
+<rect x="500" y="76" width="500" height="62" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="103.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Load</text>
+<text x="750.0" y="124.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">$readmemh: .dat into imem, _trace.tv into trace[]</text>
+<path d="M750 138 L750 166" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M350 190 L400 190 L400 107 L498 107" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<path d="M350 680 L400 680 L400 122 L498 122" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<rect x="500" y="168" width="500" height="50" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="199.732" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">reset = 1 for 22 ns, then clk runs (10 ns)</text>
+<path d="M750 218 L750 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="500" y="252" width="500" height="50" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="283.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">wait for negedge clk (middle of the cycle)</text>
+<path d="M750 302 L750 330" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="750,332 910,380 750,428 590,380" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="750" y="385.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">trace[n] is x ?</text>
+<text x="922" y="370" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<text x="762" y="450" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M910 380 L1010 380 L1010 868" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M750 428 L750 462" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="500" y="464" width="500" height="96" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="486.62" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Compare with trace[n] using !==</text>
+<text x="750.0" y="507.116" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pc, instr</text>
+<text x="750.0" y="528.236" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">regwrite, writereg, result</text>
+<text x="750.0" y="549.356" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">memwrite, dataadr, writedata</text>
+<path d="M750 560 L750 590" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="750,592 900,636 750,680 600,636" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="750" y="641.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">all equal ?</text>
+<text x="574" y="626" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<text x="762" y="704" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<path d="M600 636 L547 636 L547 676" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="462" y="678" width="170" height="66" rx="7" fill="#fbdcdc" stroke="#c81e1e" stroke-width="2" />
+<text x="547.0" y="706.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">$display ERROR</text>
+<text x="547.0" y="727.896" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">errors + 1</text>
+<path d="M750 680 L750 772" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M547 744 L547 797 L618 797" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="620" y="774" width="260" height="46" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="750.0" y="803.732" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">n = n + 1</text>
+<path d="M750 820 L750 846 L442 846 L442 277 L498 277" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="620" y="870" width="430" height="96" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="835.0" y="901.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Report</text>
+<text x="835.0" y="923.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">errors = 0: PASS, else FAIL</text>
+<text x="835.0" y="945.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">print all non-zero registers</text></svg>

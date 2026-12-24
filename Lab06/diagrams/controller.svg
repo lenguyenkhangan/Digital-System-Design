@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 710" width="1100" height="710"><defs><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="170" y="60" width="740" height="560" rx="5" fill="#fffaf3" stroke="#b45309" stroke-width="2" />
+<text x="190" y="90" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">controller</text>
+<rect x="200" y="120" width="470" height="250" rx="5" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="220" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="start" xml:space="preserve">md  (maindec)</text>
+<rect x="225" y="190" width="130" height="100" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="290.0" y="224.82999999999998" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">next state</text>
+<text x="290.0" y="245.12599999999998" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">uses op and</text>
+<text x="290.0" y="266.246" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the state</text>
+<rect x="395" y="190" width="100" height="100" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="445.0" y="225.18" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">state</text>
+<text x="445.0" y="245.676" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">4 flip-</text>
+<text x="445.0" y="266.796" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">flops</text>
+<rect x="535" y="190" width="115" height="100" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="592.5" y="224.82999999999998" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">outputs</text>
+<text x="592.5" y="245.12599999999998" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">15 bits,</text>
+<text x="592.5" y="266.246" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">state only</text>
+<path d="M355 240 L393 240" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M495 240 L533 240" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<circle cx="514" cy="240" r="5" fill="#3a4656"/>
+<path d="M514 240 L514 330 L290 330 L290 292" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="402" y="322" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">state</text>
+<path d="M60 240 L223 240" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="50" y="226" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">op</text>
+<text x="50" y="262" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">instr[31:26]</text>
+<path d="M445 30 L445 188" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="455" y="48" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">clk, reset</text>
+<path d="M650 205 L1000 205" fill="none" stroke="#b45309" stroke-width="4"  marker-end="url(#mb45309)"/>
+<text x="925" y="150" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">memwrite, irwrite,</text>
+<text x="925" y="172" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">regwrite, alusrca,</text>
+<text x="925" y="194" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">iord, memtoreg,</text>
+<text x="925" y="228" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">regdst, alusrcb,</text>
+<text x="925" y="250" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">pcsrc</text>
+<rect x="720" y="300" width="160" height="110" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="800.0" y="339.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcen</text>
+<text x="800.0" y="361.512" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcwrite |</text>
+<text x="800.0" y="383.952" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">(branch &amp; zero)</text>
+<path d="M650 235 L760 235 L760 298" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="690" y="226" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#b45309" text-anchor="middle" xml:space="preserve"></text>
+<text x="770" y="262" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">pcwrite,</text>
+<text x="770" y="282" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">branch</text>
+<path d="M880 340 L1000 340" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="925" y="330" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">pcen</text>
+<path d="M1000 385 L882 385" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="925" y="407" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#6a3fa0" text-anchor="start" xml:space="preserve">zero</text>
+<rect x="310" y="460" width="360" height="120" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="490.0" y="503.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ad  (aludec): ALU decoder</text>
+<text x="490.0" y="525.412" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluop = 00: add     aluop = 01: subtract</text>
+<text x="490.0" y="547.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">aluop = 10: look at funct</text>
+<path d="M600 290 L600 458" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="610" y="425" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#b45309" text-anchor="start" xml:space="preserve">aluop</text>
+<path d="M60 520 L308 520" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="50" y="506" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">funct</text>
+<text x="50" y="542" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">instr[5:0]</text>
+<path d="M670 520 L1000 520" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="925" y="510" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">alucontrol</text>
+<text x="20" y="660" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">All orange signals go to the datapath; memwrite goes to the memory. In Exercise 12 the FSM has one more output bne:</text>
+<text x="20" y="690" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">pcen = pcwrite | (branch &amp; zero) | (bne &amp; ~zero)</text></svg>

@@ -1,0 +1,29 @@
+﻿VCD info: dumpfile step7.vcd opened for output.
+=== sync_fifo test, SEED = 1, 20000 random clocks per configuration
+    A: W=16 DEPTH=16 AF=14 AE=2    B: W=8 DEPTH=8 AF=6 AE=1
+[31000]  ok  A: reset -> empty = 1, almost_empty = 1, count = 0
+--- A T1 fill to full (16 words): almost_full at 14, full at 16
+[31000]  ok  B: reset -> empty = 1, almost_empty = 1, count = 0
+--- B T1 fill to full (8 words): almost_full at 6, full at 8
+[125000]  ok  B: count = 8, full = 1, almost_full = 1
+--- B T2 push while full is dropped (ovf), push + pop while full
+--- B T3 drain in order (rdata checked every clock)
+[205000]  ok  A: count = 16, full = 1, almost_full = 1
+--- A T2 push while full is dropped (ovf), push + pop while full
+--- A T3 drain in order (rdata checked every clock)
+[265000]  ok  B: empty again, 8 words pushed, 8 popped
+--- B T4 pop while empty (unf), push + pop while empty, push + pop at mid level
+[425000]  ok  A: empty again, 16 words pushed, 16 popped
+--- A T4 pop while empty (unf), push + pop while empty, push + pop at mid level
+--- B T5 random traffic, 20000 clocks, push/pop probability changes every 200 clocks
+--- A T5 random traffic, 20000 clocks, push/pop probability changes every 200 clocks
+=== B coverage: full 3735, empty 3257, almost_full 5138, almost_empty 2670 clocks
+    push-while-full 3275, pop-while-empty 2787, push+pop 6465 (at full 1113, at empty 946), pointer wraps 1295
+    coverage holes: 0
+    10371 words written, 10365 read, 0 errors
+=== A coverage: full 3081, empty 3868, almost_full 2713, almost_empty 3603 clocks
+    push-while-full 2729, pop-while-empty 3446, push+pop 6695 (at full 899, at empty 1113), pointer wraps 659
+    coverage holes: 0
+    10557 words written, 10552 read, 0 errors
+*** STEP 7 (sync FIFO) PASS ***
+C:\Users\Ngan\Downloads\Signal System Design\Midterm\T7_async_fifo\tb\tb_step7_sync_fifo.v:177: $finish called at 200705000 (1ps)

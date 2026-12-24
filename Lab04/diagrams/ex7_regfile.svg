@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="150" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Block symbol</text>
+<rect x="80" y="60" width="140" height="288" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="150.0" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">regfile</text>
+<path d="M18 116 L79 116" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="90" y="122" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">clk</text>
+<text x="46" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M18 150 L79 150" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="90" y="156" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">we3</text>
+<text x="46" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M18 184 L79 184" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="190" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra1</text>
+<text x="46" y="176" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">5</text>
+<path d="M18 218 L79 218" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="224" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra2</text>
+<text x="46" y="210" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">5</text>
+<path d="M18 252 L79 252" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="258" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra3</text>
+<text x="46" y="244" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">5</text>
+<path d="M18 286 L79 286" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="292" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">wa3</text>
+<text x="46" y="278" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">5</text>
+<path d="M18 320 L79 320" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="90" y="326" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">wd3</text>
+<text x="46" y="312" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M221 116 L282 116" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="210" y="122" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">rd1</text>
+<text x="250" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M221 150 L282 150" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="210" y="156" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">rd2</text>
+<text x="250" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M221 184 L282 184" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="210" y="190" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">rd3</text>
+<text x="250" y="176" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<text x="710" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Inside: one write port, three read ports</text>
+<rect x="420" y="44" width="560" height="456" rx="4" fill="#f7f9fc" stroke="#6b7683" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="432" y="69" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#4a5666" text-anchor="start" xml:space="preserve"></text>
+<rect x="450" y="120" width="120" height="110" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="510.0" y="170.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">decoder</text>
+<text x="510.0" y="191.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">5 to 32</text>
+<rect x="630" y="80" width="150" height="360" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="705.0" y="188.45999999999998" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">rf</text>
+<text x="705.0" y="210.41199999999998" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">32 registers</text>
+<text x="705.0" y="232.85199999999998" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x 32 bit</text>
+<text x="705.0" y="255.29199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve"></text>
+<text x="705.0" y="277.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">R0</text>
+<text x="705.0" y="300.17199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">R1</text>
+<text x="705.0" y="322.61199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">...</text>
+<text x="705.0" y="345.052" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">R31</text>
+<path d="M370 150 L448 150" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="362" y="156" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">wa3</text>
+<path d="M370 200 L448 200" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="362" y="206" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">we3</text>
+<path d="M570 175 L628 175" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="600" y="166" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">en</text>
+<path d="M370 290 L628 290" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="362" y="296" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">wd3</text>
+<path d="M370 390 L628 390" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="362" y="396" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">clk</text>
+<path d="M850 74 L890 96 L890 144 L850 166 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M780 120 L848 120" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M890 120 L1020 120" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="126" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">rd1</text>
+<path d="M870 188 L870 158" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="880" y="188" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra1</text>
+<text x="930" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">0 if ra = 0</text>
+<path d="M850 204 L890 226 L890 274 L850 296 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M780 250 L848 250" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M890 250 L1020 250" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="256" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">rd2</text>
+<path d="M870 318 L870 288" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="880" y="318" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra2</text>
+<text x="930" y="240" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">0 if ra = 0</text>
+<path d="M850 334 L890 356 L890 404 L850 426 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M780 380 L848 380" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M890 380 L1020 380" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1028" y="386" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">rd3</text>
+<path d="M870 448 L870 418" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="880" y="448" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ra3</text>
+<text x="930" y="370" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">0 if ra = 0</text></svg>

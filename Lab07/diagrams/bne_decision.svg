@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="20" y="70" width="190" height="150" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="115.0" y="128.59" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">maindec</text>
+<text x="115.0" y="151.798" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">new row:</text>
+<text x="115.0" y="175.558" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">op = 000101</text>
+<rect x="20" y="300" width="190" height="100" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="115.0" y="345.47" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">eqcmp</text>
+<text x="115.0" y="368.678" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SrcAD == SrcBD</text>
+<path d="M210 105 L470 105" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="222" y="97" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">BeqD</text>
+<path d="M210 185 L300 185 L300 265 L470 265" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="222" y="177" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">BneD</text>
+<path d="M210 350 L390 350 L390 155 L470 155" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="222" y="342" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">EqualD</text>
+<circle cx="390" cy="325" r="5" fill="#1f63b5"/>
+<path d="M390 325 L420 325" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="420" y="305" width="34" height="40" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="437.0" y="329.55" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">NOT</text>
+<path d="M454 325 L470 325" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="470" y="80" width="84" height="100" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="512.0" y="136.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="470" y="240" width="84" height="110" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="512.0" y="301.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M554 130 L610 130 L610 180 L660 180" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<path d="M554 295 L610 295 L610 240 L660 240" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<rect x="660" y="155" width="84" height="110" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="702.0" y="216.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M744 210 L820 210" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="828" y="206" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#b45309" text-anchor="start" xml:space="preserve">PCSrcD</text>
+<text x="828" y="230" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">PC takes the target,</text>
+<text x="828" y="252" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">FlushD clears regD</text>
+<circle cx="340" cy="105" r="5" fill="#6a3fa0"/>
+<path d="M340 105 L340 30 L660 30" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<circle cx="300" cy="185" r="5" fill="#6a3fa0"/>
+<path d="M300 185 L300 58 L660 58" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<rect x="660" y="10" width="84" height="70" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="702.0" y="51.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M744 45 L820 45" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="828" y="41" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">BranchD</text>
+<text x="828" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">hazard unit: branchstall</text>
+<text x="20" y="450" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Green: new gates for bne. The comparator, the branch adder and the hazard unit do not change.</text></svg>

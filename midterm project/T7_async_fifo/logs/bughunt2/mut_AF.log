@@ -1,0 +1,123 @@
+VCD info: dumpfile step8.vcd opened for output.
+[46000]  ok  after reset: walmost_full = 0, ralmost_empty = 1
+--- T1 fill to 16 words, then drain
+[240000] FAIL B true level 5, walmost_full = 0
+[250000] ASSERTION F9 FAILED
+[260000] FAIL B true level 5, walmost_full = 0
+[270000] ASSERTION F9 FAILED
+[600000] FAIL true level 14, walmost_full = 0
+[600000] FAIL walmost_full = 0 after 14 pushes
+[600000]  ok  walmost_full rises right after push 14
+[610000] ASSERTION F9 FAILED
+[620000] FAIL true level 14, walmost_full = 0
+[630000] ASSERTION F9 FAILED
+[1000000] FAIL true level 14, walmost_full = 0
+[1010000] ASSERTION F9 FAILED
+[1060000] FAIL B true level 5, walmost_full = 0
+[1070000] ASSERTION F9 FAILED
+[1680000]  ok  ralmost_empty rises right after the pop that leaves 2 words
+--- T2 random clocks and traffic, SEED = 1
+[2887000] FAIL B true level 5, walmost_full = 0
+[5171000] FAIL B true level 5, walmost_full = 0
+[8094000] FAIL B true level 5, walmost_full = 0
+[8214000] FAIL B true level 5, walmost_full = 0
+[8226000] FAIL B true level 5, walmost_full = 0
+[8238000] FAIL B true level 5, walmost_full = 0
+[8574000] FAIL B true level 5, walmost_full = 0
+[8838000] FAIL true level 14, walmost_full = 0
+[9030000] FAIL true level 14, walmost_full = 0
+[9126000] FAIL B true level 5, walmost_full = 0
+[9174000] FAIL true level 14, walmost_full = 0
+[9246000] FAIL true level 14, walmost_full = 0
+[9294000] FAIL B true level 5, walmost_full = 0
+[9306000] FAIL B true level 5, walmost_full = 0
+[9318000] FAIL true level 14, walmost_full = 0
+[9750000] FAIL B true level 5, walmost_full = 0
+[9822000] FAIL true level 14, walmost_full = 0
+[9834000] FAIL true level 14, walmost_full = 0
+[17684000] FAIL true level 14, walmost_full = 0
+[26468000] FAIL B true level 5, walmost_full = 0
+[26520000] FAIL B true level 5, walmost_full = 0
+[26572000] FAIL B true level 5, walmost_full = 0
+[26624000] FAIL B true level 5, walmost_full = 0
+[26780000] FAIL B true level 5, walmost_full = 0
+[26832000] FAIL B true level 5, walmost_full = 0
+[26884000] FAIL B true level 5, walmost_full = 0
+[27872000] FAIL B true level 5, walmost_full = 0
+[27924000] FAIL B true level 5, walmost_full = 0
+[30180000] FAIL B true level 5, walmost_full = 0
+[30228000] FAIL B true level 5, walmost_full = 0
+[31140000] FAIL true level 14, walmost_full = 0
+[34396000] FAIL true level 14, walmost_full = 0
+[34732000] FAIL true level 14, walmost_full = 0
+[35068000] FAIL true level 14, walmost_full = 0
+[35116000] FAIL true level 14, walmost_full = 0
+[35740000] FAIL true level 14, walmost_full = 0
+[35836000] FAIL true level 14, walmost_full = 0
+[46404000] FAIL true level 14, walmost_full = 0
+[47370000] FAIL B true level 5, walmost_full = 0
+[47416000] FAIL true level 14, walmost_full = 0
+[48510000] FAIL true level 14, walmost_full = 0
+[48944000] FAIL true level 14, walmost_full = 0
+[49378000] FAIL true level 14, walmost_full = 0
+[49714000] FAIL true level 14, walmost_full = 0
+[49812000] FAIL true level 14, walmost_full = 0
+[56874000] FAIL B true level 5, walmost_full = 0
+[61702000] FAIL true level 14, walmost_full = 0
+[63519000] FAIL B true level 5, walmost_full = 0
+[63573000] FAIL true level 14, walmost_full = 0
+[63843000] FAIL true level 14, walmost_full = 0
+[63897000] FAIL true level 14, walmost_full = 0
+[68085000] FAIL B true level 5, walmost_full = 0
+[68895000] FAIL true level 14, walmost_full = 0
+[68949000] FAIL true level 14, walmost_full = 0
+[69003000] FAIL true level 14, walmost_full = 0
+[71241000] FAIL B true level 5, walmost_full = 0
+[78204000] FAIL B true level 5, walmost_full = 0
+[78438000] FAIL B true level 5, walmost_full = 0
+[80040000] FAIL true level 14, walmost_full = 0
+[87997000] FAIL true level 14, walmost_full = 0
+[90455000] FAIL B true level 5, walmost_full = 0
+[90483000] FAIL true level 14, walmost_full = 0
+[90847000] FAIL true level 14, walmost_full = 0
+[90875000] FAIL true level 14, walmost_full = 0
+[91491000] FAIL B true level 5, walmost_full = 0
+[91519000] FAIL B true level 5, walmost_full = 0
+[94143000] FAIL B true level 5, walmost_full = 0
+[95023000] FAIL true level 14, walmost_full = 0
+[96663000] FAIL B true level 5, walmost_full = 0
+[96823000] FAIL B true level 5, walmost_full = 0
+[96863000] FAIL true level 14, walmost_full = 0
+[98008000] FAIL true level 14, walmost_full = 0
+[98994000] FAIL B true level 5, walmost_full = 0
+[99436000] FAIL B true level 5, walmost_full = 0
+[110195000] FAIL B true level 5, walmost_full = 0
+[111053000] FAIL true level 14, walmost_full = 0
+[111449000] FAIL true level 14, walmost_full = 0
+[112096000] FAIL true level 14, walmost_full = 0
+[112832000] FAIL B true level 5, walmost_full = 0
+[112928000] FAIL B true level 5, walmost_full = 0
+[112944000] FAIL B true level 5, walmost_full = 0
+[120860000] FAIL B true level 5, walmost_full = 0
+[120964000] FAIL B true level 5, walmost_full = 0
+[121068000] FAIL B true level 5, walmost_full = 0
+[121094000] FAIL B true level 5, walmost_full = 0
+[121120000] FAIL B true level 5, walmost_full = 0
+[121224000] FAIL B true level 5, walmost_full = 0
+[121484000] FAIL B true level 5, walmost_full = 0
+[121998000] FAIL B true level 5, walmost_full = 0
+[123258000] FAIL true level 14, walmost_full = 0
+[130157000] FAIL B true level 5, walmost_full = 0
+[130517000] FAIL true level 14, walmost_full = 0
+[136947000] FAIL B true level 5, walmost_full = 0
+[136957000] FAIL B true level 5, walmost_full = 0
+[137982000] FAIL true level 14, walmost_full = 0
+[138942000] FAIL B true level 5, walmost_full = 0
+[138982000] FAIL B true level 5, walmost_full = 0
+[139022000] FAIL true level 14, walmost_full = 0
+[142078000] FAIL true level 14, walmost_full = 0
+[143712000] FAIL B true level 5, walmost_full = 0
+[143954000] FAIL B true level 5, walmost_full = 0
+[143996000] FAIL true level 14, walmost_full = 0
+[144002000] FAIL true level 14, walmost_full = 0
+[144008000] FAIL true level 14, walmost_full =

@@ -1,0 +1,24 @@
+[*] GTKWave save file - T7 step2
+[timestart] 3200000
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step2_sync.clk
+@24
+tb_step2_sync.a_bin[4:0]
+@28
+tb_step2_sync.a_gray[4:0]
+@28
+tb_step2_sync.clk_b
+@28
+tb_step2_sync.b_gray[4:0]
+@24
+tb_step2_sync.b_from_gray[4:0]
+@24
+tb_step2_sync.b_bin_direct[4:0]
+[pattern_trace] 1
+[pattern_trace] 0

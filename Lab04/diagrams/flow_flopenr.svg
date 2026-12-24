@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="230" y="16" width="300" height="56" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="380.0" y="40.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Wait for an edge</text>
+<text x="380.0" y="61.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">posedge clk or posedge reset</text>
+<path d="M380 72 L380 104" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="380,106 500,154 380,202 260,154" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="380" y="159.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">reset = 1 ?</text>
+<path d="M500 154 L588 154" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="536" y="144" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="590" y="128" width="140" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="660.0" y="161.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q = 0</text>
+<path d="M380 202 L380 242" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="392" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">no</text>
+<polygon points="380,244 500,292 380,340 260,292" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="380" y="297.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 1 ?</text>
+<path d="M500 292 L588 292" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="536" y="282" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="590" y="266" width="140" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="660.0" y="299.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q holds</text>
+<path d="M380 340 L380 388" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="392" y="370" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="290" y="390" width="180" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="380.0" y="423.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q = d</text>
+<path d="M380 442 L380 500 L100 500 L100 44 L228 44" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M730 154 L746 154 L746 500 L380 500" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M730 292 L746 292" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="746" cy="292" r="5" fill="#3a4656"/>
+<circle cx="380" cy="500" r="5" fill="#3a4656"/></svg>

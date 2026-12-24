@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300"><defs><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="420" y="100" width="110" height="60" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="475.0" y="137.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="420" y="200" width="110" height="60" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="475.0" y="237.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="700" y="90" width="110" height="60" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="755.0" y="127.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<text x="240" y="40" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#b45309" text-anchor="end" xml:space="preserve">pcwrite</text>
+<path d="M250 34 L660 34 L660 104 L698 104" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="240" y="121" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#b45309" text-anchor="end" xml:space="preserve">branch</text>
+<path d="M250 115 L418 115" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="240" y="171" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#6a3fa0" text-anchor="end" xml:space="preserve">zero</text>
+<path d="M250 165 L330 165 L330 145 L418 145" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<circle cx="330" cy="165" r="5" fill="#6a3fa0"/>
+<path d="M330 165 L330 215 L384 215" fill="none" stroke="#6a3fa0" stroke-width="2.5" />
+<circle cx="410" cy="215" r="7" fill="#fff" stroke="#6a3fa0" stroke-width="2.4"/>
+<path d="M384 215 L403 215" fill="none" stroke="#6a3fa0" stroke-width="2.5" />
+<text x="240" y="251" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#1d8050" text-anchor="end" xml:space="preserve">bne</text>
+<path d="M250 245 L418 245" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<path d="M530 130 L698 130" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M530 230 L640 230 L640 142 L698 142" fill="none" stroke="#1d8050" stroke-width="2.5"  marker-end="url(#m1d8050)"/>
+<path d="M810 120 L900 120" fill="none" stroke="#b45309" stroke-width="4"  marker-end="url(#mb45309)"/>
+<text x="910" y="126" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#b45309" text-anchor="start" xml:space="preserve">pcen</text>
+<text x="545" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1d8050" text-anchor="start" xml:space="preserve">new in Exercise 12: PC changes when Zero = 0</text></svg>

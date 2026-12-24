@@ -1,0 +1,29 @@
+{
+ "name": "t7_async_fifo",
+ "rtl": [
+  "sync_2ff",
+  "rst_sync",
+  "hex7seg",
+  "cdc_sync",
+  "gray_ptr",
+  "gray2bin",
+  "fifo_mem",
+  "async_fifo",
+  "b_worker",
+  "apb_fifo",
+  "apb_master",
+  "apb_prog_seq",
+  "fifo_demo_rom",
+  "fifo_system"
+ ],
+ "boards": {
+  "de10_lite": {
+   "extras": [],
+   "clock2": "ADC_CLK_10"
+  },
+  "de2_115": {
+   "extras": [],
+   "clock2": "CLOCK2_50"
+  }
+ }
+}

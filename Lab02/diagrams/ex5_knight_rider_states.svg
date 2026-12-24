@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340"><defs><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><ellipse cx="270" cy="190" rx="130" ry="72" fill="#dff3e6" stroke="#1d8050" stroke-width="2.5"/>
+<text x="270" y="172" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">dir = 1</text>
+<text x="270" y="198" font-family="Segoe UI,Arial,sans-serif" font-size="17.5" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">1 moves to the left</text>
+<text x="270" y="222" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDR0 -&gt; LEDR17</text>
+<ellipse cx="730" cy="190" rx="130" ry="72" fill="#dff3e6" stroke="#1d8050" stroke-width="2.5"/>
+<text x="730" y="172" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">dir = 0</text>
+<text x="730" y="198" font-family="Segoe UI,Arial,sans-serif" font-size="17.5" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">1 moves to the right</text>
+<text x="730" y="222" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDR17 -&gt; LEDR0</text>
+<path d="M365 140 Q500 70 632 137" fill="none" stroke="#1f63b5" stroke-width="3"/>
+<path d="M622 132 L634 139" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<text x="500" y="82" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">en = 1 and q[16] = 1</text>
+<path d="M635 240 Q500 312 368 243" fill="none" stroke="#b45309" stroke-width="3"/>
+<path d="M378 248 L366 241" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="500" y="312" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">en = 1 and q[1] = 1</text>
+<path d="M40 190 L138 190" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="66" y="180" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">reset</text>
+<text x="66" y="214" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">q = 1</text>
+<text x="500" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#4a5666" text-anchor="middle" xml:space="preserve">In both states every tick moves the 1 by one place. Without a tick nothing changes.</text></svg>

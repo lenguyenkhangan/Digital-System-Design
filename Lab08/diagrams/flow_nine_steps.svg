@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1010" width="1160" height="1010"><defs><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="ma16207" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#a16207"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="330" y="8" width="340" height="46" rx="22" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="500" y="37" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Steps 1 to 5: one stage at a time</text>
+<rect x="330" y="84" width="340" height="62" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="500.0" y="110.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tb_step1 .. tb_step5</text>
+<text x="500.0" y="132.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">compare every cycle with step_expect.py</text>
+<path d="M500 54 L500 82" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="330" y="176" width="340" height="62" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="500.0" y="202.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Step 6: Writeback stage</text>
+<text x="500.0" y="224.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">first complete processor, no hazard unit</text>
+<path d="M500 146 L500 174" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="512" y="166" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">all PASS</text>
+<path d="M500 238 L500 278" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="160" y="198" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">after this step:</text>
+<text x="160" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">riscvtest_nops PASS</text>
+<polygon points="500,278 700,334 500,390 300,334" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="500" y="328.9" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">run riscvtest_fwd</text>
+<text x="500" y="351.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">(harder program)</text>
+<path d="M700 334 L758 334" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="730" y="324" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">FAIL</text>
+<rect x="760" y="294" width="390" height="80" rx="7" fill="#fff" stroke="#c81e1e" stroke-width="2" />
+<text x="955.0" y="317.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">first error: cycle 7</text>
+<text x="955.0" y="339.412" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x7 = x instead of 3</text>
+<text x="955.0" y="361.852" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">result not yet in the register file</text>
+<rect x="330" y="422" width="340" height="62" rx="7" fill="#fee2e2" stroke="#c81e1e" stroke-width="2" />
+<text x="500.0" y="448.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Step 7: forwarding</text>
+<text x="500.0" y="470.73199999999997" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">faemux, fbemux, forward.v</text>
+<path d="M955 374 L955 453 L672 453" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="820" y="444" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#c81e1e" text-anchor="middle" xml:space="preserve">add the missing block</text>
+<text x="160" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">after this step:</text>
+<text x="160" y="462" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">riscvtest_fwd PASS</text>
+<path d="M500 484 L500 496" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M500 484 L500 498" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="500,498 700,554 500,610 300,554" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="500" y="548.9000000000001" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">run riscvtest_br</text>
+<text x="500" y="571.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">(harder program)</text>
+<path d="M700 554 L758 554" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="730" y="544" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">FAIL</text>
+<rect x="760" y="514" width="390" height="80" rx="7" fill="#fff" stroke="#c81e1e" stroke-width="2" />
+<text x="955.0" y="537.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">first error: cycle 21</text>
+<text x="955.0" y="559.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x9 = 6B instead of 12</text>
+<text x="955.0" y="581.852" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the load data comes one cycle too late</text>
+<rect x="330" y="642" width="340" height="62" rx="7" fill="#fef3c7" stroke="#a16207" stroke-width="2" />
+<text x="500.0" y="668.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Step 8: load-use stall</text>
+<text x="500.0" y="690.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">StallF, StallD, FlushE</text>
+<path d="M955 594 L955 673 L672 673" fill="none" stroke="#a16207" stroke-width="3"  marker-end="url(#ma16207)"/>
+<text x="820" y="664" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#a16207" text-anchor="middle" xml:space="preserve">add the missing block</text>
+<text x="160" y="660" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">after this step:</text>
+<text x="160" y="682" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">riscvtest_br PASS</text>
+<path d="M500 704 L500 716" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M500 704 L500 718" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="500,718 700,774 500,830 300,774" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="500" y="768.9000000000001" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">run riscvtest</text>
+<text x="500" y="791.0" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">(harder program)</text>
+<path d="M700 774 L758 774" fill="none" stroke="#c81e1e" stroke-width="3"  marker-end="url(#mc81e1e)"/>
+<text x="730" y="764" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#c81e1e" text-anchor="middle" xml:space="preserve">FAIL</text>
+<rect x="760" y="734" width="390" height="80" rx="7" fill="#fff" stroke="#c81e1e" stroke-width="2" />
+<text x="955.0" y="757.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">first error: cycle 14</text>
+<text x="955.0" y="779.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x5 is written, must be skipped</text>
+<text x="955.0" y="801.852" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">instructions after a taken branch run</text>
+<rect x="330" y="862" width="340" height="62" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="500.0" y="888.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">Step 9: flush</text>
+<text x="500.0" y="910.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">FlushD = FlushE = PCSrcE</text>
+<path d="M955 814 L955 893 L672 893" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<text x="820" y="884" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">add the missing block</text>
+<text x="160" y="880" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">after this step:</text>
+<text x="160" y="902" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1d8050" text-anchor="middle" xml:space="preserve">riscvtest PASS</text>
+<path d="M500 924 L500 950" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="300" y="952" width="400" height="46" rx="22" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="500" y="981" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">complete processor: all 7 programs PASS</text></svg>

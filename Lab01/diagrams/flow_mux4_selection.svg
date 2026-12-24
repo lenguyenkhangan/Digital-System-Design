@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" width="860" height="640"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="120" y="16" width="300" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="270.0" y="49.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">An input changes</text>
+<path d="M270 68 L270 100" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="270,102 420,156 270,210 120,156" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="270" y="162.65" font-family="Consolas,monospace" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">s1 s0 = 00 ?</text>
+<path d="M420 156 L508 156" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="436" y="146" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="510" y="128" width="150" height="56" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="585.0" y="163.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">y = i0</text>
+<path d="M270 210 L270 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="282" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M660 156 L740 156" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<polygon points="270,252 420,306 270,360 120,306" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="270" y="312.65" font-family="Consolas,monospace" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">s1 s0 = 01 ?</text>
+<path d="M420 306 L508 306" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="436" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="510" y="278" width="150" height="56" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="585.0" y="313.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">y = i1</text>
+<path d="M270 360 L270 400" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="282" y="386" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M660 306 L740 306" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="740" cy="306" r="5" fill="#3a4656"/>
+<polygon points="270,402 420,456 270,510 120,456" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="270" y="462.65" font-family="Consolas,monospace" font-size="19" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">s1 s0 = 10 ?</text>
+<path d="M420 456 L508 456" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="436" y="446" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="510" y="428" width="150" height="56" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="585.0" y="463.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">y = i2</text>
+<path d="M270 510 L270 572" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="282" y="536" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M660 456 L740 456" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="740" cy="456" r="5" fill="#3a4656"/>
+<rect x="195" y="574" width="150" height="52" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="270.0" y="607.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">y = i3</text>
+<path d="M740 156 L740 600" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="740" cy="600" r="5" fill="#3a4656"/>
+<path d="M345 600 L740 600" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M740 600 L830 600 L830 42 L422 42" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="818" y="330" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#4a5666" text-anchor="end" xml:space="preserve">wait</text></svg>

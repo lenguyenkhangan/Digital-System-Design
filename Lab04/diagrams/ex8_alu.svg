@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="140" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Block symbol</text>
+<rect x="76" y="120" width="150" height="152" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="151.0" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">alu</text>
+<path d="M14 176 L75 176" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="86" y="182" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">a</text>
+<text x="42" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M14 210 L75 210" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="86" y="216" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">b</text>
+<text x="42" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M14 244 L75 244" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="86" y="250" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">alucontrol</text>
+<text x="42" y="236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">3</text>
+<path d="M227 176 L288 176" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="216" y="182" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">result</text>
+<text x="256" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">32</text>
+<path d="M227 210 L288 210" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="216" y="216" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">zero</text>
+<text x="256" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#5a6672" text-anchor="middle" xml:space="preserve">1</text>
+<text x="690" y="28" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="middle" xml:space="preserve">Inside: one adder for add, sub and slt</text>
+<rect x="370" y="44" width="634" height="456" rx="4" fill="#f7f9fc" stroke="#6b7683" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="382" y="69" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#4a5666" text-anchor="start" xml:space="preserve"></text>
+<text x="340" y="106" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">a</text>
+<text x="340" y="256" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">b</text>
+<path d="M346 100 L648 100" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M346 250 L394 250" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="396" y="214" width="140" height="72" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="466.0" y="245.39" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">invert</text>
+<text x="466.0" y="265.686" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">ctl[2] ? ~b : b</text>
+<text x="466" y="334" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">ctl[2]</text>
+<path d="M466 316 L466 288" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="650" y="76" width="140" height="56" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="720.0" y="111.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="650" y="156" width="140" height="56" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="720.0" y="191.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<rect x="650" y="240" width="140" height="80" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="720.0" y="276.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">adder</text>
+<text x="720.0" y="297.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a + bb + ctl[2]</text>
+<rect x="650" y="366" width="140" height="72" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="720.0" y="398.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">slt</text>
+<text x="720.0" y="419.336" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sum[31] ^ ovf</text>
+<path d="M536 250 L580 250" fill="none" stroke="#1f63b5" stroke-width="4" />
+<text x="557" y="240" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">bb</text>
+<path d="M580 250 L580 120 L648 120" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<circle cx="580" cy="200" r="5" fill="#1f63b5"/>
+<path d="M580 200 L648 200" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<circle cx="580" cy="250" r="5" fill="#1f63b5"/>
+<path d="M580 250 L580 300 L648 300" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<circle cx="615" cy="100" r="5" fill="#1f63b5"/>
+<path d="M615 100 L615 172 L648 172" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<circle cx="615" cy="172" r="5" fill="#1f63b5"/>
+<path d="M615 172 L615 262 L648 262" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<path d="M870 72 L916 108 L916 412 L870 448 Z" fill="#fff" stroke="#1f63b5" stroke-width="2"/>
+<path d="M790 110 L868 110" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="877" y="118" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">00</text>
+<path d="M790 184 L868 184" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="877" y="190" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">01</text>
+<path d="M790 280 L868 280" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="877" y="286" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">10</text>
+<path d="M790 402 L868 402" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="877" y="408" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">11</text>
+<text x="830" y="270" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">sum</text>
+<path d="M720 320 L720 364" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="730" y="348" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">sum[31], ovf</text>
+<path d="M893 474 L893 432" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="893" y="490" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">ctl[1:0]</text>
+<path d="M916 200 L1032 200" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<text x="1037" y="206" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">result</text>
+<circle cx="955" cy="200" r="5" fill="#1f63b5"/>
+<rect x="922" y="290" width="66" height="50" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="955.0" y="320.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">= 0 ?</text>
+<path d="M955 200 L955 288" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M988 315 L1032 315" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="1037" y="321" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">zero</text>
+<text x="388" y="484" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">ctl = alucontrol</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 856" width="1100" height="856"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="130" y="20" width="400" height="56" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="330.0" y="54.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">every rising edge of CLOCK_50 (20 ns)</text>
+<path d="M330 76 L330 112" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="330,114 470,160 330,206 190,160" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="165.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[17] = 1 ?</text>
+<text x="482" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes: run mode</text>
+<text x="342" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No: step mode</text>
+<path d="M330 206 L330 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="130" y="252" width="400" height="86" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="330.0" y="278.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">key_pulse kp0</text>
+<text x="330.0" y="300.412" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">s1, s2, s3 follow KEY[0]</text>
+<text x="330.0" y="322.852" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pulse = s3 &amp; ~s2</text>
+<path d="M330 338 L330 372" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="330,374 480,424 330,474 180,424" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="429.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">pulse = 1 ?</text>
+<text x="342" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<path d="M330 474 L330 560" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M470 160 L800 160 L800 250" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="640" y="252" width="320" height="86" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="800.0" y="278.86" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick_gen ts / tf</text>
+<text x="800.0" y="300.412" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SW[16] = 0: 2 per second</text>
+<text x="800.0" y="322.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SW[16] = 1: 50 per second</text>
+<path d="M800 338 L800 372" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="800,374 930,424 800,474 670,424" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="800" y="429.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick = 1 ?</text>
+<text x="812" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<path d="M800 474 L800 520 L330 520" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="330" cy="520" r="5" fill="#3a4656"/>
+<rect x="80" y="562" width="500" height="60" rx="7" fill="#e6f0fc" stroke="#3a4656" stroke-width="2" />
+<text x="330.0" y="587.0799999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 1 for exactly one clock</text>
+<text x="330.0" y="608.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">(only when reset = 0)</text>
+<path d="M330 622 L330 652" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="80" y="654" width="500" height="96" rx="7" fill="#dff3e6" stroke="#3a4656" stroke-width="2" />
+<text x="330.0" y="685.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">One instruction is executed</text>
+<text x="330.0" y="707.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pc, register file and dmem are written once</text>
+<text x="330.0" y="729.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">count + 1, blink toggles</text>
+<path d="M330 750 L330 778" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="80" y="780" width="500" height="66" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="330.0" y="808.0799999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX and LEDs show the next instruction</text>
+<text x="330.0" y="829.632" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">its control signals, before it is executed</text>
+<path d="M80 813 L44 813 L44 48 L128 48" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<rect x="640" y="654" width="320" height="96" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="800.0" y="685.8599999999999" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 0</text>
+<text x="800.0" y="707.4119999999999" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">nothing is written,</text>
+<text x="800.0" y="729.852" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">the processor holds its state</text>
+<path d="M480 424 L590 424 L590 600 L760 600 L760 652" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="490" y="414" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M930 424 L1000 424 L1000 600 L840 600 L840 652" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="940" y="414" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<path d="M960 702 L1060 702 L1060 48 L532 48" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/></svg>

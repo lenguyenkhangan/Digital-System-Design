@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="40" y="20" width="380" height="56" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="230.0" y="43.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcadd1</text>
+<text x="230.0" y="64.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcplus4 = pc + 4</text>
+<path d="M230 76 L230 110" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="230,111 400,165 230,219 60,165" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="230" y="159.89999999999998" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">branch = 1 and</text>
+<text x="230" y="182.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">zero = 1 ?</text>
+<path d="M400 165 L518 165" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="440" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="520" y="133" width="400" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="720.0" y="160.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcsrc = 1</text>
+<text x="720.0" y="181.632" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcnextbr = pcplus4 + signimm x 4</text>
+<path d="M230 219 L230 262" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="242" y="246" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<rect x="40" y="264" width="380" height="60" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="230.0" y="289.08" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">pcsrc = 0</text>
+<text x="230.0" y="310.63199999999995" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcnextbr = pcplus4</text>
+<path d="M420 294 L518 294" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="660,244 800,294 660,344 520,294" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="660" y="299.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">jump = 1 ?</text>
+<path d="M660 197 L660 242" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M800 294 L960 294 L960 350" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="850" y="284" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">Yes</text>
+<rect x="800" y="352" width="290" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="945.0" y="379.776" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcnext =</text>
+<text x="945.0" y="400.896" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">{pcplus4[31:28], addr, 00}</text>
+<path d="M660 344 L660 382 L622 382" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="672" y="372" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#8a5a00" text-anchor="start" xml:space="preserve">No</text>
+<rect x="380" y="352" width="240" height="64" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="500.0" y="390.73199999999997" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">pcnext = pcnextbr</text></svg>

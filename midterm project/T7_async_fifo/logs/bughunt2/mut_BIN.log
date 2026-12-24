@@ -1,0 +1,192 @@
+VCD info: dumpfile step5.vcd opened for output.
+=== async_fifo random test, SEED = 1, 4000 words
+[50000]  ..  phase 1: fast writer, slow reader (write 100.0 MHz, read 29.4 MHz, p_push 50%, p_pop 90%)
+[85000] ASSERTION F1 FAILED
+[165000] ASSERTION F1 FAILED
+[185000] ASSERTION F1 FAILED
+[250000] FAIL wlevel 6 < true level 7
+[255000] ASSERTION F5 FAILED
+[260000] FAIL wlevel 7 < true level 8
+[270000] FAIL wlevel 7 < true level 8
+[280000] FAIL wlevel 7 < true level 8
+[357000] ASSERTION F5 FAILED
+[425000] ASSERTION F5 FAILED
+[527000] ASSERTION F6 FAILED
+[561000] ASSERTION F6 FAILED
+[595000] ASSERTION F6 FAILED
+[665000] ASSERTION F2 FAILED
+[675000] ASSERTION F2 FAILED
+[685000] ASSERTION F2 FAILED
+[740000] FAIL true level 17
+[750000] FAIL true level 18
+[760000] FAIL true level 19
+[765000] FAIL word 14 = d02b, expected fd59
+[770000] FAIL true level 18
+[780000] FAIL true level 19
+[790000] FAIL true level 20
+[799000] FAIL word 15 = 72f0, expected 1f62
+[800000] FAIL true level 19
+[810000] FAIL true level 20
+[820000] FAIL true level 20
+[830000] FAIL true level 21
+[833000] FAIL word 16 = 9cbe, expected b928
+[840000] FAIL true level 20
+[850000] FAIL true level 20
+[860000] FAIL true level 21
+[867000] FAIL word 17 = 3f49, expected dbff
+[870000] FAIL true level 21
+[880000] FAIL true level 22
+[890000] FAIL true level 23
+[900000] FAIL true level 24
+[901000] FAIL word 18 = 5910, expected 4586
+[910000] FAIL true level 24
+[920000] FAIL true level 25
+[930000] FAIL true level 25
+[935000] FAIL word 19 = fbdb, expected e44d
+[940000] FAIL true level 25
+[950000] FAIL true level 25
+[960000] FAIL true level 25
+[970000] FAIL true level 25
+[980000] FAIL true level 26
+[990000] FAIL true level 26
+[1000000] FAIL true level 27
+[1003000] FAIL word 20 = 65e2, expected 0614
+[1010000] FAIL true level 26
+[1020000] FAIL true level 27
+[1030000] FAIL true level 28
+[1037000] FAIL word 21 = 87ad, expected a0db
+[1040000] FAIL true level 28
+[1050000] FAIL true level 28
+[1060000] FAIL true level 29
+[1070000] FAIL true level 30
+[1071000] FAIL word 22 = 2674, expected c2e2
+[1080000] FAIL true level 29
+[1090000] FAIL true level 29
+[1100000] FAIL true level 30
+[1110000] FAIL true level 29
+[1120000] FAIL true level 30
+[1130000] FAIL true level 31
+[1140000] FAIL true level 31
+[1150000] FAIL true level 31
+[1160000] FAIL true level 31
+[1170000] FAIL true level 32
+[1180000] FAIL true level 31
+[1190000] FAIL true level 32
+[1200000] FAIL true level 33
+[1210000] FAIL true level 32
+[1220000] FAIL true level 33
+[1230000] FAIL true level 33
+[1240000] FAIL true level 34
+[1250000] FAIL true level 34
+[1260000] FAIL true level 35
+[1270000] FAIL true level 36
+[1280000] FAIL true level 36
+[1290000] FAIL true level 36
+[1300000] FAIL true level 36
+[1310000] FAIL true level 36
+[1320000] FAIL true level 37
+[1330000] FAIL true level 38
+[1340000] FAIL true level 38
+[1350000] FAIL true level 38
+[1360000] FAIL true level 38
+[1370000] FAIL true level 38
+[1380000] FAIL true level 37
+[1390000] FAIL true level 37
+[1400000] FAIL true level 37
+[1410000] FAIL true level 37
+[1420000] FAIL true level 37
+[1430000] FAIL true level 37
+[1440000] FAIL true level 37
+[1450000] FAIL true level 36
+[1460000] FAIL true level 37
+[1470000] FAIL true level 37
+[1480000] FAIL true level 38
+[1490000] FAIL true level 39
+[1500000] FAIL true level 39
+[1510000] FAIL true level 39
+[1520000] FAIL true level 39
+[1530000] FAIL true level 39
+[1540000] FAIL true level 40
+[1550000] FAIL true level 40
+[1560000] FAIL true level 40
+[1570000] FAIL true level 40
+[1580000] FAIL true level 40
+[1590000] FAIL true level 40
+[1600000] FAIL true level 41
+[1610000] FAIL true level 41
+[1620000] FAIL true level 40
+[1630000] FAIL true level 40
+[1640000] FAIL true level 41
+[1650000] FAIL true level 40
+[1660000] FAIL true level 41
+[1670000] FAIL true level 41
+[1680000] FAIL true level 41
+[1690000] FAIL true level 40
+[1700000] FAIL true level 40
+[1710000] FAIL true level 41
+[1720000] FAIL true level 41
+[1730000] FAIL true level 41
+[1740000] FAIL true level 41
+[1750000] FAIL true level 42
+[1760000] FAIL true level 41
+[1770000] FAIL true level 42
+[1780000] FAIL true level 43
+[1790000] FAIL true level 43
+[1800000] FAIL true level 44
+[1810000] FAIL true level 44
+[1820000] FAIL true level 43
+[1830000] FAIL true level 43
+[1840000] FAIL true level 43
+[1850000] FAIL true level 43
+[1860000] FAIL true level 42
+[1870000] FAIL true level 43
+[1880000] FAIL true level 43
+[1890000] FAIL true level 43
+[1900000] FAIL true level 43
+[1910000] FAIL true level 43
+[1920000] FAIL true level 43
+[1930000] FAIL true level 43
+[1940000] FAIL true level 43
+[1950000] FAIL true level 43
+[1960000] FAIL true level 42
+[1970000] FAIL true level 43
+[1980000] FAIL true level 44
+[1990000] FAIL true level 43
+[2000000] FAIL true level 44
+[2010000] FAIL true level 44
+[2020000] FAIL true level 44
+[2030000] FAIL true level 45
+[2040000] FAIL true level 46
+[2050000] FAIL true level 47
+[2060000] FAIL true level 46
+[2070000] FAIL true level 46
+[2080000] FAIL true level 47
+[2090000] FAIL true level 48
+[2100000] FAIL true level 48
+[2110000] FAIL true level 49
+[2120000] FAIL true level 49
+[2130000] FAIL true level 48
+[2140000] FAIL true level 48
+[2150000] FAIL true level 49
+[2160000] FAIL true level 49
+[2170000] FAIL true level 49
+[2180000] FAIL true level 50
+[2190000] FAIL true level 50
+[2200000] FAIL true level 50
+[2210000] FAIL true level 51
+[2220000] FAIL true level 51
+[2230000] FAIL true level 51
+[2240000] FAIL true level 51
+[2250000] FAIL true level 51
+[2260000] FAIL true level 51
+[2270000] FAIL true level 51
+[2280000] FAIL true level 52
+[2290000] FAIL true level 52
+[2300000] FAIL true level 51
+[2310000] FAIL true level 51
+[2320000] FAIL true level 51
+[2330000] FAIL true level 50
+[2340000] FAIL true level 50
+[2350000] FAIL true level 50
+[2360000] FAIL true level 50
+[2370000] 

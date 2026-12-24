@@ -1,0 +1,26 @@
+[*] GTKWave save file - T7 step6
+[timestart] 0
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step6_system.pause
+@24
+tb_step6_system.op[1:0]
+@22
+tb_step6_system.rx_word[15:0]
+@24
+tb_step6_system.rx_count[15:0]
+@24
+tb_step6_system.tx_level[4:0]
+@24
+tb_step6_system.rx_level[4:0]
+@28
+tb_step6_system.irq
+@28
+tb_step6_system.bus_err
+[pattern_trace] 1
+[pattern_trace] 0

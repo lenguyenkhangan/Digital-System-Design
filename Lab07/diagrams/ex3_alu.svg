@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="1100" height="580"><defs><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="24" y="76" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">a[31:0]</text>
+<text x="24" y="276" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">b[31:0]</text>
+<path d="M100 70 L700 70" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M100 270 L150 270" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="150" y="235" width="150" height="70" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="225.0" y="266.4" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">invert b</text>
+<text x="225.0" y="285.84" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">f[2] ? ~b : b</text>
+<path d="M225 360 L225 305" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="225" y="382" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">f[2]</text>
+<path d="M300 270 L420 270" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="312" y="261" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">bb</text>
+<circle cx="380" cy="270" r="5" fill="#1f63b5"/>
+<circle cx="340" cy="70" r="5" fill="#1f63b5"/>
+<rect x="420" y="185" width="150" height="120" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="495.0" y="241.75" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">adder</text>
+<text x="495.0" y="261.39" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a + bb + f[2]</text>
+<path d="M340 70 L340 215 L420 215" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M495 360 L495 305" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="495" y="382" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">carry in = f[2]</text>
+<rect x="700" y="50" width="110" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="755.0" y="82.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<rect x="700" y="118" width="110" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="755.0" y="150.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M380 270 L380 90 L700 90" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<circle cx="600" cy="70" r="5" fill="#1f63b5"/>
+<path d="M600 70 L600 132 L700 132" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<circle cx="560" cy="90" r="5" fill="#1f63b5"/>
+<path d="M560 90 L560 154 L700 154" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M570 245 L900 245" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="700" y="236" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="middle" xml:space="preserve">sum[31:0]</text>
+<circle cx="620" cy="245" r="5" fill="#1f63b5"/>
+<rect x="660" y="300" width="190" height="90" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="755.0" y="330.53" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">slt</text>
+<text x="755.0" y="351.226" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sum[31] ^ v</text>
+<text x="755.0" y="372.346" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">v = overflow</text>
+<path d="M620 245 L620 345 L660 345" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<rect x="900" y="50" width="90" height="350" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="945" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mux</text>
+<path d="M810 76 L900 76" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="907" y="82" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">00</text>
+<path d="M810 144 L900 144" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="907" y="150" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">01</text>
+<text x="907" y="251" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">10</text>
+<path d="M850 345 L900 345" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<text x="907" y="351" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">11</text>
+<path d="M945 440 L945 400" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="945" y="462" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">f[1:0]</text>
+<path d="M990 200 L1050 200" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<text x="1058" y="206" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">y</text>
+<circle cx="1020" cy="200" r="5" fill="#1f63b5"/>
+<path d="M1020 200 L1020 500" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="1078" y="526" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">zero = (y == 0)</text>
+<text x="24" y="460" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">f = 010 add, 110 sub, 000 and, 001 or, 111 slt</text>
+<text x="24" y="494" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">sub and slt use the same adder:  a - b = a + ~b + 1.</text>
+<text x="24" y="524" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">The overflow bit v corrects the sign bit in slt, so slt is right also when a - b overflows.</text>
+<text x="24" y="554" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Example: a = 7FFFFFFF, b = 80000000: sum[31] = 1, v = 1, so slt = 0. Correct, because a is larger.</text></svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="20" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">Branch target, with the values of  beq $5, $7, end  at address 0x18</text>
+<rect x="150" y="60" width="140" height="62" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="220.0" y="87.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">signext</text>
+<text x="220.0" y="107.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">copies bit 15</text>
+<rect x="420" y="60" width="140" height="62" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="490.0" y="87.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">sl2</text>
+<text x="490.0" y="107.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">{a[29:0], 00}</text>
+<rect x="720" y="60" width="140" height="140" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="790.0" y="126.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">adder</text>
+<text x="790.0" y="146.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">y = a + b</text>
+<path d="M20 91 L150 91" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="24" y="82" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">imm 000A</text>
+<path d="M290 91 L420 91" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="355" y="82" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="middle" xml:space="preserve">0000000A</text>
+<path d="M560 91 L720 91" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="640" y="82" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="middle" xml:space="preserve">00000028</text>
+<path d="M420 170 L720 170" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="430" y="161" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">PCPlus4D = 0000001C</text>
+<path d="M860 130 L1080 130" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<text x="872" y="121" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">PCBranchD = 00000044</text>
+<path d="M12 225 L1088 225" fill="none" stroke="#cfd6de" stroke-width="1.5" />
+<text x="20" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">mux3 (forwarding mux)</text>
+<text x="430" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">eqcmp (branch comparator)</text>
+<text x="800" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">mux2</text>
+<rect x="150" y="290" width="110" height="170" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="205" y="384" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mux3</text>
+<path d="M80 320 L150 320" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="72" y="326" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">d0</text>
+<text x="157" y="326" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">00</text>
+<path d="M80 375 L150 375" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="72" y="381" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">d1</text>
+<text x="157" y="381" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">01</text>
+<path d="M80 430 L150 430" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="72" y="436" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">d2</text>
+<text x="157" y="436" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">1x</text>
+<path d="M260 375 L330 375" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="338" y="381" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">y</text>
+<path d="M205 500 L205 460" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="205" y="520" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">s[1:0]</text>
+<rect x="510" y="310" width="150" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="585.0" y="361.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a == b</text>
+<text x="585.0" y="381.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">32 bits</text>
+<path d="M450 340 L510 340" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="442" y="346" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">a</text>
+<path d="M450 390 L510 390" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="442" y="396" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">b</text>
+<path d="M660 365 L715 365" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="722" y="371" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">eq</text>
+<text x="585" y="452" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">11 and 3 -&gt; 0</text>
+<text x="585" y="478" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"> 7 and 7 -&gt; 1</text>
+<rect x="880" y="310" width="110" height="110" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="935" y="372" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mux2</text>
+<path d="M820 340 L880 340" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="812" y="346" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">d0</text>
+<text x="887" y="346" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">0</text>
+<path d="M820 390 L880 390" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="812" y="396" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">d1</text>
+<text x="887" y="396" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">1</text>
+<path d="M990 365 L1040 365" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="1048" y="371" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">y</text>
+<path d="M935 460 L935 420" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="935" y="480" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">s</text></svg>

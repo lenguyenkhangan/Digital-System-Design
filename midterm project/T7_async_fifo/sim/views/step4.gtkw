@@ -1,0 +1,40 @@
+[*] GTKWave save file - T7 step4
+[timestart] 900000
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step4_apb_fifo.PCLK
+@28
+tb_step4_apb_fifo.PSEL
+@28
+tb_step4_apb_fifo.PENABLE
+@28
+tb_step4_apb_fifo.PWRITE
+@22
+tb_step4_apb_fifo.PADDR[11:0]
+@22
+tb_step4_apb_fifo.PWDATA[31:0]
+@22
+tb_step4_apb_fifo.PRDATA[31:0]
+@28
+tb_step4_apb_fifo.PREADY
+@28
+tb_step4_apb_fifo.PSLVERR
+@24
+tb_step4_apb_fifo.dut.tx_level[4:0]
+@24
+tb_step4_apb_fifo.dut.rx_level[4:0]
+@28
+tb_step4_apb_fifo.clk_b
+@28
+tb_step4_apb_fifo.dut.tx_pop_b
+@28
+tb_step4_apb_fifo.dut.rx_push_b
+@22
+tb_step4_apb_fifo.dut.rx_data_b[15:0]
+[pattern_trace] 1
+[pattern_trace] 0

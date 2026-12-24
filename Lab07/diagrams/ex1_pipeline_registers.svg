@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 568" width="1100" height="568"><defs><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="70" y="50" width="130" height="200" rx="7" fill="#c9d5e3" stroke="#1f3a5f" stroke-width="2" />
+<text x="135" y="38" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#12263f" text-anchor="middle" xml:space="preserve">flopr</text>
+<path d="M44 75 L70 75" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="78" y="81" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">clk</text>
+<path d="M44 113 L70 113" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="78" y="119" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="start" xml:space="preserve">reset</text>
+<path d="M44 151 L70 151" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="78" y="157" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">d</text>
+<path d="M200 150 L228 150" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="192" y="156" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">q</text>
+<text x="135" y="280" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">every edge:</text>
+<text x="135" y="303" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">q = d</text>
+<text x="135" y="330" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">used for: regM, regW</text>
+<rect x="342" y="50" width="130" height="200" rx="7" fill="#c9d5e3" stroke="#1f3a5f" stroke-width="2" />
+<text x="407" y="38" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#12263f" text-anchor="middle" xml:space="preserve">flopenr</text>
+<path d="M316 75 L342 75" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="350" y="81" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">clk</text>
+<path d="M316 113 L342 113" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="350" y="119" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="start" xml:space="preserve">reset</text>
+<path d="M316 151 L342 151" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="350" y="157" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">en</text>
+<path d="M316 189 L342 189" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="350" y="195" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">d</text>
+<path d="M472 150 L500 150" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="464" y="156" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">q</text>
+<text x="407" y="280" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 0: hold</text>
+<text x="407" y="303" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">(stall)</text>
+<text x="407" y="330" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">used for: PC register</text>
+<rect x="614" y="50" width="130" height="200" rx="7" fill="#c9d5e3" stroke="#1f3a5f" stroke-width="2" />
+<text x="679" y="38" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#12263f" text-anchor="middle" xml:space="preserve">floprc</text>
+<path d="M588 75 L614 75" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="622" y="81" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">clk</text>
+<path d="M588 113 L614 113" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="622" y="119" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="start" xml:space="preserve">reset</text>
+<path d="M588 151 L614 151" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="622" y="157" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">clear</text>
+<path d="M588 189 L614 189" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="622" y="195" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">d</text>
+<path d="M744 150 L772 150" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="736" y="156" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">q</text>
+<text x="679" y="280" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">clear = 1: q = 0</text>
+<text x="679" y="303" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">(flush)</text>
+<text x="679" y="330" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">used for: regE</text>
+<rect x="886" y="50" width="130" height="200" rx="7" fill="#c9d5e3" stroke="#1f3a5f" stroke-width="2" />
+<text x="951" y="38" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#12263f" text-anchor="middle" xml:space="preserve">flopenrc</text>
+<path d="M860 75 L886 75" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="894" y="81" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">clk</text>
+<path d="M860 113 L886 113" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<text x="894" y="119" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#c81e1e" text-anchor="start" xml:space="preserve">reset</text>
+<path d="M860 151 L886 151" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="894" y="157" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">en</text>
+<path d="M860 189 L886 189" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="894" y="195" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">clear</text>
+<path d="M860 227 L886 227" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="894" y="233" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">d</text>
+<path d="M1016 150 L1044 150" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="1008" y="156" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">q</text>
+<text x="951" y="280" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">hold and flush,</text>
+<text x="951" y="303" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en first</text>
+<text x="951" y="330" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">used for: regD</text>
+<rect x="20" y="420" width="180" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="110.0" y="445.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">rising edge</text>
+<text x="110.0" y="466.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">or reset = 1</text>
+<polygon points="330,404 425,450 330,496 235,450" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="455.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">reset = 1 ?</text>
+<polygon points="570,404 665,450 570,496 475,450" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="570" y="455.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">en = 0 ?</text>
+<polygon points="810,404 905,450 810,496 715,450" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="810" y="455.6" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">clear = 1 ?</text>
+<path d="M200 450 L235 450" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M425 450 L475 450" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M665 450 L715 450" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M905 450 L960 450" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="445" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<text x="685" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<text x="925" y="440" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">no</text>
+<rect x="960" y="425" width="120" height="50" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="1020.0" y="456.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q &lt;= d</text>
+<path d="M330 496 L330 518" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="352" y="513" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="235" y="518" width="190" height="36" rx="7" fill="#fde3e3" stroke="#c81e1e" stroke-width="2" />
+<text x="330.0" y="541.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q &lt;= 0 (at once)</text>
+<path d="M570 496 L570 518" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="592" y="513" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="475" y="518" width="190" height="36" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="570.0" y="541.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q keeps its value</text>
+<path d="M810 496 L810 518" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="832" y="513" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="715" y="518" width="190" height="36" rx="7" fill="#fde3e3" stroke="#c81e1e" stroke-width="2" />
+<text x="810.0" y="541.95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">q &lt;= 0</text>
+<text x="20" y="396" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1f3a5f" text-anchor="start" xml:space="preserve">Decision order inside flopenrc:</text></svg>

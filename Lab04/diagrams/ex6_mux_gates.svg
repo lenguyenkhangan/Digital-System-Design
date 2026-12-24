@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="60" y="66" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">d0</text>
+<path d="M70 60 L398 60" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="60" y="206" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">d1</text>
+<path d="M70 200 L398 200" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<text x="60" y="136" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="end" xml:space="preserve">s</text>
+<path d="M70 130 L198 130" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M198 106 L240 130 L198 154 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.2"/><circle cx="247" cy="130" r="6" fill="#fff" stroke="#1f63b5" stroke-width="2.2"/>
+<text x="222" y="96" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">NOT</text>
+<path d="M253 130 L320 130 L320 84 L398 84" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<circle cx="130" cy="130" r="5" fill="#3a4656"/>
+<path d="M130 130 L130 224 L398 224" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M398 40 h36 a32 32 0 0 1 0 64 h-36 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.2"/>
+<path d="M398 180 h36 a32 32 0 0 1 0 64 h-36 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.2"/>
+<text x="422" y="78" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<text x="422" y="218" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M466 72 L530 72 L530 126 L604 126" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M466 212 L530 212 L530 158 L604 158" fill="none" stroke="#3a4656" stroke-width="2.5" />
+<path d="M592 106 Q660 106 690 142 Q660 178 592 178 Q616 142 592 106 Z" fill="#fff" stroke="#1f63b5" stroke-width="2.2"/>
+<text x="642" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">OR</text>
+<path d="M690 142 L800 142" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="810" y="148" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">y</text></svg>

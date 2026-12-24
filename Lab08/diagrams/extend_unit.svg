@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520"><defs></defs><rect width="100%" height="100%" fill="#fff"/><text x="10" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">instr bit</text>
+<text x="166" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">31</text>
+<text x="358" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">25</text>
+<text x="390" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">24</text>
+<text x="518" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">20</text>
+<text x="550" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">19</text>
+<text x="774" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">12</text>
+<text x="806" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">11</text>
+<text x="934" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">7</text>
+<text x="10" y="72" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">I  (00)</text>
+<text x="82" y="72" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">instr</text>
+<text x="10" y="114" font-family="Segoe UI,Arial,sans-serif" font-size="1" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"></text>
+<text x="76" y="114" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">ImmExt</text>
+<rect x="150" y="52" width="800" height="30" rx="2" fill="#fff" stroke="#9aa4af" stroke-width="1" />
+<rect x="950" y="52" width="224" height="30" rx="2" fill="#f3f4f6" stroke="#9aa4af" stroke-width="1" />
+<text x="1062.0" y="73" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#8a94a0" text-anchor="middle" xml:space="preserve">op (not used)</text>
+<rect x="150" y="52" width="32" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="166" y="73" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">31</text>
+<rect x="182" y="52" width="352" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="358" y="73" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:20</text>
+<rect x="150" y="94" width="672" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="486" y="115" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign bit 31, copied 21 times</text>
+<rect x="822" y="94" width="352" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="998" y="115" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:20</text>
+<text x="10" y="184" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">S  (01)</text>
+<text x="82" y="184" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">instr</text>
+<text x="10" y="226" font-family="Segoe UI,Arial,sans-serif" font-size="1" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"></text>
+<text x="76" y="226" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">ImmExt</text>
+<rect x="150" y="164" width="800" height="30" rx="2" fill="#fff" stroke="#9aa4af" stroke-width="1" />
+<rect x="950" y="164" width="224" height="30" rx="2" fill="#f3f4f6" stroke="#9aa4af" stroke-width="1" />
+<text x="1062.0" y="185" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#8a94a0" text-anchor="middle" xml:space="preserve">op (not used)</text>
+<rect x="150" y="164" width="32" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="166" y="185" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">31</text>
+<rect x="182" y="164" width="192" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="278" y="185" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:25</text>
+<rect x="790" y="164" width="160" height="30" rx="2" fill="#dcfce7" stroke="#59636e" stroke-width="1.4" />
+<text x="870" y="185" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">11:7</text>
+<rect x="150" y="206" width="672" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="486" y="227" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign bit 31, copied 21 times</text>
+<rect x="822" y="206" width="192" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="918" y="227" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:25</text>
+<rect x="1014" y="206" width="160" height="30" rx="2" fill="#dcfce7" stroke="#59636e" stroke-width="1.4" />
+<text x="1094" y="227" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">11:7</text>
+<text x="10" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">B  (10)</text>
+<text x="82" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">instr</text>
+<text x="10" y="338" font-family="Segoe UI,Arial,sans-serif" font-size="1" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"></text>
+<text x="76" y="338" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">ImmExt</text>
+<rect x="150" y="276" width="800" height="30" rx="2" fill="#fff" stroke="#9aa4af" stroke-width="1" />
+<rect x="950" y="276" width="224" height="30" rx="2" fill="#f3f4f6" stroke="#9aa4af" stroke-width="1" />
+<text x="1062.0" y="297" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#8a94a0" text-anchor="middle" xml:space="preserve">op (not used)</text>
+<rect x="150" y="276" width="32" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="166" y="297" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">31</text>
+<rect x="182" y="276" width="192" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="278" y="297" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:25</text>
+<rect x="790" y="276" width="128" height="30" rx="2" fill="#dcfce7" stroke="#59636e" stroke-width="1.4" />
+<text x="854" y="297" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">11:8</text>
+<rect x="918" y="276" width="32" height="30" rx="2" fill="#fef3c7" stroke="#59636e" stroke-width="1.4" />
+<text x="934" y="297" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="150" y="318" width="640" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="470" y="339" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign bit 31, copied 20 times</text>
+<rect x="790" y="318" width="32" height="30" rx="2" fill="#fef3c7" stroke="#59636e" stroke-width="1.4" />
+<text x="806" y="339" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="822" y="318" width="192" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="918" y="339" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:25</text>
+<rect x="1014" y="318" width="128" height="30" rx="2" fill="#dcfce7" stroke="#59636e" stroke-width="1.4" />
+<text x="1078" y="339" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">11:8</text>
+<rect x="1142" y="318" width="32" height="30" rx="2" fill="#eceff3" stroke="#59636e" stroke-width="1.4" />
+<text x="1158" y="339" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="10" y="408" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">J  (11)</text>
+<text x="82" y="408" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">instr</text>
+<text x="10" y="450" font-family="Segoe UI,Arial,sans-serif" font-size="1" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve"></text>
+<text x="76" y="450" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#5a6672" text-anchor="start" xml:space="preserve">ImmExt</text>
+<rect x="150" y="388" width="800" height="30" rx="2" fill="#fff" stroke="#9aa4af" stroke-width="1" />
+<rect x="950" y="388" width="224" height="30" rx="2" fill="#f3f4f6" stroke="#9aa4af" stroke-width="1" />
+<text x="1062.0" y="409" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#8a94a0" text-anchor="middle" xml:space="preserve">op (not used)</text>
+<rect x="150" y="388" width="32" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="166" y="409" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">31</text>
+<rect x="182" y="388" width="320" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="342" y="409" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:21</text>
+<rect x="502" y="388" width="32" height="30" rx="2" fill="#fef3c7" stroke="#59636e" stroke-width="1.4" />
+<text x="518" y="409" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="534" y="388" width="256" height="30" rx="2" fill="#ede9fe" stroke="#59636e" stroke-width="1.4" />
+<text x="662" y="409" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">19:12</text>
+<rect x="150" y="430" width="384" height="30" rx="2" fill="#fde2e2" stroke="#59636e" stroke-width="1.4" />
+<text x="342" y="451" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">sign bit 31, 12 times</text>
+<rect x="534" y="430" width="256" height="30" rx="2" fill="#ede9fe" stroke="#59636e" stroke-width="1.4" />
+<text x="662" y="451" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">19:12</text>
+<rect x="790" y="430" width="32" height="30" rx="2" fill="#fef3c7" stroke="#59636e" stroke-width="1.4" />
+<text x="806" y="451" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="822" y="430" width="320" height="30" rx="2" fill="#dbeafe" stroke="#59636e" stroke-width="1.4" />
+<text x="982" y="451" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">30:21</text>
+<rect x="1142" y="430" width="32" height="30" rx="2" fill="#eceff3" stroke="#59636e" stroke-width="1.4" />
+<text x="1158" y="451" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">0</text>
+<text x="150" y="508" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="start" xml:space="preserve">The same colour = the same instruction bits. ImmSrc selects the row. Bits without colour are not used.</text></svg>

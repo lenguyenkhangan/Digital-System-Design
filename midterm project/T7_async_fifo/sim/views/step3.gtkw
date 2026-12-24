@@ -1,0 +1,34 @@
+[*] GTKWave save file - T7 step3
+[timestart] 0
+[size] 1600 800
+[pos] -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+tb_step3_async_fifo.wclk
+@28
+tb_step3_async_fifo.winc
+@22
+tb_step3_async_fifo.wdata[15:0]
+@28
+tb_step3_async_fifo.dut.wgray[4:0]
+@28
+tb_step3_async_fifo.wfull
+@24
+tb_step3_async_fifo.wlevel[4:0]
+@28
+tb_step3_async_fifo.rclk
+@28
+tb_step3_async_fifo.dut.rq2_wgray[4:0]
+@28
+tb_step3_async_fifo.rinc
+@22
+tb_step3_async_fifo.rdata[15:0]
+@28
+tb_step3_async_fifo.rempty
+@24
+tb_step3_async_fifo.rlevel[4:0]
+[pattern_trace] 1
+[pattern_trace] 0

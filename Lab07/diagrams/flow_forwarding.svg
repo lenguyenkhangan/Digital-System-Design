@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 725" width="1100" height="725"><defs><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="330" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="middle" xml:space="preserve">ForwardAE for the instruction in Execute</text>
+<rect x="190" y="48" width="280" height="56" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="71.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">instruction in Execute</text>
+<text x="330.0" y="92.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">source register rsE</text>
+<path d="M330 104 L330 125" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<polygon points="330,125 520,175 330,225 140,175" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="180.95" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">rsE != 0 ?</text>
+<polygon points="330,269 520,335 330,401 140,335" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="329.9" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">rsE == WriteRegM</text>
+<text x="330" y="352.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">and RegWriteM ?</text>
+<polygon points="330,449 520,515 330,581 140,515" fill="#fff6d6" stroke="#b98900" stroke-width="2"/>
+<text x="330" y="509.9" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">rsE == WriteRegW</text>
+<text x="330" y="532.0" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#1b2430" text-anchor="middle" xml:space="preserve">and RegWriteW ?</text>
+<path d="M330 225 L330 269" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="252" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<path d="M330 401 L330 449" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<path d="M330 581 L330 636" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="342" y="612" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<rect x="640" y="300" width="440" height="72" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="860.0" y="331.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ForwardAE = 10</text>
+<text x="860.0" y="353.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SrcAE = ALUOutM (the newest value)</text>
+<path d="M520 335 L640 335" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="530" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="640" y="480" width="440" height="72" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="860.0" y="511.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ForwardAE = 01</text>
+<text x="860.0" y="533.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SrcAE = ResultW</text>
+<path d="M520 515 L640 515" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<text x="530" y="505" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">yes</text>
+<rect x="110" y="636" width="440" height="72" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="330.0" y="667.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">ForwardAE = 00</text>
+<text x="330.0" y="689.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">SrcAE = RD1E (value from the register file)</text>
+<path d="M140 175 L60 175 L60 672 L110 672" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="72" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#3a4656" text-anchor="start" xml:space="preserve">no</text>
+<text x="640" y="400" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Example: addi $2, $1, 7 one place after addi $1.</text>
+<text x="640" y="422" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Cycle 4 of forward.asm: rsE = 1, WriteRegM = 1.</text>
+<text x="640" y="580" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Example: add $3, $1, $2 two places after addi $1.</text>
+<text x="640" y="602" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">Cycle 5 of forward.asm: rsE = 1, WriteRegW = 1.</text>
+<text x="640" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">$0 is never forwarded: a write to $0 is thrown</text>
+<text x="640" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">away, so its value must stay 0.</text>
+<text x="640" y="680" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f3a5f" text-anchor="start" xml:space="preserve">ForwardBE: the same questions with rtE.</text></svg>

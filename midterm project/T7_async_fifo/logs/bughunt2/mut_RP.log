@@ -1,0 +1,187 @@
+VCD info: dumpfile step5.vcd opened for output.
+=== async_fifo random test, SEED = 1, 4000 words
+[50000]  ..  phase 1: fast writer, slow reader (write 100.0 MHz, read 29.4 MHz, p_push 50%, p_pop 90%)
+[102000] FAIL rlevel 31 > true level 3
+[119000] FAIL word 0 = c46d, expected 5a5a
+[119000] ASSERTION F6 FAILED
+[119000] ASSERTION F8 FAILED
+[136000] FAIL rlevel 30 > true level 2
+[150000] FAIL wlevel 1 < true level 2
+[153000] FAIL word 1 = 6634, expected c46d
+[153000] ASSERTION F6 FAILED
+[170000] FAIL rlevel 31 > true level 3
+[187000] FAIL word 2 = 80ff, expected 6634
+[187000] ASSERTION F6 FAILED
+[221000] FAIL word 3 = 2286, expected 80ff
+[255000] FAIL word 4 = 4d49, expected 2286
+[289000] FAIL word 5 = ef10, expected 4d49
+[323000] FAIL word 6 = 09db, expected ef10
+[357000] FAIL word 7 = abe3, expected 09db
+[391000] FAIL word 8 = d5b4, expected abe3
+[980000] FAIL true level 17
+[990000] FAIL true level 17
+[1000000] FAIL true level 17
+[1490000] FAIL true level 17
+[1500000] FAIL true level 17
+[1510000] FAIL true level 17
+[2860000] FAIL true level 17
+[2870000] FAIL true level 17
+[3360000] FAIL true level 17
+[3370000] FAIL true level 17
+[3380000] FAIL true level 17
+[4490000] FAIL true level 17
+[4500000] FAIL true level 17
+[6330000] FAIL true level 17
+[6340000] FAIL true level 17
+[6450000] FAIL true level 17
+[6460000] FAIL true level 17
+[6470000] FAIL true level 17
+[7070000] FAIL true level 17
+[7080000] FAIL true level 17
+[7090000] FAIL true level 17
+[7100000] FAIL true level 17
+[7110000] FAIL true level 17
+[7120000] FAIL true level 17
+[7670000] FAIL true level 17
+[7680000] FAIL true level 17
+[7690000] FAIL true level 17
+[7700000] FAIL true level 17
+[7910000] FAIL true level 17
+[7920000] FAIL true level 17
+[7930000] FAIL true level 17
+[8250000] FAIL true level 17
+[8260000] FAIL true level 17
+[8270000] FAIL true level 17
+[8880000] FAIL true level 17
+[8890000] FAIL true level 17
+[9660000] FAIL true level 17
+[9670000] FAIL true level 17
+[9800000] FAIL true level 17
+[9880000] FAIL true level 17
+[9890000] FAIL true level 17
+[9900000] FAIL true level 17
+[9910000] FAIL true level 17
+[10330000] FAIL true level 17
+[10340000] FAIL true level 17
+[10350000] FAIL true level 17
+[10910000] FAIL true level 17
+[10920000] FAIL true level 17
+[10930000] FAIL true level 17
+[11070000] FAIL true level 17
+[11080000] FAIL true level 17
+[11090000] FAIL true level 17
+[11100000] FAIL true level 17
+[13910000] FAIL true level 17
+[13920000] FAIL true level 17
+[14410000] FAIL true level 17
+[14420000] FAIL true level 17
+[14430000] FAIL true level 17
+[14850000] FAIL true level 17
+[14860000] FAIL true level 17
+[14870000] FAIL true level 17
+[15300000] FAIL true level 17
+[15310000] FAIL true level 17
+[15320000] FAIL true level 17
+[15330000] FAIL true level 17
+[15340000] FAIL true level 17
+[15350000] FAIL true level 17
+[15550000] FAIL true level 17
+[15630000] FAIL true level 17
+[15640000] FAIL true level 17
+[15650000] FAIL true level 17
+[16050000] FAIL true level 17
+[16060000] FAIL true level 17
+[17870000] FAIL true level 17
+[17880000] FAIL true level 17
+[17890000] FAIL true level 17
+[17900000] FAIL true level 17
+[18180000] FAIL true level 17
+[18190000] FAIL true level 17
+[18200000] FAIL true level 17
+[18590000] FAIL true level 17
+[18600000] FAIL true level 17
+[18610000] FAIL true level 17
+[18850000] FAIL true level 17
+[19200000] FAIL true level 17
+[19210000] FAIL true level 17
+[19220000] FAIL true level 17
+[19810000] FAIL true level 17
+[19820000] FAIL true level 17
+[19830000] FAIL true level 17
+[20330000] FAIL true level 17
+[20340000] FAIL true level 17
+[20450000] FAIL true level 17
+[20730000] FAIL true level 17
+[20740000] FAIL true level 17
+[20750000] FAIL true level 17
+[20760000] FAIL true level 17
+[20770000] FAIL true level 17
+[20780000] FAIL true level 17
+[20790000] FAIL true level 17
+[21300000] FAIL true level 17
+[21440000] FAIL true level 17
+[21450000] FAIL true level 17
+[21460000] FAIL true level 17
+[21470000] FAIL true level 17
+[21520000] FAIL true level 17
+[21530000] FAIL true level 17
+[21890000] FAIL true level 17
+[21900000] FAIL true level 17
+[21910000] FAIL true level 17
+[22600000] FAIL true level 17
+[22610000] FAIL true level 17
+[22620000] FAIL true level 17
+[23590000] FAIL true level 17
+[23600000] FAIL true level 17
+[23610000] FAIL true level 17
+[23830000] FAIL true level 17
+[23840000] FAIL true level 17
+[23850000] FAIL true level 17
+[23890000] FAIL true level 17
+[23900000] FAIL true level 17
+[23910000] FAIL true level 17
+[24030000] FAIL true level 17
+[24040000] FAIL true level 17
+[24050000] FAIL true level 17
+[24160000] FAIL true level 17
+[24170000] FAIL true level 17
+[24180000] FAIL true level 17
+[24190000] FAIL true level 17
+[24390000] FAIL true level 17
+[24640000] FAIL true level 17
+[24650000] FAIL true level 17
+[24660000] FAIL true level 17
+[25180000] FAIL true level 17
+[25190000] FAIL true level 17
+[25200000] FAIL true level 17
+[25210000] FAIL true level 17
+[25630000] FAIL true level 17
+[25640000] FAIL true level 17
+[25650000] FAIL true level 17
+[25730000] FAIL true level 17
+[25740000] FAIL true level 17
+[25750000] FAIL true level 17
+[26220000] FAIL true level 17
+[26230000] FAIL true level 17
+[26370000] FAIL true level 17
+[26380000] FAIL true level 17
+[26390000] FAIL true level 17
+[26400000] FAIL true level 17
+[27120000] FAIL true level 17
+[27130000] FAIL true level 17
+[27140000] FAIL true level 17
+[28790000] FAIL true level 17
+[28800000] FAIL true level 17
+[28810000] FAIL true level 17
+[29340000] FAIL true level 17
+[29350000] FAIL true level 17
+[29440000] FAIL true level 17
+[29450000] FAIL true level 17
+[29460000] FAIL true level 17
+[29770000] FAIL true level 17
+[29780000] FAIL true level 17
+[29790000] FAIL true level 17
+[29800000] FAIL true level 17
+[30220000] FAIL true level 17
+[30230000] FAIL true level 17
+[30240000] FAIL true 

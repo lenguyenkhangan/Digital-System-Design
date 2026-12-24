@@ -1,0 +1,122 @@
+VCD info: dumpfile step8.vcd opened for output.
+[46000]  ok  after reset: walmost_full = 0, ralmost_empty = 1
+--- T1 fill to 16 words, then drain
+[225000] ASSERTION F10 FAILED
+[255000] ASSERTION F10 FAILED
+[600000]  ok  walmost_full rises right after push 14
+[1140000] FAIL B true level 3, ralmost_empty = 0
+[1155000] ASSERTION F10 FAILED
+[1170000] FAIL B true level 3, ralmost_empty = 0
+[1185000] ASSERTION F10 FAILED
+[1680000] FAIL true level 2, ralmost_empty = 0
+[1680000] FAIL ralmost_empty = 0 with 2 words left
+[1680000]  ok  ralmost_empty rises right after the pop that leaves 2 words
+[1695000] ASSERTION F10 FAILED
+[1710000] FAIL true level 2, ralmost_empty = 0
+[1725000] ASSERTION F10 FAILED
+--- T2 random clocks and traffic, SEED = 1
+[2429000] FAIL true level 2, ralmost_empty = 0
+[6329000] FAIL B true level 3, ralmost_empty = 0
+[7949000] FAIL true level 2, ralmost_empty = 0
+[7973000] FAIL true level 2, ralmost_empty = 0
+[9981000] FAIL B true level 3, ralmost_empty = 0
+[10061000] FAIL true level 2, ralmost_empty = 0
+[11093000] FAIL true level 2, ralmost_empty = 0
+[12556000] FAIL true level 2, ralmost_empty = 0
+[13436000] FAIL true level 2, ralmost_empty = 0
+[13446000] FAIL true level 2, ralmost_empty = 0
+[13456000] FAIL true level 2, ralmost_empty = 0
+[13466000] FAIL true level 2, ralmost_empty = 0
+[13476000] FAIL true level 2, ralmost_empty = 0
+[13486000] FAIL true level 2, ralmost_empty = 0
+[19193000] FAIL true level 2, ralmost_empty = 0
+[23401000] FAIL true level 2, ralmost_empty = 0
+[26280000] FAIL B true level 3, ralmost_empty = 0
+[26314000] FAIL B true level 3, ralmost_empty = 0
+[28202000] FAIL true level 2, ralmost_empty = 0
+[28244000] FAIL true level 2, ralmost_empty = 0
+[28748000] FAIL true level 2, ralmost_empty = 0
+[36766000] FAIL true level 2, ralmost_empty = 0
+[38437000] FAIL true level 2, ralmost_empty = 0
+[38447000] FAIL true level 2, ralmost_empty = 0
+[38457000] FAIL true level 2, ralmost_empty = 0
+[38467000] FAIL true level 2, ralmost_empty = 0
+[38477000] FAIL true level 2, ralmost_empty = 0
+[38517000] FAIL B true level 3, ralmost_empty = 0
+[38527000] FAIL true level 2, ralmost_empty = 0
+[38537000] FAIL true level 2, ralmost_empty = 0
+[38547000] FAIL true level 2, ralmost_empty = 0
+[38557000] FAIL true level 2, ralmost_empty = 0
+[38597000] FAIL B true level 3, ralmost_empty = 0
+[38607000] FAIL B true level 3, ralmost_empty = 0
+[38617000] FAIL B true level 3, ralmost_empty = 0
+[38627000] FAIL B true level 3, ralmost_empty = 0
+[38637000] FAIL B true level 3, ralmost_empty = 0
+[38647000] FAIL true level 2, ralmost_empty = 0
+[38657000] FAIL true level 2, ralmost_empty = 0
+[38667000] FAIL true level 2, ralmost_empty = 0
+[38677000] FAIL true level 2, ralmost_empty = 0
+[38687000] FAIL true level 2, ralmost_empty = 0
+[38697000] FAIL true level 2, ralmost_empty = 0
+[38707000] FAIL true level 2, ralmost_empty = 0
+[38717000] FAIL true level 2, ralmost_empty = 0
+[38747000] FAIL B true level 3, ralmost_empty = 0
+[38757000] FAIL B true level 3, ralmost_empty = 0
+[38767000] FAIL B true level 3, ralmost_empty = 0
+[38777000] FAIL B true level 3, ralmost_empty = 0
+[38787000] FAIL B true level 3, ralmost_empty = 0
+[38797000] FAIL B true level 3, ralmost_empty = 0
+[38837000] FAIL B true level 3, ralmost_empty = 0
+[38847000] FAIL B true level 3, ralmost_empty = 0
+[38857000] FAIL B true level 3, ralmost_empty = 0
+[38867000] FAIL B true level 3, ralmost_empty = 0
+[38877000] FAIL B true level 3, ralmost_empty = 0
+[38887000] FAIL B true level 3, ralmost_empty = 0
+[38897000] FAIL B true level 3, ralmost_empty = 0
+[38907000] FAIL B true level 3, ralmost_empty = 0
+[38917000] FAIL B true level 3, ralmost_empty = 0
+[38927000] FAIL B true level 3, ralmost_empty = 0
+[38937000] FAIL B true level 3, ralmost_empty = 0
+[38947000] FAIL B true level 3, ralmost_empty = 0
+[38957000] FAIL B true level 3, ralmost_empty = 0
+[38967000] FAIL B true level 3, ralmost_empty = 0
+[38977000] FAIL B true level 3, ralmost_empty = 0
+[38987000] FAIL B true level 3, ralmost_empty = 0
+[38997000] FAIL B true level 3, ralmost_empty = 0
+[39007000] FAIL B true level 3, ralmost_empty = 0
+[39017000] FAIL B true level 3, ralmost_empty = 0
+[39027000] FAIL B true level 3, ralmost_empty = 0
+[39067000] FAIL B true level 3, ralmost_empty = 0
+[39077000] FAIL B true level 3, ralmost_empty = 0
+[39087000] FAIL B true level 3, ralmost_empty = 0
+[39097000] FAIL B true level 3, ralmost_empty = 0
+[39107000] FAIL B true level 3, ralmost_empty = 0
+[39137000] FAIL B true level 3, ralmost_empty = 0
+[39147000] FAIL B true level 3, ralmost_empty = 0
+[39157000] FAIL B true level 3, ralmost_empty = 0
+[39167000] FAIL true level 2, ralmost_empty = 0
+[39177000] FAIL true level 2, ralmost_empty = 0
+[39187000] FAIL true level 2, ralmost_empty = 0
+[39217000] FAIL B true level 3, ralmost_empty = 0
+[39227000] FAIL B true level 3, ralmost_empty = 0
+[39237000] FAIL B true level 3, ralmost_empty = 0
+[39247000] FAIL B true level 3, ralmost_empty = 0
+[39257000] FAIL true level 2, ralmost_empty = 0
+[39267000] FAIL true level 2, ralmost_empty = 0
+[39277000] FAIL true level 2, ralmost_empty = 0
+[39287000] FAIL true level 2, ralmost_empty = 0
+[39297000] FAIL true level 2, ralmost_empty = 0
+[39307000] FAIL true level 2, ralmost_empty = 0
+[39317000] FAIL true level 2, ralmost_empty = 0
+[39377000] FAIL true level 2, ralmost_empty = 0
+[39917000] FAIL true level 2, ralmost_empty = 0
+[39932000] FAIL true level 2, ralmost_empty = 0
+[41852000] FAIL B true level 3, ralmost_empty = 0
+[50067000] FAIL B true level 3, ralmost_empty = 0
+[50509000] FAIL B true level 3, ralmost_empty = 0
+[53960000] FAIL true level 2, ralmost_empty = 0
+[56597000] FAIL B true level 3, ralmost_empty = 0
+[56615000] FAIL B true level 3, ralmost_empty = 0
+[56939000] FAIL B true level 3, ralmost_empty = 0
+[64108000] FAIL B true level 3, ralmost_empty = 0
+[64444000] FAIL true level 2, ralmost_

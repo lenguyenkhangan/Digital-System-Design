@@ -1,0 +1,666 @@
+TimeQuest Timing Analyzer report for t7_async_fifo_de2
+Sun Nov 22 10:40:08 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. SDC File List
+  5. Clocks
+  6. Slow Model Fmax Summary
+  7. Slow Model Setup Summary
+  8. Slow Model Hold Summary
+  9. Slow Model Recovery Summary
+ 10. Slow Model Removal Summary
+ 11. Slow Model Minimum Pulse Width
+ 12. Slow Model Datasheet Report
+ 13. Fast Model Setup Summary
+ 14. Fast Model Hold Summary
+ 15. Fast Model Recovery Summary
+ 16. Fast Model Removal Summary
+ 17. Fast Model Minimum Pulse Width
+ 18. Fast Model Datasheet Report
+ 19. Multicorner Timing Analysis Summary
+ 20. Setup Transfers
+ 21. Hold Transfers
+ 22. Recovery Transfers
+ 23. Removal Transfers
+ 24. Report TCCS
+ 25. Report RSKM
+ 26. Unconstrained Paths
+ 27. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                     ;
++--------------------+--------------------------------------------------+
+; Quartus II Version ; Version 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name      ; t7_async_fifo_de2                                ;
+; Device Family      ; Cyclone II                                       ;
+; Device Name        ; EP2C35F672C6                                     ;
+; Timing Models      ; Final                                            ;
+; Delay Model        ; Combined                                         ;
+; Rise/Fall Delays   ; Unavailable                                      ;
++--------------------+--------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 16          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2-4 processors         ; < 0.1%      ;
+;     5-16 processors        ;   0.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------+
+; SDC File List                                     ;
++---------------+--------+--------------------------+
+; SDC File Path ; Status ; Read at                  ;
++---------------+--------+--------------------------+
+; de2.sdc       ; OK     ; Sun Nov 22 10:40:07 2026 ;
++---------------+--------+--------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                               ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------+
+; Clock Name ; Type ; Period ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets      ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------+
+; CLK50      ; Base ; 20.000 ; 50.0 MHz  ; 0.000 ; 10.000 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLOCK_50 } ;
+; CLKB       ; Base ; 37.037 ; 27.0 MHz  ; 0.000 ; 18.518 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLOCK_27 } ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------+
+
+
++-------------------------------------------------+
+; Slow Model Fmax Summary                         ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 78.0 MHz  ; 78.0 MHz        ; CLKB       ;      ;
+; 86.71 MHz ; 86.71 MHz       ; CLK50      ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++--------------------------------+
+; Slow Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK50 ; 8.467  ; 0.000         ;
+; CLKB  ; 24.217 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Slow Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK50 ; 0.391 ; 0.000         ;
+; CLKB  ; 0.391 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------+
+; Slow Model Recovery Summary    ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK50 ; 17.190 ; 0.000         ;
+; CLKB  ; 33.908 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Slow Model Removal Summary    ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLKB  ; 2.362 ; 0.000         ;
+; CLK50 ; 2.559 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width                                                                                                                               ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                                                       ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|cdc_sync:u_w2r|s1[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|cdc_sync:u_w2r|s1[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[0]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[0]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[1]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[1]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[2]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[2]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[3]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[3]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[4]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[4]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[0]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[0]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[1]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[1]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[2]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[2]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[3]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[3]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rempty                     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rempty                     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[0]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[0]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[1]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[1]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[2]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[2]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[3]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[3]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[4]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[4]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][0]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][0]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][10]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][10]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][11]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][11]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][12]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][12]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][13]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][13]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][14]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][14]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][15]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][15]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][1]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][1]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][2]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][2]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][3]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][3]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][4]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][4]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][5]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][5]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][6]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][6]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][7]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][7]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][8]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][8]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][9]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][9]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][0]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][0]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][10] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][10] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][11] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][11] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][12] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][12] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][13] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][13] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][14] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][14] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][15] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][15] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][1]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][1]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][2]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][2]  ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+
+
+-------------------------------
+; Slow Model Datasheet Report ;
+-------------------------------
+Nothing to report.
+
+
++--------------------------------+
+; Fast Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK50 ; 14.820 ; 0.000         ;
+; CLKB  ; 31.145 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLK50 ; 0.215 ; 0.000         ;
+; CLKB  ; 0.215 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------+
+; Fast Model Recovery Summary    ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLK50 ; 18.323 ; 0.000         ;
+; CLKB  ; 35.461 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Removal Summary    ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLKB  ; 1.217 ; 0.000         ;
+; CLK50 ; 1.538 ; 0.000         ;
++-------+-------+---------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width                                                                                                                               ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                                                       ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|cdc_sync:u_w2r|s1[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|cdc_sync:u_w2r|s1[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[0]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[0]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[1]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[1]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[2]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[2]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[3]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[3]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[4]     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|bin[4]     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[0]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[0]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[1]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[1]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[2]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[2]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[3]    ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|gray_ptr:u_rptr|gray[3]    ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rempty                     ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rempty                     ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[0]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[0]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[1]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[1]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[2]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[2]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[3]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[3]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[4]                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_rx|rlevel[4]                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s1[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[0]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[1]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[2]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[3]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|cdc_sync:u_r2w|s2[4]       ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][0]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][0]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][10]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][10]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][11]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][11]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][12]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][12]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][13]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][13]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][14]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][14]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][15]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][15]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][1]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][1]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][2]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][2]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][3]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][3]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][4]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][4]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][5]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][5]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][6]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][6]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][7]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][7]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][8]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][8]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][9]   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[0][9]   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][0]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][0]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][10] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][10] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][11] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][11] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][12] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][12] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][13] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][13] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][14] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][14] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][15] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][15] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][1]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][1]  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][2]  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLK50 ; Rise       ; fifo_system:u_sys|apb_fifo:u_fifo|async_fifo:u_tx|fifo_mem:u_mem|mem[10][2]  ;
++-------+--------------+----------------+------------------+-------+------------+------------------------------------------------------------------------------+
+
+
+-------------------------------
+; Fast Model Datasheet Report ;
+-------------------------------
+Nothing to report.
+
+
++------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                          ;
++------------------+--------+-------+----------+---------+---------------------+
+; Clock            ; Setup  ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+--------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  CLK50           ; 8.467  ; 0.215 ; 17.190   ; 1.538   ; 9.000               ;
+;  CLKB            ; 24.217 ; 0.215 ; 33.908   ; 1.217   ; N/A                 ;
+; Design-wide TNS  ; 0.0    ; 0.0   ; 0.0      ; 0.0     ; N/A                 ;
+;  CLK50           ; 0.000  ; 0.000 ; 0.000    ; 0.000   ; N/A                 ;
+;  CLKB            ; 0.000  ; 0.000 ; 0.000    ; 0.000   ; N/A                 ;
++------------------+--------+-------+----------+---------+---------------------+
+
+
++---------------------------------------------------------------------+
+; Setup Transfers                                                     ;
++------------+----------+------------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths   ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+------------+----------+----------+----------+
+; CLK50      ; CLK50    ; 59815      ; 0        ; 0        ; 0        ;
+; CLKB       ; CLK50    ; false path ; 0        ; 0        ; 0        ;
+; CLK50      ; CLKB     ; false path ; 0        ; 0        ; 0        ;
+; CLKB       ; CLKB     ; 45995      ; 0        ; 0        ; 0        ;
++------------+----------+------------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++---------------------------------------------------------------------+
+; Hold Transfers                                                      ;
++------------+----------+------------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths   ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+------------+----------+----------+----------+
+; CLK50      ; CLK50    ; 59815      ; 0        ; 0        ; 0        ;
+; CLKB       ; CLK50    ; false path ; 0        ; 0        ; 0        ;
+; CLK50      ; CLKB     ; false path ; 0        ; 0        ; 0        ;
+; CLKB       ; CLKB     ; 45995      ; 0        ; 0        ; 0        ;
++------------+----------+------------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Recovery Transfers                                                ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK50      ; CLK50    ; 239      ; 0        ; 0        ; 0        ;
+; CLKB       ; CLKB     ; 61       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Removal Transfers                                                 ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK50      ; CLK50    ; 239      ; 0        ; 0        ; 0        ;
+; CLKB       ; CLKB     ; 61       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design.
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design.
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 0     ; 0    ;
+; Unconstrained Input Port Paths  ; 0     ; 0    ;
+; Unconstrained Output Ports      ; 0     ; 0    ;
+; Unconstrained Output Port Paths ; 0     ; 0    ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II TimeQuest Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Sun Nov 22 10:40:07 2026
+Info: Command: quartus_sta t7_async_fifo_de2 -c t7_async_fifo_de2
+Info: qsta_default_script.tcl version: #3
+Info: Parallel compilation is enabled and will use 4 of the 16 processors detected
+Info: Reading SDC File: 'de2.sdc'
+Warning: Family doesn't support jitter analysis.
+Info: Analyzing Slow Model
+Info: Worst-case setup slack is 8.467
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     8.467         0.000 CLK50 
+    Info:    24.217         0.000 CLKB 
+Info: Worst-case hold slack is 0.391
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.391         0.000 CLK50 
+    Info:     0.391         0.000 CLKB 
+Info: Worst-case recovery slack is 17.190
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    17.190         0.000 CLK50 
+    Info:    33.908         0.000 CLKB 
+Info: Worst-case removal slack is 2.362
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     2.362         0.000 CLKB 
+    Info:     2.559         0.000 CLK50 
+Info: The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info: Started post-fitting delay annotation
+Warning: Found 84 output pins without output pin load capacitance assignment
+    Info: Pin "LEDR[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[7]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[8]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[9]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[10]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[11]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[12]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[13]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[14]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[15]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[16]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[17]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[7]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDG[8]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX6[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX7[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "TD_RESET" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+Info: Delay annotation completed successfully
+Info: Worst-case setup slack is 14.820
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    14.820         0.000 CLK50 
+    Info:    31.145         0.000 CLKB 
+Info: Worst-case hold slack is 0.215
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.215         0.000 CLK50 
+    Info:     0.215         0.000 CLKB 
+Info: Worst-case recovery slack is 18.323
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:    18.323         0.000 CLK50 
+    Info:    35.461         0.000 CLKB 
+Info: Worst-case removal slack is 1.217
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     1.217         0.000 CLKB 
+    Info:     1.538         0.000 CLK50 
+Info: The selected device family is not supported by the report_metastability command.
+Info: Design is fully constrained for setup requirements
+Info: Design is fully constrained for hold requirements
+Info: Quartus II TimeQuest Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 252 megabytes
+    Info: Processing ended: Sun Nov 22 10:40:08 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

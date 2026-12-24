@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330"><defs></defs><rect width="100%" height="100%" fill="#fff"/><rect x="70" y="60" width="80.5" height="14.95" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="110.25" y="52" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a</text>
+<rect x="70" y="155.45" width="80.5" height="14.95" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="110.25" y="147.45" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">g</text>
+<rect x="70" y="250.9" width="80.5" height="14.95" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="110.25" y="285.85" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">d</text>
+<rect x="55.05" y="74.95" width="14.95" height="80.5" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="41.05" y="121.2" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">f</text>
+<rect x="150.5" y="74.95" width="14.95" height="80.5" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="179.45" y="121.2" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">b</text>
+<rect x="55.05" y="170.4" width="14.95" height="80.5" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="41.05" y="216.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">e</text>
+<rect x="150.5" y="170.4" width="14.95" height="80.5" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="179.45" y="216.65" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">c</text>
+<text x="110" y="318" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">segment names</text>
+<rect x="300" y="60" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="300" y="143.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="300" y="226.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="287.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="370.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="287.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="370.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="335" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">&#x27;2&#x27;</text>
+<text x="335" y="300" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#6b7683" text-anchor="middle" xml:space="preserve">gfedcba</text>
+<text x="335" y="322" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0100100</text>
+<rect x="485" y="60" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="485" y="143.0" width="70.0" height="13.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="485" y="226.0" width="70.0" height="13.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="472.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="555.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="472.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="555.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<text x="520" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">&#x27;7&#x27;</text>
+<text x="520" y="300" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#6b7683" text-anchor="middle" xml:space="preserve">gfedcba</text>
+<text x="520" y="322" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">1111000</text>
+<rect x="670" y="60" width="70.0" height="13.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="670" y="143.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="670" y="226.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="657.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="740.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="657.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="740.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<text x="705" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">&#x27;b&#x27;</text>
+<text x="705" y="300" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#6b7683" text-anchor="middle" xml:space="preserve">gfedcba</text>
+<text x="705" y="322" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0000011</text>
+<rect x="855" y="60" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="855" y="143.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="855" y="226.0" width="70.0" height="13.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="842.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="925.0" y="73.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<rect x="842.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#c81e1e" stroke="#c81e1e" stroke-width="1" />
+<rect x="925.0" y="156.0" width="13.0" height="70.0" rx="4" fill="#eceff2" stroke="#b8c0c8" stroke-width="1" />
+<text x="890" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">&#x27;E&#x27;</text>
+<text x="890" y="300" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#6b7683" text-anchor="middle" xml:space="preserve">gfedcba</text>
+<text x="890" y="322" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">0000110</text></svg>

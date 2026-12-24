@@ -37,3 +37,8 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# ---- The midterm project keeps its bitstreams and reports as evidence ----
+!midterm project/**/*.sof
+!midterm project/**/*.rpt
+!midterm project/**/*.summary

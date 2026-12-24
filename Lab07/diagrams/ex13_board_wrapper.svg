@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" width="1100" height="900"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker><marker id="m1d8050" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1d8050"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="250" y="20" width="590" height="770" rx="10" fill="#fbfcfe" stroke="#8b96a5" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="545" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f3a5f" text-anchor="middle" xml:space="preserve">cpu_board  (instance board of lab7_ex13)</text>
+<rect x="20" y="82" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="105.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY0</text>
+<text x="85.0" y="126.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">reset</text>
+<rect x="20" y="172" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="195.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY1</text>
+<text x="85.0" y="216.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">step</text>
+<rect x="20" y="262" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="285.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">CLOCK_50</text>
+<text x="85.0" y="306.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">50 MHz</text>
+<rect x="20" y="372" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="395.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW9</text>
+<text x="85.0" y="416.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">run</text>
+<rect x="20" y="572" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="595.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW4..0</text>
+<text x="85.0" y="616.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">addr</text>
+<rect x="20" y="687" width="130" height="56" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="85.0" y="710.74" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW7..5</text>
+<text x="85.0" y="731.236" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sel</text>
+<rect x="290" y="84" width="150" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="365.0" y="116.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">debounce dbr</text>
+<rect x="290" y="174" width="150" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="365.0" y="206.3" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">debounce dbs</text>
+<rect x="290" y="264" width="150" height="52" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="365.0" y="286.40000000000003" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">div counter</text>
+<text x="365.0" y="305.84" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">24 bits</text>
+<rect x="490" y="190" width="100" height="120" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="540.0" y="246.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mux</text>
+<text x="540.0" y="266.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">run</text>
+<path d="M150 110 L290 110" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<path d="M150 200 L290 200" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<path d="M150 290 L290 290" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M150 400 L540 400 L540 310" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="156" y="192" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">active low</text>
+<text x="156" y="102" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">active low</text>
+<path d="M440 200 L490 200" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<path d="M440 290 L490 290" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="448" y="282" font-family="Consolas,monospace" font-size="14" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">[23]</text>
+<text x="500" y="206" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">0</text>
+<text x="500" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#1b2430" text-anchor="start" xml:space="preserve">1</text>
+<rect x="660" y="150" width="150" height="190" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="735.0" y="230.53" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">mips_dbg cpu</text>
+<text x="735.0" y="251.226" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">exercise 11 CPU</text>
+<text x="735.0" y="272.346" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">+ debug outputs</text>
+<path d="M440 110 L725 110 L725 150" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<text x="560" y="102" font-family="Consolas,monospace" font-size="17" font-weight="600" fill="#6a3fa0" text-anchor="middle" xml:space="preserve">reset</text>
+<path d="M590 250 L660 250" fill="none" stroke="#6a3fa0" stroke-width="3.5"  marker-end="url(#m6a3fa0)"/>
+<text x="594" y="241" font-family="Consolas,monospace" font-size="13" font-weight="600" fill="#6a3fa0" text-anchor="start" xml:space="preserve">cpu_clk</text>
+<rect x="640" y="430" width="170" height="60" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="725.0" y="456.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">imem</text>
+<text x="725.0" y="476.786" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">mipstest.hex</text>
+<rect x="640" y="540" width="170" height="70" rx="7" fill="#eceff3" stroke="#3a4656" stroke-width="2" />
+<text x="725.0" y="571.09" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">dmem_dbg</text>
+<text x="725.0" y="591.7860000000001" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">+ debug read port</text>
+<path d="M690 340 L690 430" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="682" y="392" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">pc</text>
+<path d="M745 430 L745 340" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="753" y="392" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">instr</text>
+<rect x="290" y="460" width="170" height="56" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="375.0" y="484.40000000000003" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">cycles, done</text>
+<text x="375.0" y="503.84" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">clocked by cpu_clk</text>
+<rect x="400" y="660" width="300" height="90" rx="7" fill="#f1e9fb" stroke="#6a3fa0" stroke-width="2" />
+<text x="550.0" y="690.53" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">display mux</text>
+<text x="550.0" y="711.226" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sel: PCF, InstrD, ALUOutM, $addr,</text>
+<text x="550.0" y="732.346" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">Mem[addr*4], cycles, WriteDataM</text>
+<path d="M810 300 L826 300 L826 575 L810 575" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M150 600 L640 600" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<circle cx="600" cy="600" r="5" fill="#1f63b5"/>
+<path d="M600 600 L600 325 L660 325" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M660 285 L628 285 L628 660" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="592" y="446" font-family="Consolas,monospace" font-size="14" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">pc, instrd,</text>
+<text x="592" y="466" font-family="Consolas,monospace" font-size="14" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">aluout, regval,</text>
+<text x="592" y="486" font-family="Consolas,monospace" font-size="14" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">writedata</text>
+<path d="M150 715 L400 715" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<path d="M375 516 L375 680 L400 680" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M725 610 L725 690 L700 690" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<text x="733" y="650" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="start" xml:space="preserve">memval</text>
+<path d="M700 705 L870 705" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<text x="832" y="730" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1f63b5" text-anchor="end" xml:space="preserve">value[31:0]</text>
+<rect x="870" y="660" width="215" height="90" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="977.5" y="690.18" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">hex7seg h0..h7</text>
+<text x="977.5" y="710.6759999999999" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">HEX7..HEX0</text>
+<text x="977.5" y="731.7959999999999" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">32-bit value</text>
+<rect x="870" y="130" width="215" height="300" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="977.5" y="191.60999999999999" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDs</text>
+<text x="977.5" y="212.30599999999998" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR0  StallD</text>
+<text x="977.5" y="233.426" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR1  FlushE</text>
+<text x="977.5" y="254.54599999999996" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR2  FlushD</text>
+<text x="977.5" y="275.66599999999994" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR3  Fwd AD or BD</text>
+<text x="977.5" y="296.78599999999994" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDG3:2 ForwardAE</text>
+<text x="977.5" y="317.90599999999995" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDG1:0 ForwardBE</text>
+<text x="977.5" y="339.02599999999995" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR7  cpu_clk</text>
+<text x="977.5" y="360.14599999999996" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR8  MemWrite</text>
+<text x="977.5" y="381.26599999999996" font-family="Consolas,monospace" font-size="16" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LEDR9, LEDG8  done</text>
+<path d="M810 220 L870 220" fill="none" stroke="#1d8050" stroke-width="3"  marker-end="url(#m1d8050)"/>
+<text x="846" y="211" font-family="Consolas,monospace" font-size="16" font-weight="600" fill="#1d8050" text-anchor="start" xml:space="preserve">hz</text>
+<text x="20" y="830" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">run = 0: one press of KEY1 is one CPU clock.  run = 1: the CPU clock is div[23], 50 MHz / 2^24 = 2.98 Hz.</text>
+<text x="20" y="858" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">The debounced clock and the divided clock go through a mux. This is simple for stepping, but it is a gated clock</text>
+<text x="20" y="882" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#1b2430" text-anchor="start" xml:space="preserve">(see the hold-time warning in the FPGA chapter).</text></svg>

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Nov 22 10:39:59 2026
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : t7_async_fifo_de2
+Top-level Entity Name : de2_top
+Family : Cyclone II
+Total logic elements : 1,601
+    Total combinational functions : 944
+    Dedicated logic registers : 884
+Total registers : 884
+Total pins : 108
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

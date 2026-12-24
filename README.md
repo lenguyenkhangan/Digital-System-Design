@@ -26,18 +26,41 @@ flowchart LR
 
 ## Labs
 
-| Lab | Title | What we did |
-|---|---|---|
-| [Lab01](Lab01) | Basic combinational logic on FPGA | Logic gates, half/full adder, 4-bit adder, MUX 2:1 / 4:1 / 16:1 on the DE2 |
-| [Lab02](Lab02) | Arithmetic, display and sequential blocks (Verilog + VHDL) | 7-segment decoder, ALU with flags, latches and flip-flops, counters, shift register / LFSR, mixed Verilog/VHDL |
-| [Lab03](Lab03) | Gate-level design and simulation | 53 small exercises: gates, adders, comparators, MUX/decoder/encoder, ALU, latches, counters, FSMs, accumulator |
-| [Lab04](Lab04) | Building blocks of the CPU | PC, adder, instruction memory, fetch, sign-extend, register file, ALU, data memory |
-| [Lab05](Lab05) | Single-cycle MIPS | Controller + datapath, self-checking testbenches, running on the board, new instructions |
-| [Lab06](Lab06) | Multicycle MIPS | Datapath built step by step, controller FSM, FPGA debugging, finding injected bugs |
-| [Lab07](Lab07) | Pipelined MIPS | Pipeline stages, forwarding, stalls, hazard unit, fault injection, FPGA demo |
-| [Lab08](Lab08) | Pipelined RISC-V | RV32I pipeline built in 9 steps, golden model + random tests + mutation testing, debug processor on the DE2, `bne` / `jalr` added |
+| Lab | Title | What we did | Report |
+|---|---|---|---|
+| [Lab01](Lab01) | Basic combinational logic on FPGA | Logic gates, half/full adder, 4-bit adder, MUX 2:1 / 4:1 / 16:1 on the DE2 | [PDF](Lab01/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab1.pdf) · [Word](Lab01/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab1.docx) |
+| [Lab02](Lab02) | Arithmetic, display and sequential blocks (Verilog + VHDL) | 7-segment decoder, ALU with flags, latches and flip-flops, counters, shift register / LFSR, mixed Verilog/VHDL | [PDF](Lab02/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab2.pdf) · [Word](Lab02/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab2.docx) |
+| [Lab03](Lab03) | Gate-level design and simulation | 53 small exercises: gates, adders, comparators, MUX/decoder/encoder, ALU, latches, counters, FSMs, accumulator | [PDF](Lab03/report/DSD_Lab3_Report.pdf) · [Word](Lab03/report/DSD_Lab3_Report.docx) |
+| [Lab04](Lab04) | Building blocks of the CPU | PC, adder, instruction memory, fetch, sign-extend, register file, ALU, data memory | [PDF](Lab04/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab4.pdf) · [Word](Lab04/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab4.docx) |
+| [Lab05](Lab05) | Single-cycle MIPS | Controller + datapath, self-checking testbenches, running on the board, new instructions | [PDF](Lab05/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab5.pdf) · [Word](Lab05/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab5.docx) |
+| [Lab06](Lab06) | Multicycle MIPS | Datapath built step by step, controller FSM, FPGA debugging, finding injected bugs | [PDF](Lab06/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab6.pdf) · [Word](Lab06/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab6.docx) |
+| [Lab07](Lab07) | Pipelined MIPS | Pipeline stages, forwarding, stalls, hazard unit, fault injection, FPGA demo | [PDF](Lab07/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab7.pdf) · [Word](Lab07/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab7.docx) |
+| [Lab08](Lab08) | Pipelined RISC-V | RV32I pipeline built in 9 steps, golden model + random tests + mutation testing, debug processor on the DE2, `bne` / `jalr` added | [PDF](Lab08/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab8.pdf) · [Word](Lab08/report/LeNguyenKhaNgan_EEEEIU23017_ReportLab8.docx) |
 
 Each lab folder has its own README that explains every exercise, with diagrams and photos.
+
+## Midterm project
+[**midterm project**](midterm%20project): an asynchronous FIFO that moves data safely between two clocks (50 MHz and 27 MHz), with an APB interface. It was simulated in 9 steps and tested on the DE2 with SignalTap. Files: [report (PDF)](midterm%20project/Report_Midterm_LeNguyenKhaNgan_EEEEIU23017.pdf) · [slides (PDF)](midterm%20project/Presentation_Midterm_LeNguyenKhaNgan_EEEEIU23017.pdf) · [code](midterm%20project/T7_async_fifo)
+
+<a href="midterm%20project/evidence/01_system_block_diagram.png"><img src="midterm%20project/evidence/01_system_block_diagram.png" width="600" alt="System block diagram of the midterm project"></a>
+
+## System block diagrams
+Click a picture to see it in full size. The flowcharts and the other diagrams are in the `diagrams/` folder of each lab.
+
+### The final processor: pipelined RISC-V (Lab 8)
+<a href="Lab08/diagrams/system_block_diagram.png"><img src="Lab08/diagrams/system_block_diagram.png" width="700" alt="System block diagram of Lab 8"></a>
+
+Data moves down, one stage per clock. The hazard unit on the right controls forwarding (red), stalls and flushes.
+
+### The other labs
+
+| Lab 1: logic gates, adders, MUX | Lab 2: display, ALU, counters |
+|:---:|:---:|
+| <a href="Lab01/diagrams/system_block_diagram.png"><img src="Lab01/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 1"></a> | <a href="Lab02/diagrams/system_block_diagram.png"><img src="Lab02/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 2"></a> |
+| **Lab 4: building blocks of the CPU** | **Lab 5: single-cycle MIPS** |
+| <a href="Lab04/diagrams/system_block_diagram.png"><img src="Lab04/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 4"></a> | <a href="Lab05/diagrams/system_block_diagram.png"><img src="Lab05/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 5"></a> |
+| **Lab 6: multicycle MIPS** | **Lab 7: pipelined MIPS** |
+| <a href="Lab06/diagrams/system_block_diagram.png"><img src="Lab06/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 6"></a> | <a href="Lab07/diagrams/system_block_diagram.png"><img src="Lab07/diagrams/system_block_diagram.png" width="400" alt="System block diagram of Lab 7"></a> |
 
 ## Some results
 
@@ -58,10 +81,12 @@ Digital-System-Design/
 │   ├── testbench/    # testbenches and test vectors
 │   ├── simulation/   # run scripts, logs, test programs
 │   ├── evidence/     # photos of the kit / screenshots of simulations, one folder per exercise
-│   └── report/       # lab report
+│   ├── diagrams/     # system block diagram, flowcharts, waveforms (.png + .svg; not in Lab 3)
+│   └── report/       # lab report (.pdf + .docx)
 ├── ...
-└── Lab08/
-    └── code/         # (Lab 8 only) the full code pack, runnable with one script
+├── Lab08/
+│   └── code/         # (Lab 8 only) the full code pack, runnable with one script
+└── midterm project/  # asynchronous FIFO: report, slides, code, evidence
 ```
 
 Build output (`db/`, `incremental_db/`, `*.sof`, `*.rpt`, `*.vvp`, `*.vcd`, ...) is not stored. It is listed in `.gitignore`.

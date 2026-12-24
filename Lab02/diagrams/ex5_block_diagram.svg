@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640"><defs><marker id="mc81e1e" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#c81e1e"/></marker><marker id="m3a4656" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#3a4656"/></marker><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="170" y="14" width="650" height="612" rx="6" fill="#f6f9fd" stroke="#1f63b5" stroke-width="2" />
+<text x="186" y="42" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1f63b5" text-anchor="start" xml:space="preserve">lab2_ex5</text>
+<rect x="195" y="60" width="220" height="70" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="305.0" y="90.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick_gen  g2</text>
+<text x="305.0" y="112.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">N = 25 000 000</text>
+<path d="M415 95 L508 95" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="462" y="85" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">t2</text>
+<rect x="195" y="146" width="220" height="70" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="305.0" y="176.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick_gen  g5</text>
+<text x="305.0" y="198.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">N = 10 000 000</text>
+<path d="M415 181 L508 181" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="462" y="171" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">t5</text>
+<rect x="195" y="232" width="220" height="70" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="305.0" y="262.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick_gen  g10</text>
+<text x="305.0" y="284.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">N = 5 000 000</text>
+<path d="M415 267 L508 267" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="462" y="257" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">t10</text>
+<rect x="195" y="318" width="220" height="70" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="305.0" y="348.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick_gen  g20</text>
+<text x="305.0" y="370.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">N = 2 500 000</text>
+<path d="M415 353 L508 353" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="462" y="343" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">t20</text>
+<rect x="510" y="60" width="110" height="328" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="565.0" y="183.48" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">select</text>
+<text x="565.0" y="206.488" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">00: t2</text>
+<text x="565.0" y="230.248" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">01: t5</text>
+<text x="565.0" y="254.00799999999998" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">10: t10</text>
+<text x="565.0" y="277.768" font-family="Consolas,monospace" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">11: t20</text>
+<rect x="8" y="60" width="130" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="98.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">CLOCK_50</text>
+<path d="M138 92 L168 92" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="8" y="150" width="130" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="177.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY[3]</text>
+<text x="73.0" y="199.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">reset</text>
+<path d="M138 182 L168 182" fill="none" stroke="#c81e1e" stroke-width="2.5"  marker-end="url(#mc81e1e)"/>
+<rect x="8" y="392" width="130" height="56" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="415.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[1:0]</text>
+<text x="73.0" y="437.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">speed</text>
+<path d="M138 420 L565 420 L565 390" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M620 224 L678 224" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="648" y="214" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">tick</text>
+<rect x="680" y="170" width="130" height="108" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="745.0" y="208.21" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">knight_rider</text>
+<text x="745.0" y="229.962" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">18-bit shift</text>
+<text x="745.0" y="252.402" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">register + dir</text>
+<path d="M810 224 L858 224" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="860" y="192" width="132" height="64" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="219.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">LEDR[17:0]</text>
+<text x="926.0" y="241.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">one LED on</text>
+<rect x="8" y="466" width="130" height="52" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="487.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[2]</text>
+<text x="73.0" y="509.18199999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LFSR run</text>
+<rect x="355" y="466" width="110" height="52" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="410.0" y="498.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">AND</text>
+<path d="M138 492 L353 492" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<circle cx="440" cy="181" r="5" fill="#3a4656"/>
+<path d="M440 181 L440 464" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<path d="M465 492 L538 492" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="500" y="482" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">en</text>
+<rect x="540" y="450" width="170" height="110" rx="7" fill="#dff3e6" stroke="#1d8050" stroke-width="2" />
+<text x="625.0" y="489.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">lfsr8</text>
+<text x="625.0" y="511.512" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">8 flip-flops</text>
+<text x="625.0" y="533.952" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">and one XOR</text>
+<rect x="8" y="528" width="130" height="46" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="557.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">KEY[1]</text>
+<path d="M138 551 L300 551 L300 526 L538 526" fill="none" stroke="#3a4656" stroke-width="2.5"  marker-end="url(#m3a4656)"/>
+<text x="505" y="519" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">load</text>
+<rect x="8" y="582" width="130" height="50" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="73.0" y="613.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">SW[17:10]</text>
+<path d="M138 607 L480 607 L480 548 L538 548" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<text x="400" y="598" font-family="Consolas,monospace" font-size="17" font-weight="400" fill="#1b2430" text-anchor="middle" xml:space="preserve">seed</text>
+<circle cx="480" cy="607" r="5" fill="#1f63b5"/>
+<path d="M710 505 L728 505" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="730" y="476" width="76" height="54" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="768.0" y="497.72999999999996" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">hex7seg</text>
+<text x="768.0" y="519.082" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x 2</text>
+<path d="M806 505 L858 505" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="860" y="474" width="132" height="62" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="500.42999999999995" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX1-HEX0</text>
+<text x="926.0" y="522.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">LFSR value</text>
+<path d="M480 607 L728 607" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="730" y="568" width="76" height="54" rx="7" fill="#fff" stroke="#3a4656" stroke-width="2" />
+<text x="768.0" y="589.73" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">hex7seg</text>
+<text x="768.0" y="611.082" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">x 2</text>
+<path d="M806 603 L858 603" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="860" y="572" width="132" height="62" rx="7" fill="#ececec" stroke="#3a4656" stroke-width="2" />
+<text x="926.0" y="598.43" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">HEX5-HEX4</text>
+<text x="926.0" y="620.182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">seed</text></svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520"><defs><marker id="m1f63b5" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#1f63b5"/></marker><marker id="mb45309" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#b45309"/></marker><marker id="m6a3fa0" markerWidth="14" markerHeight="14" refX="7.4" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8z" fill="#6a3fa0"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><rect x="16" y="70.7" width="77.30000000000001" height="20.7" fill="#fff"/>
+<text x="20" y="86" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#3a4656" text-anchor="start" xml:space="preserve">a[31:0]</text>
+<rect x="16" y="210.7" width="77.30000000000001" height="20.7" fill="#fff"/>
+<text x="20" y="226" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#3a4656" text-anchor="start" xml:space="preserve">b[31:0]</text>
+<path d="M105 80 L398 80" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M105 220 L218 220" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="220" y="180" width="110" height="80" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="275.0" y="216.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">invert ?</text>
+<text x="275.0" y="237.336" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">0: b   1: ~b</text>
+<path d="M330 220 L360 220 L360 140 L398 140" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="268.8" y="116.7" width="87.2" height="20.7" fill="#fff"/>
+<text x="352" y="132" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1f63b5" text-anchor="end" xml:space="preserve">condinvb</text>
+<rect x="400" y="50" width="150" height="120" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="475.0" y="94.56" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">32-bit adder</text>
+<text x="475.0" y="116.512" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">a + condinvb</text>
+<text x="475.0" y="138.952" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">+ carry in</text>
+<circle cx="180" cy="220" r="5" fill="#1f63b5"/>
+<circle cx="140" cy="80" r="5" fill="#1f63b5"/>
+<path d="M140 80 L140 330 L398 330" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<path d="M180 220 L180 350 L398 350" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="400" y="310" width="150" height="60" rx="7" fill="#e6f0fc" stroke="#1f63b5" stroke-width="2" />
+<text x="475.0" y="346.65" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">a &amp; b ,  a | b</text>
+<rect x="620" y="170" width="170" height="90" rx="7" fill="#fdeedd" stroke="#b45309" stroke-width="2" />
+<text x="705.0" y="210.78" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">slt</text>
+<text x="705.0" y="232.732" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">sum[31] ^ v</text>
+<path d="M550 90 L858 90" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="566" y="66.7" width="37.7" height="20.7" fill="#fff"/>
+<text x="570" y="82" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1f63b5" text-anchor="start" xml:space="preserve">sum</text>
+<circle cx="585" cy="90" r="5" fill="#1f63b5"/>
+<path d="M585 90 L585 200 L618 200" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<rect x="400" y="200" width="150" height="70" rx="7" fill="#fff" stroke="#b45309" stroke-width="2" />
+<text x="475.0" y="231.44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">overflow v</text>
+<text x="475.0" y="252.336" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#36424f" text-anchor="middle" xml:space="preserve">signs of a, b, sum</text>
+<path d="M550 235 L618 235" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<path d="M475 170 L475 198" fill="none" stroke="#b45309" stroke-width="2.5"  marker-end="url(#mb45309)"/>
+<rect x="860" y="60" width="70" height="330" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="895" y="95" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">000</text>
+<text x="895" y="125" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">001</text>
+<text x="895" y="220" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">101</text>
+<text x="895" y="335" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">010</text>
+<text x="895" y="360" font-family="Consolas,monospace" font-size="18" font-weight="600" fill="#5a6672" text-anchor="middle" xml:space="preserve">011</text>
+<path d="M700 90 L700 120 L858 120" fill="none" stroke="#1f63b5" stroke-width="2.5"  marker-end="url(#m1f63b5)"/>
+<circle cx="700" cy="90" r="5" fill="#1f63b5"/>
+<path d="M790 215 L858 215" fill="none" stroke="#b45309" stroke-width="3"  marker-end="url(#mb45309)"/>
+<path d="M550 340 L858 340" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M930 220 L1000 220" fill="none" stroke="#1f63b5" stroke-width="4"  marker-end="url(#m1f63b5)"/>
+<rect x="936" y="192.7" width="67.4" height="20.7" fill="#fff"/>
+<text x="940" y="208" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1f63b5" text-anchor="start" xml:space="preserve">result</text>
+<rect x="960" y="300" width="110" height="60" rx="7" fill="#fff" stroke="#1f63b5" stroke-width="2" />
+<text x="1015.0" y="337.0" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle" xml:space="preserve">= 0 ?</text>
+<circle cx="985" cy="220" r="5" fill="#1f63b5"/>
+<path d="M985 220 L985 298" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<path d="M1015 360 L1015 420" fill="none" stroke="#1f63b5" stroke-width="3"  marker-end="url(#m1f63b5)"/>
+<rect x="991.2" y="426.7" width="47.6" height="20.7" fill="#fff"/>
+<text x="1015" y="442" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#1f63b5" text-anchor="middle" xml:space="preserve">zero</text>
+<path d="M200 480 L895 480 L895 392" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<rect x="16" y="470.7" width="156.5" height="20.7" fill="#fff"/>
+<text x="20" y="486" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#6a3fa0" text-anchor="start" xml:space="preserve">alucontrol[2:0]</text>
+<path d="M275 480 L275 262" fill="none" stroke="#6a3fa0" stroke-width="3"  marker-end="url(#m6a3fa0)"/>
+<rect x="93.69999999999999" y="424.7" width="176.3" height="20.7" fill="#fff"/>
+<text x="266" y="440" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#6a3fa0" text-anchor="end" xml:space="preserve">[0]: 1 = subtract</text>
+<circle cx="275" cy="480" r="5" fill="#6a3fa0"/>
+<path d="M380 480 L380 160 L398 160" fill="none" stroke="#6a3fa0" stroke-width="2.5"  marker-end="url(#m6a3fa0)"/>
+<circle cx="380" cy="480" r="5" fill="#6a3fa0"/>
+<rect x="384" y="404.7" width="136.70000000000002" height="20.7" fill="#fff"/>
+<text x="388" y="420" font-family="Consolas,monospace" font-size="18" font-weight="500" fill="#6a3fa0" text-anchor="start" xml:space="preserve">[0]: carry in</text></svg>
