@@ -41,6 +41,7 @@ D1  : D1/D1_sr_latch.v  D1/tb_D1.v
 D2  : D1/D1_sr_latch.v D2/D2_gated_latch.v  D2/tb_D2.v
 D3  : D1/D1_sr_latch.v D2/D2_gated_latch.v D3/D3_dff_ms.v  D3/tb_D3.v
 D4  : D4/D4_dff_6nand.v  D4/tb_D4.v
+D4x : D4/D4_dff_6nand.v  D4/tb_D4x.v
 D5  : D4/D4_dff_6nand.v D5/D5_jk_t_ff.v  D5/tb_D5.v
 E1  : C1/C1_mux2.v D4/D4_dff_6nand.v E1/E1_reg4.v  E1/tb_E1.v
 E2  : D4/D4_dff_6nand.v E2/E2_shift_sipo.v  E2/tb_E2.v
@@ -58,3 +59,4 @@ F2  : D4/D4_dff_6nand.v F2/F2_mealy101.v  F2/tb_F2.v
 F3  : B2/B2_fa_from_ha.v D4/D4_dff_6nand.v F3/F3_serial_adder.v  F3/tb_F3.v
 G1  : G1/G1_lab1_fixed.v  G1/tb_G1.v
 G2  : B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v D4/D4_dff_6nand.v E1/E1_reg4.v G2/G2_accumulator.v  G2/tb_G2.v
+G2x : B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v D4/D4_dff_6nand.v E1/E1_reg4.v G2/G2_accumulator.v  G2/tb_G2x.v

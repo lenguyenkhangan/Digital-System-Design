@@ -148,7 +148,7 @@ flowchart LR
 | [`testbench/`](testbench) | Testbenches (`tb_<Ex>.v`, some exercises have a/b/c parts) |
 | [`simulation/`](simulation) | Run script, compile lists, notes |
 | [`evidence/`](evidence) | — (not used in this lab) |
-| [`report/`](report) | Lab report ([DSD_Lab3_Report.docx](report/DSD_Lab3_Report.docx)) |
+| [`report/`](report) | Lab report ([PDF](report/LeNguyenKhaNgan_EEEEIU23017_ReportLab3.pdf) · [Word](report/LeNguyenKhaNgan_EEEEIU23017_ReportLab3.docx)) and all the code in one [zip](report/LeNguyenKhaNgan_EEEEIU23017_Lab3.zip) |
 
 ## How to run
 The file each testbench needs (in compile order) is in [`simulation/compile_lists.txt`](simulation/compile_lists.txt). With Icarus Verilog, from the `Lab03` folder, for example B5a:
@@ -159,4 +159,4 @@ vvp tb_B5a.vvp        # prints the table and writes tb_B5a.vcd
 gtkwave tb_B5a.vcd    # look at the waveform
 ```
 
-Note: `simulation/run.sh` (`./run.sh B5a` or `./run.sh all`) expects the design and testbench of each exercise in one folder (`A1/A1_gates3.v A1/tb_A1.v`), so copy them together first or use the commands above.
+Note: `simulation/run.sh` (`./run.sh B5a` or `./run.sh all`) expects the design and testbench of each exercise in one folder (`A1/A1_gates3.v A1/tb_A1.v`), so use the [zip](report/LeNguyenKhaNgan_EEEEIU23017_Lab3.zip) (it has this layout) or the commands above. Two extra testbenches, `tb_D4x.v` (1 ns setup-time experiment) and `tb_G2x.v` (my own 6-instruction program), are for the tasks in the report.

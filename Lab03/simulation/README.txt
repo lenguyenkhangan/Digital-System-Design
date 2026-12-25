@@ -20,3 +20,8 @@ compile_lists.txt   the files each testbench needs, in compile order
 Checking your work: compare every printed row and the waveform with the expected tables,
 logs and waveforms in DSD_Lab1_Homework.docx and tick each row. Later exercises reuse your
 earlier modules: if B2 is wrong, B5, B6, C12 and G2 are wrong too - fix errors early.
+
+Extra testbenches for the tasks in the report:
+  D4/tb_D4x.v   d changes 1 ns before the clock edge      (./run.sh D4x)
+  G2/tb_G2x.v   my own 6-instruction program              (./run.sh G2x)
+G1/G1_lab1_buggy.v is the original code with the bugs, so it does not compile.

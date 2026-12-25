@@ -47,6 +47,7 @@ run() {
     D2) F="D1/D1_sr_latch.v D2/D2_gated_latch.v D2/tb_D2.v" ;;
     D3) F="D1/D1_sr_latch.v D2/D2_gated_latch.v D3/D3_dff_ms.v D3/tb_D3.v" ;;
     D4) F="D4/D4_dff_6nand.v D4/tb_D4.v" ;;
+    D4x) F="D4/D4_dff_6nand.v D4/tb_D4x.v" ;;
     D5) F="D4/D4_dff_6nand.v D5/D5_jk_t_ff.v D5/tb_D5.v" ;;
     E1) F="C1/C1_mux2.v D4/D4_dff_6nand.v E1/E1_reg4.v E1/tb_E1.v" ;;
     E2) F="D4/D4_dff_6nand.v E2/E2_shift_sipo.v E2/tb_E2.v" ;;
@@ -64,8 +65,9 @@ run() {
     F3) F="B2/B2_fa_from_ha.v D4/D4_dff_6nand.v F3/F3_serial_adder.v F3/tb_F3.v" ;;
     G1) [ -f G1/G1_lab1_fixed.v ] || { echo "G1: first write G1/G1_lab1_fixed.v (the corrected copy of G1_lab1_buggy.v)"; return 0; }; F="G1/G1_lab1_fixed.v G1/tb_G1.v" ;;
     G2) F="B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v D4/D4_dff_6nand.v E1/E1_reg4.v G2/G2_accumulator.v G2/tb_G2.v" ;;
+    G2x) F="B2/B2_fa_from_ha.v B6/B6_addsub4.v C1/C1_mux2.v C2/C2_mux4.v C12/C12_alu4.v D4/D4_dff_6nand.v E1/E1_reg4.v G2/G2_accumulator.v G2/tb_G2x.v" ;;
     *) echo "unknown exercise $1"; exit 1 ;;
   esac
   iverilog -g2005 -o sim/$1.vvp $F && (cd sim && vvp -n $1.vvp)
 }
-if [ "$1" = "all" ]; then for e in A1 A2 A3 A4 A5 A6 A7 A8 B1 B2 B3 B4 B5a B5b B6 B7 B8 B9 B10 B11 B12 C1 C2 C3a C3b C4 C5 C6a C6b C6c C7 C8a C8b C9 C10 C11 C12 D1 D2 D3 D4 D5 E1 E2 E3 E4 E5 E6 E7 E8 E9 E10 E11 F1 F2 F3 G1 G2; do run $e; done; else run "$1"; fi
+if [ "$1" = "all" ]; then for e in A1 A2 A3 A4 A5 A6 A7 A8 B1 B2 B3 B4 B5a B5b B6 B7 B8 B9 B10 B11 B12 C1 C2 C3a C3b C4 C5 C6a C6b C6c C7 C8a C8b C9 C10 C11 C12 D1 D2 D3 D4 D4x D5 E1 E2 E3 E4 E5 E6 E7 E8 E9 E10 E11 F1 F2 F3 G1 G2 G2x; do run $e; done; else run "$1"; fi
